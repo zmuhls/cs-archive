@@ -1,0 +1,263 @@
+[
+  {
+    "id": "monroe-wheatland10-division",
+    "title": "Wheatland District No. 10 is divided between Garbutt and Scottsville",
+    "kind": "District division",
+    "types": ["organization"],
+    "collection": "outside",
+    "county": "Monroe",
+    "event_start": 1843,
+    "event_end": 1844,
+    "event_label": "1843 or 1844: the same history gives both",
+    "certainty": "disputed",
+    "summary": "George E. Slocum’s history dates the division of District No. 10 (North Road) to 1843 on pages 102–103. On page 55 he places it two years after the 1842 Scottsville school, which implies 1844. Both passages agree that the western part went to the Garbutt district and the eastern part to Scottsville District No. 1. The 1844 state digest says that where trustees did not consent, a district stayed unchanged until three months after written notice. An order made late in 1843 could therefore have taken effect in 1844, but no order, consent or notice for No. 10 has been found.",
+    "source_url": "https://www.libraryweb.org/~digitized/books/Wheatland_Monroe_County_NY_a_Brief_Sketch.pdf#page=103",
+    "source_locator": "Slocum, Wheatland: A Brief Sketch of Its History, pp. 102–103",
+    "extra_sources": [
+      {"url": "https://www.libraryweb.org/~digitized/books/Wheatland_Monroe_County_NY_a_Brief_Sketch.pdf#page=56", "label": "Slocum, p. 55: the relative chronology that implies 1844"},
+      {"url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Books_from_the_Library_of_Congress_%28IA_digestofcommonsc00rand%29.pdf#page=100", "label": "Randall, Digest of the Common School System (1844), PDF pp. 98–101: consent and notice rule"},
+      {"url": "https://www.libraryweb.org/~digitized/Wheatland/Records/Wheatland_records_vol._22_school_papers_1835-1844.pdf#page=289", "label": "Wheatland School Papers, vol. 22: 1843 and 1844 sections, not yet searched for the order"}
+    ],
+    "review": "Both dates come from one later local history. The contemporary order has not been located.",
+    "places": [
+      {"place": "Wheatland", "county": "Monroe", "level": "town", "as_written": "Wheatland District No. 10 (North Road)", "role": "district territory"},
+      {"place": "Garbutt", "county": "Monroe", "level": "locality", "as_written": "the Garbutt district", "role": "district that received the western part"},
+      {"place": "Scottsville", "county": "Monroe", "level": "locality", "as_written": "Scottsville District No. 1", "role": "district that received the eastern part"},
+      {"place": "monroe-wheatland10-schoolhouse", "level": "unresolved", "as_written": "the old schoolhouse of District No. 10, North Road", "role": "schoolhouse"}
+    ]
+  },
+  {
+    "id": "monroe-scottsville-1842-school",
+    "title": "Scottsville builds its district school",
+    "kind": "Schoolhouse construction",
+    "types": ["schoolhouse"],
+    "collection": "outside",
+    "county": "Monroe",
+    "event_start": 1842,
+    "event_end": 1842,
+    "event_label": "1842",
+    "summary": "Slocum dates the construction of the Scottsville school to 1842. He uses that building as the reference point for the later division of District No. 10.",
+    "source_url": "https://www.libraryweb.org/~digitized/books/Wheatland_Monroe_County_NY_a_Brief_Sketch.pdf#page=56",
+    "source_locator": "Slocum, Wheatland: A Brief Sketch of Its History, p. 55",
+    "review": "Later local history. No building site is given.",
+    "places": [
+      {"place": "Scottsville", "county": "Monroe", "level": "locality", "as_written": "the Scottsville school", "role": "schoolhouse"}
+    ]
+  },
+  {
+    "id": "monroe-scottsville-1844-addition",
+    "title": "Scottsville school addition reuses bricks from the No. 10 schoolhouse",
+    "kind": "Schoolhouse construction",
+    "types": ["schoolhouse", "reuse"],
+    "collection": "outside",
+    "county": "Monroe",
+    "event_start": 1844,
+    "event_end": 1844,
+    "event_label": "1844",
+    "summary": "Slocum reports that the eastern part of District No. 10 included its old schoolhouse, and that the bricks were reused in the 1844 addition to the Scottsville school. The addition is a building event. It does not date the legal division of the district.",
+    "source_url": "https://www.libraryweb.org/~digitized/books/Wheatland_Monroe_County_NY_a_Brief_Sketch.pdf#page=56",
+    "source_locator": "Slocum, Wheatland: A Brief Sketch of Its History, p. 55",
+    "review": "Later local history. Neither schoolhouse site is established.",
+    "places": [
+      {"place": "Scottsville", "county": "Monroe", "level": "locality", "as_written": "the 1844 Scottsville addition", "role": "schoolhouse"},
+      {"place": "monroe-wheatland10-schoolhouse", "level": "unresolved", "as_written": "the old schoolhouse", "role": "building taken down for its bricks"}
+    ]
+  },
+  {
+    "id": "monroe-scottsville-1868-annexation",
+    "title": "Scottsville annexes District No. 2 and builds on Brown’s Avenue",
+    "kind": "District annexation",
+    "types": ["organization", "schoolhouse"],
+    "collection": "outside",
+    "county": "Monroe",
+    "event_start": 1868,
+    "event_end": 1869,
+    "event_label": "1868 (annexation); 1869 (new building)",
+    "summary": "Slocum describes a contested annexation of District No. 2 in 1868 and a new building on Brown’s Avenue the following year. This later case does not date the division of District No. 10. The local proceedings should be in Wheatland School Papers, vol. 24.",
+    "source_url": "https://www.libraryweb.org/~digitized/books/Wheatland_Monroe_County_NY_a_Brief_Sketch.pdf#page=56",
+    "source_locator": "Slocum, Wheatland: A Brief Sketch of Its History, p. 55",
+    "extra_sources": [
+      {"url": "https://www.libraryweb.org/~digitized/Wheatland/Records/Wheatland_records_vol._24_school_papers_1860-1884.pdf", "label": "Wheatland School Papers, vol. 24 (1860–1884): not yet searched"}
+    ],
+    "review": "Later local history. The street is named but no lot or building footprint is given.",
+    "places": [
+      {"place": "Scottsville", "county": "Monroe", "level": "locality", "as_written": "Scottsville", "role": "annexing district"},
+      {"place": "monroe-scottsville-browns-avenue-school", "level": "unresolved", "as_written": "a new building on Brown’s Avenue", "role": "schoolhouse"}
+    ]
+  },
+  {
+    "id": "monroe-wheatland-school-papers",
+    "title": "Wheatland town and school papers to check",
+    "kind": "Archival collection",
+    "types": ["record"],
+    "collection": "outside",
+    "county": "Monroe",
+    "event_start": null,
+    "event_end": null,
+    "event_label": "Not an event",
+    "record_start": 1834,
+    "record_end": 1884,
+    "record_label": "Volumes span 1834–1884",
+    "summary": "The Rochester Public Library hosts the Wheatland Historical Association’s town records. School Papers vol. 22 has an 1843 section (PDF pp. 290–356) and an 1844 section (pp. 358–419). Look there for the recorded order, trustee consent or proof of service for District No. 10. The supervisors’ book for 1834–1860 and the 1842–1843 town audits are parallel checks. The District No. 1 attendance register for 1850–1854 is a later operating record and cannot date the split.",
+    "source_url": "https://roccitylibrary.org/digital-collections/wheatland-historical-association-digital-collections/",
+    "source_locator": "Wheatland Historical Association Digital Collections, official records",
+    "extra_sources": [
+      {"url": "https://www.libraryweb.org/~digitized/Wheatland/Records/Wheatland_records_vol._22_school_papers_1835-1844.pdf#page=289", "label": "School Papers, vol. 22 (1835–1844)"},
+      {"url": "https://www.libraryweb.org/~digitized/Wheatland/Records/Wheatland_records_vol._4_town_audits.pdf#page=1", "label": "Town Audits, vol. 4: 1842 accounts and February 1843 audit"},
+      {"url": "https://www.libraryweb.org/~digitized/Wheatland/Records/Wheatland_records_vol._24_school_papers_1860-1884.pdf", "label": "School Papers, vol. 24 (1860–1884)"}
+    ],
+    "review": "Catalog checked. The volumes have not been read page by page.",
+    "places": [
+      {"place": "Wheatland", "county": "Monroe", "level": "town", "as_written": "Wheatland", "role": "town whose records these are"}
+    ]
+  },
+  {
+    "id": "monroe-clarkson4-1887-map",
+    "title": "Beers county map shows Clarkson District No. 4",
+    "kind": "Historical map",
+    "types": ["record"],
+    "collection": "outside",
+    "county": "Monroe",
+    "event_start": 1887,
+    "event_end": 1887,
+    "event_label": "1887 (date of the printed map)",
+    "summary": "J. B. Beers & Co.’s 1887 map of Monroe County prints a colored block with a dashed edge labeled DIST. N°. 4 in Clarkson, and a separate SCHOOL N°. 4 symbol for a building. The outline on this map traces the mapmaker’s depiction. It is not a legal boundary, a surveyed line or a schoolhouse location. Checked against three road crossings left out of the fit, the trace was off by about 164 metres (root mean square) and 204 metres at most. The map’s date is not the date the district was created.",
+    "source_url": "https://www.loc.gov/item/2013593279/",
+    "source_locator": "J. B. Beers & Co., Map of Monroe County, New York (1887), Library of Congress",
+    "extra_sources": [
+      {"url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3803:g3803m:la000520/345,3660,1400,1420/1400,/0/default.jpg", "label": "Library of Congress crop of the Clarkson district block"},
+      {"site_path": "/research/common-school-handoff/monroe-1887-pilot/", "label": "Clarkson 1887 pilot: method, control points and error checks"}
+    ],
+    "review": "One interpretive reading of one printed map. Registration is approximate.",
+    "outline": "clarkson-district4-1887",
+    "places": [
+      {"place": "Clarkson", "county": "Monroe", "level": "town", "as_written": "DIST. N°. 4 (Clarkson)", "role": "district shown on a printed map"}
+    ]
+  },
+  {
+    "id": "monroe-clarkson-academy-1853",
+    "title": "Clarkson Academy rebuilds in brick after a fire",
+    "kind": "School construction",
+    "types": ["schoolhouse"],
+    "collection": "outside",
+    "county": "Monroe",
+    "event_start": 1852,
+    "event_end": 1853,
+    "event_label": "1852 (fire); 1853 (brick building)",
+    "summary": "The town’s architectural survey dates the surviving brick academy building to 1853, after the earlier academy burned in 1852. The academy was a separate institution from the town’s common-school districts.",
+    "source_url": "https://clarksonny.org/wp-content/uploads/2024/06/Town-of-Clarkson-Survey.pdf",
+    "source_locator": "Clarkson historic-resource survey, The Clarkson Academy, attachment 1",
+    "review": "Modern architectural survey. Not a common-school district record.",
+    "places": [
+      {"place": "Clarkson", "county": "Monroe", "level": "locality", "as_written": "The Clarkson Academy", "role": "school building"}
+    ]
+  },
+  {
+    "id": "monroe-clarkson-1868-statistics",
+    "title": "Clarkson counts ten districts and 477 pupils",
+    "kind": "Local report",
+    "types": ["local"],
+    "collection": "outside",
+    "county": "Monroe",
+    "event_start": 1868,
+    "event_end": 1868,
+    "event_label": "Year ending September 30, 1868",
+    "summary": "The 1869–70 county gazetteer reports ten school districts in Clarkson employing eleven teachers, with 477 children attending and an average attendance of 204.",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Gazetteer_and_business_directory_of_Monroe_County%2C_N.Y._for_1869-70_%28IA_gazetteerbusines00chiha%29.pdf#page=98",
+    "source_locator": "Gazetteer and Business Directory of Monroe County, 1869–70, printed p. 94 (PDF p. 98)",
+    "review": "Printed gazetteer statistics. District boundaries are not described.",
+    "places": [
+      {"place": "Clarkson", "county": "Monroe", "level": "town", "as_written": "Clarkson", "role": "town reported on"}
+    ]
+  },
+  {
+    "id": "monroe-kendall-hamlin8-records",
+    "title": "Kendall and Hamlin District 8 minutes and reports",
+    "kind": "Archival collection",
+    "types": ["record"],
+    "collection": "outside",
+    "county": "Monroe",
+    "event_start": null,
+    "event_end": null,
+    "event_label": "Not an event",
+    "record_start": 1838,
+    "record_end": 1920,
+    "record_label": "Records dated 1838–1920",
+    "summary": "The University at Albany holds minutes and reports of Kendall and Hamlin District 8, formerly Clarkson (or Union) and Kendall District 12. The district crossed the Monroe–Orleans county line. These records document that district, not the Clarkson Academy.",
+    "source_url": "https://archives.albany.edu/description/catalog/mss084",
+    "source_locator": "University at Albany, MSS 084 finding aid: abstract, scope and history",
+    "review": "Finding aid read. The volumes were not inspected.",
+    "places": [
+      {"place": "Hamlin", "county": "Monroe", "level": "town", "as_written": "Kendall and Hamlin District 8", "role": "district territory"},
+      {"place": "Kendall", "county": "Orleans", "level": "town", "as_written": "Kendall and Hamlin District 8", "role": "district territory"},
+      {"place": "Clarkson", "county": "Monroe", "level": "town", "as_written": "formerly Clarkson (or Union) and Kendall District 12", "role": "earlier district territory"}
+    ]
+  },
+  {
+    "id": "chenango-greene-1941-centralization",
+    "title": "Greene voters organize a central district",
+    "kind": "Central school formation",
+    "types": ["order", "vote", "designation"],
+    "stages": [
+      {"date": "1941-04-11", "type": "order", "label": "laid out"},
+      {"date": "1941-05-05", "type": "vote", "label": "organizing meeting"},
+      {"date": "1941-05-13", "type": "designation", "label": "designation"}
+    ],
+    "collection": "ledger",
+    "county": "Chenango",
+    "event_start": 1941,
+    "event_end": 1941,
+    "event_label": "April 11, 1941 (laid out); May 5 (meeting); May 13 (designation)",
+    "summary": "The state register records Greene’s central district as laid out on April 11, 1941, with an organizing meeting on May 5 and designation on May 13. A notice printed on May 1 placed the meeting in the Greene High School auditorium and gave no street address. Three days after the vote, the Chenango American reported 590 in favor, 386 opposed and two blank ballots, and said the new board would take over on July 1.",
+    "source_url": "https://media.githubusercontent.com/media/zmuhls/cs-archive/main/raw/scans/NYS%20Archives/B0494/District-Consolidation-Data_100-116.pdf#page=27",
+    "source_locator": "B0494, PDF p. 27, folio 55",
+    "extra_sources": [
+      {"url": "https://moore.advantage-preservation.com/viewer/GetPdfFile?114046734", "label": "Chenango American, May 1, 1941, p. 6: meeting notice"},
+      {"url": "https://moore.advantage-preservation.com/viewer/GetPdfFile?114046737", "label": "Chenango American, May 8, 1941, p. 1: election report"}
+    ],
+    "review": "Ledger dates and newspaper notice read. The auditorium’s site is not established.",
+    "places": [
+      {"place": "Greene", "county": "Chenango", "level": "town", "as_written": "Greene", "role": "district territory"},
+      {"place": "chenango-greene-hs-auditorium", "level": "unresolved", "as_written": "Greene High School auditorium", "role": "named meeting place"}
+    ]
+  },
+  {
+    "id": "chenango-greene-1945-handbook",
+    "title": "Greene handbook lists teachers at Smithville Flats, Harbor and Brisben",
+    "kind": "Staffing list",
+    "types": ["instruction"],
+    "collection": "outside",
+    "county": "Chenango",
+    "event_start": 1945,
+    "event_end": 1946,
+    "event_label": "School year 1945–46",
+    "summary": "Four years after centralization, the district handbook listed four teaching assignments at Smithville Flats and one each at Harbor and Brisben. A staffing list shows where teachers were assigned. It is not a closing date and does not locate a building.",
+    "source_url": "https://greenenylibrary.org/wp-content/Yearbooks/1945_1946%20Handbook.pdf#page=5",
+    "source_locator": "Greene Central School Handbook, 1945–46, printed p. 3 (PDF p. 5)",
+    "review": "Handbook page read. No parcels or closing dates are given.",
+    "places": [
+      {"place": "Smithville Flats", "county": "Chenango", "level": "locality", "as_written": "Smithville Flats", "role": "school with teachers assigned"},
+      {"place": "Brisben", "county": "Chenango", "level": "locality", "as_written": "Brisben", "role": "school with a teacher assigned"},
+      {"place": "chenango-harbor-school", "level": "unresolved", "as_written": "Harbor", "role": "school with a teacher assigned"}
+    ]
+  },
+  {
+    "id": "chenango-greene-1949-yearbook",
+    "title": "Greene yearbook still names rural grade teachers",
+    "kind": "Staffing list",
+    "types": ["instruction"],
+    "collection": "outside",
+    "county": "Chenango",
+    "event_start": 1949,
+    "event_end": 1949,
+    "event_label": "1949",
+    "summary": "The 1949 yearbook named teachers for grades 1–6 at Smithville Flats and Brisben, and listed District 13 separately. Eight years after the vote, younger pupils were still being taught outside the village.",
+    "source_url": "https://greenenylibrary.org/wp-content/Yearbooks/1949.pdf#page=5",
+    "source_locator": "The Greene Light, 1949, printed p. 3, faculty",
+    "review": "Yearbook page read. District 13’s location is not given.",
+    "places": [
+      {"place": "Smithville Flats", "county": "Chenango", "level": "locality", "as_written": "Smithville Flats", "role": "school with teachers assigned"},
+      {"place": "Brisben", "county": "Chenango", "level": "locality", "as_written": "Brisben", "role": "school with teachers assigned"}
+    ]
+  }
+]
