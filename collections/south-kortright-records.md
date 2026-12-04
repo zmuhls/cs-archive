@@ -1,9 +1,15 @@
 ---
 layout: single
 title: "South Kortright School District Records (Roll 13)"
-description: "Microfilm records from South Kortright Central School District, Delaware County (86 pages)"
+description: "Microfilm records from South Kortright Central School District, Delaware County (43 pages, each read twice)"
 permalink: /collections/south-kortright-records/
 toc: true
+machine_text: true
+reading_note: "Each page appears twice below: two separate machine readings of the same photograph. Where the two differ, the photograph decides."
+scan_url: "https://media.githubusercontent.com/media/zmuhls/cs-archive/main/raw/scans/NYS%20Archives/A4645/South-Kortright-Roll-13.pdf"
+checked_note: "Two entries from these records have been read against the scan."
+checked_link: "/map/#q=stamford"
+checked_link_text: "See them on the map"
 toc_label: "Pages"
 toc_icon: "scroll"
 ---

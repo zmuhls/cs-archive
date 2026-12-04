@@ -8,6 +8,7 @@ organized collection of documents related to the New York State Teachers Associa
 
 import csv
 import json
+import re
 from collections import defaultdict
 from pathlib import Path
 from typing import Dict, List, Optional
@@ -220,7 +221,10 @@ def format_artifact_url(artifact_group_id: str, jekyll: bool = False) -> str:
         return ""
 
     if jekyll:
-        return "{{ '/artifacts/" + artifact_group_id + "/' | relative_url }}"
+        # Jekyll builds item pages at /artifacts/:name/, and :name is slugified (S0024_1 -> s0024-1).
+        # The public host is case-sensitive, so the link has to use the same form.
+        page_name = re.sub(r"[^a-z0-9]+", "-", artifact_group_id.lower()).strip("-")
+        return "{{ '/artifacts/" + page_name + "/' | relative_url }}"
     else:
         return f"https://github.com/{GITHUB_REPO}/blob/{BRANCH}/_artifacts/{artifact_group_id}.md"
 

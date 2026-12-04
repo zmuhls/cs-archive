@@ -4,6 +4,11 @@ title: "District Consolidation Data (Counties 100-116)"
 description: "Statistical tables documenting school district consolidation across New York State counties (116 pages)"
 permalink: /collections/district-consolidation-data/
 toc: true
+machine_text: true
+scan_url: "https://media.githubusercontent.com/media/zmuhls/cs-archive/main/raw/scans/NYS%20Archives/B0494/District-Consolidation-Data_100-116.pdf"
+checked_note: "Sixty-one entries from this register have been compared with the scan, and every page is indexed by county."
+checked_link: "/map/#collection=ledger"
+checked_link_text: "See the checked entries on the map"
 toc_label: "Pages"
 toc_icon: "table"
 ---
@@ -215,7 +220,7 @@ Tarrytown - D. Tarrytown
 
 Below is the transcription of the tabular data from the document, preserving the structure and formatting as requested:
 
-```
+
 Broom County
 
 Consolidated Districts
@@ -265,7 +270,7 @@ Consolidated Districts
 
 Below is the transcription of the tabular data from the document, preserving the structure and formatting as requested:
 
-```
+
 | No. of Girt | NAME OF TOWN | DATE OF ORGANIZING MEETING | DATE ON WHICH PAPERS WERE APPROVED AT DEPARTMENT | REMARKS |
 |-------------|--------------|-----------------------------|--------------------------------------------------|---------|
 |             |              | Day Month Year              | Day Month Year                                   |         |
@@ -364,7 +369,7 @@ Below is the transcription of the tabular data from the document, preserving the
 
 Below is the transcription of the tabular data from the document, preserving the structure and formatting as requested:
 
-```
+
 20
 
 Browne
@@ -499,7 +504,7 @@ Town School Units
 |-------------|--------------|--------------------------------------------|------------------------|--------------------------------------------------|---------------|---------|
 | 1           | Dayton       |                                            | U.F.S. 2 and 3,4,7 + 10 Dayton        |                                                  |               |         |
 | 2           | Dayton       |                                            | U.F.S. 9 and 1,5,6,8 Dayton           |                                                  |               |         |
-```
+
 
 **Notes:**
 - The "DATE OF SCHOOL MEETING ORGANIZING DISTRICT" and "DATE OF WHICH PAPERS WERE APPROVED AT DEPARTMENT" columns are blank in the provided image.
@@ -663,7 +668,7 @@ Union Free Schools
 | 6               | Ledyard      | 9                                           | May | 1919 |                                                   |       |      | 5                         |                                                                                                                  |
 | 4               | Locke        | 17                                          | September | 1918 | 3                                                 |       |      |                           |                                                                                                                  |
 | 16              | Sterling     |                                             |       |      |                                                   |       |      |                           | The papers on fileder                                                                                           |
-```
+
 
 ### Notes:
 - The table is structured with columns for district number, town name, dates of school meetings, approval dates, number of members, and remarks.
@@ -748,7 +753,7 @@ Below is the transcription of the tabular data from the document, preserving the
 
 Below is the transcription of the tabular data from the provided document, maintaining the structure and formatting as requested:
 
-```
+
 | No. of | NAME OF TOWN | DATE OF SCHOOL MEETING ORGANIZING DISTRICT | DATE ON WHICH PAPERS WERE APPROVED AT DEPARTMENT | REMARKS |
 |--------|--------------|---------------------------------------------|--------------------------------------------------|---------|
 |        |              | Day    | Month | Year | Day    | Month | Year |         |
@@ -846,7 +851,7 @@ Union Free Schools
 | 3               | North Harmony    | 9     May     1919                         |                                                  | 5             |         |
 | 4               | Ellery           | 13    May     1924                         |                                                  | 3             |         |
 | 2               | Harmony (#16)    | 5     October 1704*                        |                                                  |               |         |
-```
+
 
 **Notes:**
 - The handwritten entry for "Harmony (#16)" and the date "5 October 1704*" appears to be an anomaly or error, as it predates the other entries by over a century and is likely a mislabeling or unrelated entry.
@@ -876,7 +881,7 @@ Town School Units
 |             |              | U.F.S. 7 and 4,8,9,10 Stockton |                                    |        |
 | 14          | Hannover     |     |       |      |      |       |      | 5      |
 |             |              | Affidavit Fileder |                                    |        |
-```
+
 
 **Notes:**
 - The table headers are preserved as per the original document.
@@ -1131,7 +1136,7 @@ Union Free Schools
 | 2               | Virgil               | 3     May     1920                           | [blank]                                          | 5            |         |
 | 8               | Veteran              | [blank] (2)                                | [blank]                                          | [blank]      |         |
 | 6               | Elmstattle           | 7     May     1946                           | [blank]                                          | 6            |         |
-```
+
 
 **Notes:**
 - The handwritten "2" next to "Virgil" is included in the "No. of district" column.
@@ -1706,7 +1711,7 @@ Chenango County
 | 1               | Atelbi       | Effective October 31, 1945          |                                                  | CRS              |
 | 1               | German       | Effective November 20, 1945        |                                                  | CRS              |
 | 1               | Cincinnati - extt. |                          |                                                  | /Cincinnati      |
-```
+
 
 **Notes:**
 
@@ -1735,7 +1740,7 @@ Union Free Schools
 | 2               | Saranac        | 27    September 1916                       |                                                  | 3              |         |
 | 13              | Plattsburgh    | 17    January  1917                        |                                                  | 5              |         |
 | 5               | Chazy          | 27    June     1912                        |                                                  |                |         |
-```
+
 
 **Notes:**
 
@@ -1764,7 +1769,7 @@ Town School Units
 |             |              | Day    Month    Year                      | Day    Month    Year                            |         |
 | 1           | Dannemora    | U.F.S. 1 and 243                           | [blank]                                          |         |
 | 2           |              | U.F.S. 4 and 5                             | [blank]                                          |         |
-```
+
 
 **Notes:**
 
@@ -1924,7 +1929,7 @@ Central Rural Schools
 
 Below is the transcription of the tabular data from the document, preserving the structure and formatting as requested:
 
-```
+
 Clinton County
 Consolidated Districts
 
@@ -2023,7 +2028,7 @@ Consolidated and Central Districts
 | 14           | Saranac      | 1     July    1943 | 1 July 1943                                      |                |         |
 | 17           | Saranac      | 1     July    1943 | 1 July 1943                                      |                |         |
 |              | Saranac and Black Brook | 1     Sept    1944 |                | CRS. 1 Saranac |         |
-```
+
 
 **Notes:**
 
@@ -2074,7 +2079,7 @@ Town School Units
 |             |              | Day | Month | Year | Day | Month | Year |                      |         |
 | 1           | Kinderhook   | U.F.S. 1 and nos. 6 + 7                        | [blank]                                          | [blank]                |         |
 | 2           | "            | U.F.S. 2 and nos. 3, 4, 5 + 8                 | [blank]                                          | [blank]                |         |
-```
+
 
 **Notes:**
 
@@ -2359,7 +2364,7 @@ Town School Units
 | 2           | "              | U.F.S. 21 and 5, 7, 8, 14 + 19             | [blank] | [blank] |
 | 1           | Stamford       | U.F.S. 1 and dist. no. 7                   | [blank] | [blank] |
 | 2           | "              | U.F.S. 4 and 2, 3, 5, 6, 8, 9 + 10         | [blank] | [blank] |
-```
+
 
 **Notes:**
 
@@ -2431,7 +2436,7 @@ Below is the transcription of the tabular data from the document, preserving the
 
 Below is the transcription of the tabular data from the document, preserving the structure and formatting as requested:
 
-```
+
 | No. of dist. | NAME OF TOWN | DATE OF SCHOOL-MAKING OR REORGANIZING DISTRICT | DATE ON WHICH PAPERS WERE APPROVED AT DEPARTMENT | REMARKS |
 |--------------|--------------|------------------------------------------------|--------------------------------------------------|---------|
 | 4 + 1916     | J Franklin   | 23 May 1930                                    | Cont. to take effect Sept. 1, 1930               | No of new dist. C.R.S. 16 Franklin, Meridith, La. Precincts. |
@@ -2545,7 +2550,7 @@ Union Free Schools
 | 4               | Washington       | 18    April   1892                         | [blank]                                          | 3               | [blank] |
 | 10              | Stanford         | 7     June    1921                         | [blank]                                          | 3               | [blank] |
 | 4               | Poughkeepsie     | 30    October 1875                         | [blank]                                          | 3               | [blank] |
-```
+
 
 **Notes:**
 - The handwritten notes on the left margin ("WDS #2" and "104271") are not included in the table as they are not part of the structured data.
@@ -2647,7 +2652,7 @@ Dutchess County
 | C.S. 8           | North East   | Cons with 6 North East, U.T.               | Aug 7, 1952 | 6 North East |
 | 7                |              |                                            | Apr 11, 1951 | 6 Amex |
 | 2                |              |                                            | June 30, 1953 | 2 Amex |
-```
+
 
 **Notes:**
 
@@ -2689,7 +2694,7 @@ Union Free Schools
 | 4               | Cheektowaga          | 28     November 1945                     | 11     January   1946                            | 1946          |         |
 | 5               | West Seneca          | 29     November 1945                     | 29     November 1945                             | 1945          |         |
 | 2               | Cheektowaga          | 29     March    1949                     | 25     April    1949                            | 1949          |         |
-```
+
 
 **Notes:**
 
@@ -2710,7 +2715,7 @@ Union Free Schools
 
 Below is the transcription of the tabular data from the document, preserving the structure and formatting as requested:
 
-```
+
 | No. of dist. | NAME OF TOWN | DATE OF SCHOOL MEETING ORGANIZING DISTRICT | DATE ON WHICH PAPERS WERE APPROVED AT DEPARTMENT | No. new dist. | REMARKS |
 |--------------|--------------|---------------------------------------------|--------------------------------------------------|---------------|---------|
 |              |              | Day Month Year                              | Day Month Year                                   |               |         |
@@ -2838,7 +2843,7 @@ Erie County
 | 4               | Aurora       |  |  |  |  | Aug 5, 1953 |  | 1 | "      |         |
 | 5               | Aurora       |  |  |  |  | Aug 7, 1954 |  | 1 | "      |         |
 | 7               | Aurora       |  |  |  |  | Aug 26, 1954 |  | 1 | "      |         |
-```
+
 
 **Notes:**
 
@@ -3012,7 +3017,7 @@ Union Free Schools
 | 1               | Fort Covington   | 3      | October | 1864 |        |       |      | 9       |         |
 | 1               | Harrietstown     | 20     | January | 1890 |        |       |      | 5       |         |
 | 16              | Burke            |        |       |      |        |       |      |         | In papers |
-```
+
 
 **Notes:**
 
@@ -3310,7 +3315,7 @@ Union Free Schools
 | 8               | Hunter           | 7     June    1922                          |                                                  | 5               |         |
 | 1               | Athens           | 1913                                       |                                                  | 1               |         |
 | 3               | Catahooee        | 1900                                       |                                                  | 3               |         |
-```
+
 
 **Notes:**
 
@@ -3381,7 +3386,7 @@ Examples of handwritten notes:
 - "1 June 1931 to take effect 1 Sept. 1931"
 - "1 March 1937 to take effect 1 July 1937"
 - "1 March 1937 to take effect 1 July 1937"
-```
+
 
 ### Notes:
 - The handwritten notes are not formatted in a tabular structure but are written in cursive handwriting.
@@ -3431,7 +3436,7 @@ Union Free Schools
 |-----------------|--------------|--------------------------------------------|----|----|----------------------------------------------------|----|----|-----------------|---------|
 |                 |              | Day                                        | Month | Year | Day                                                | Month | Year |                 |         |
 | 2               | Long Lake    | 18                                         | December | 1920 | [blank]                                            | [blank] | 5  | [blank]         | [blank] |
-```
+
 
 ### Notes:
 - The table is structured with clear column headers.
@@ -3467,7 +3472,7 @@ Consolidated Districts
 | 1+2             | Morehouse (Fulton Co.) | Effective October 17, 1945              | [blank]                                          | 2 Morehouse    |         |
 | C.R.S.          | Long Lake x Arietta District 7025, 1947, Meeting held April 27, 1948 | 1 Long Lake | [blank]                                          | 1 Arietta      |         |
 | 1,2,3           | Arietta | Meeting Nov. 1948 Effective Feb. 1, 1949 | [blank]                                          | 1 Arietta      |         |
-```
+
 
 **Notes:**
 
@@ -3498,7 +3503,7 @@ Union Free Schools
 | 1               | Stark          | 18    November 1930                        | Dec.12 1930                                      | 3            |                                            |
 | 1               | Frankfurt      | 28    Oct.    1907                         |                                                  | 2            | Herkimer                                   |
 | 2               | Herkimer       | 17    June    1948                         |                                                  |              |                                            |
-```
+
 
 **Notes:**
 
@@ -3533,7 +3538,7 @@ Town School Units
 |             |              | Day | Month | Year | Day | Month | Year |                      |         |
 | 1           | Newport      | U.F.S. 1 and 2, 4, 5, 6                                     | [blank]                                          | [blank]              |         |
 | 2           | "            | " 8                                                         | 3                                                | [blank]              |         |
-```
+
 
 **Notes:**
 - The table structure is preserved with vertical bars (`|`) separating columns.
@@ -3672,7 +3677,7 @@ Consolidated C.R.S. districts
 | 3            | St. Johnsville (Montgomery Co.) | Effective August 1, 1945 |                                                  |                  |
 | 3            | St. Johnsville (Montgomery Co.) | Effective October 1, 1945 |                                                  |                  |
 | 1            | Winfield       | Effective October 1, 1945                  |                                                  | C.R.S. 1 Winfield |
-```
+
 
 This transcription preserves the table structure, column alignment, and handwritten content as seen in the original document. The handwritten entries are transcribed exactly as they appear, including dates, names, and other details. Pre-printed text is maintained in headers and labels, while filled-in text is included in the appropriate cells. Blank fields are indicated as `[blank]` where no information is present.
 
@@ -3734,7 +3739,7 @@ Town School Units
 | 1    | Rutland      | 5                                          | 3,G,7,11,12,13,14 & 15                           |         |
 | 2    |              | 7                                          | 4,5 & 12                                         |         |
 |      |              | 8                                          | 1,2,3,G,9,10 & 11                                |         |
-```
+
 
 **Notes:**
 
@@ -3886,7 +3891,7 @@ Below is the transcription of the tabular data from the document, preserving the
 
 Below is the transcription of the tabular data from the provided document, maintaining the structure and formatting as requested:
 
-```
+
 152
 Jefferson County
 
@@ -4036,7 +4041,7 @@ Union Free Schools
 | 6               | Osceola        | 24     | March   | 1920   |        |         |        | 5                       |         |
 | 10              | Lewis          | 10     | April   | 1923   |        |         |        | 3                       |         |
 | 16              | Denmark        | 2      | June    | 1924   |        |         |        | 3                       |         |
-```
+
 
 **Notes:**
 
@@ -4169,7 +4174,7 @@ Consolidated and Central Districts
 | 16              | Martinsburg (con. N. S.) | Effective date Aug 24, 1949 | 15. Martinsburg |
 | 17              | Serins (con. N. S.) | Effective date Aug 27, 1949 | 1. Serins |
 | 18              | Montague (con. N. S.) | 7 Oct. 1951 | 6. Montague |
-```
+
 
 **Notes:**
 
@@ -4202,7 +4207,7 @@ Union Free Schools
 | 7               | York           | 6     July  1903                             |                                                  | 5                 |         |
 | 9               | Lima           | 26    August 1918                            |                                                  | 5                 |         |
 | 4               | Conesus        | 9     May   1922                             |                                                  | 3                 |         |
-```
+
 
 **Notes:**
 - The table is structured with columns for district number, town name, date of school meeting, approval date, number of schools, and remarks.
@@ -4352,7 +4357,7 @@ Union Free Schools
 | 1               | Smithfield     | 25    June    1896                         |                                                  | 5             |         |
 | 3               | Hamilton       | 22    October 1912                         |                                                  | 5             |         |
 | 1               | Fenner         | 21    October 1896                         |                                                  | 9             |         |
-```
+
 
 **Notes:**
 - The table is structured with columns for "No. of District," "Name of Town," "Date of School Meeting Organizing District," "Date on which Papers were Approved at Department," "No. of School," and "Remarks."
@@ -4506,7 +4511,7 @@ Below is the transcription of the tabular data from the document, preserving the
 
 Below is the transcription of the tabular data from the document, preserving the structure and formatting as requested:
 
-```
+
 Madison County
 Page 173
 
@@ -4607,7 +4612,7 @@ Union Free Schools
 | 4               | Irondequoit      | 25     June     1946                      | [blank]                                          | 4             |         |
 | 4               | Gates            | 17     April    1947                      | [blank]                                          | 4             |         |
 | 7               | Brighton         | 6      June     1947                      | [blank]                                          | 7             |         |
-```
+
 
 **Notes:**
 
@@ -4759,7 +4764,7 @@ Union Free Schools
 | 12              | Amsterdam        | 24    March   1866                           |                                                  | 3               |                             |
 | 7               | Anajoharie       | 34    October 1872                           |                                                  |                 |                             |
 | 3               | Palestine        | 30    June    1918                           |                                                  |                 | (Copy of papers filed Feb 15/62) |
-```
+
 
 ### Notes:
 - The table is structured with clear column headers.
@@ -4787,7 +4792,7 @@ Union Free Schools
 | 12              | Amsterdam        | 24 March 1866                              |                                                  | 3                        |                                  |
 | 7               | Anajoharie       | 24 October 1872                            |                                                  |                          |                                  |
 | 3               | Palekane         | 30 June 1948                               |                                                  |                          | (Copy of papers filed 1945/62)  |
-```
+
 
 ### Notes:
 - The table is structured with columns for "No. of District," "Name of Town," "Date of School Meeting Organizing District," "Date on which Papers were Approved at Department," "No. of Board of Trustees," and "Remarks."
@@ -4869,7 +4874,7 @@ Consolidated Districts
 | U.S.S. 4, 7, 25, 29 | Hempstead | Established as a Central High School        | Meeting held 25 Sept. 1934                      |              | C.H.S. 3 Hempstead |
 |                  |              |                                             | C.H.S. 1 Mar. 1934 Designation of dist. as Central High School District No. 3 of the Town of Hempstead, Nassau Co. Mar. 1934. |              |           |
 | 19               | Oyster Bay   | Effective date June 6, 1950                 |                                                  |              | 19 Oyster Bay |
-```
+
 
 ### Notes:
 - The table is transcribed with column headers and filled-in data as per the handwritten entries.
@@ -4930,7 +4935,7 @@ Union Free Schools
 | 26              | Hempstead          | 21    February 1951                          | 23    February 1951                                | 1951    |
 | 11              | Oyster Bay etc     | 1     July 1952                              | 15    July 1952                                    | 1952    |
 | 13              | Oyster Bay         | 5     December 1952                          | 8     December 1952                                | 1952    |
-```
+
 
 **Notes:**
 
@@ -4992,7 +4997,7 @@ Union Free Schools
 | 26              | Hempstead          | 21    February 1951                          | 23    February 1951                              | 1951    |
 | 11              | Oyster Bay etc     | 1     July 1952                              | 15    July 1952                                  | 1952    |
 | 13              | Oyster Bay         | 5     December 1952                          | 8     December 1952                              | 1952    |
-```
+
 
 ### Notes:
 - **Pre-printed Text:** Headers and column labels are pre-printed.
@@ -5033,7 +5038,7 @@ Consolidated Districts
 | C.H.S.        |              |                                             |                                                  |            |
 | U.S.S. 4, T.25, 29 Hempstead established as a Central High School Meeting held 25 Sept. 1934. Formation of C.H.S. (Mar. 1934) Designation of dist. as Central High School District no. 3 of the Town of Hempstead, Nassau Co. 1 Mar. 1934 |              |                                             |                                                  | C.H.S. 3 Hempstead |
 | 19 Oyster Bay |              | Effective date June 6, 1950                 |                                                  | 19 Oyster Bay |
-```
+
 
 **Notes:**
 
@@ -5065,7 +5070,7 @@ Union Free Schools
 | 18              | Royalton     | 1                                          | March | 1917 | [blank]                                           | [blank] | [blank] | 5                        |         |
 | 4               | Niagara      | 14                                         | August | 1925 | [blank]                                           | [blank] | [blank] | 5                        |         |
 | 6               | Fort Erie    | 26                                         | August | 1947 | [blank]                                           | [blank] | [blank] | 6                        |         |
-```
+
 
 ### Notes:
 - The table is structured with columns for district number, town name, date of school meeting, date of approval, number of trustees, and remarks.
@@ -5248,7 +5253,7 @@ Below is the transcription of the tabular data from the provided document, maint
 
 Below is the transcription of the tabular data from the document, preserving the structure and formatting as requested:
 
-```
+
 | No. of | NAME OF TOWN | DATE OF SCHOOL-MASTERS | DATE ON WHICH PAPERS WERE | AMOUNT | No. of new |
 |--------|--------------|------------------------|----------------------------|--------|------------|
 |        |              | ARRANGING DISTRICT     | APPROVED AT DEPARTMENT     |        | dist.      |
@@ -5505,7 +5510,7 @@ Union Free Schools
 | 3               | Cicero         | 3      May     1926                        |                                                  | 3               |         |
 | 4               | Salina         | 21     June    1927                        |                                                  | 3               |         |
 | 4               | Geddes         | 14     July    1926                        | 7      August   1926                            | 3               |         |
-```
+
 
 **Notes:**
 
@@ -5551,7 +5556,7 @@ Town School Units
 
 Below is the transcription of the document, preserving the table structure and formatting as requested:
 
-```
+
 213
 Onondaga County
 Consolidated Districts
@@ -5623,7 +5628,7 @@ Consolidated Districts
 
 Below is the transcription of the tabular data from the provided document, maintaining the structure and formatting as requested:
 
-```
+
 214
 
 Onondaga County
@@ -5702,7 +5707,7 @@ Ouadaga County
 |                  |              | Day                                        | Month | Year | Day                                               | Month | Year |         |
 | Com. 1           | Dewitt       | annned to Common                           | 3  |    | Dewitt                                            | Aug1 | 1954 (state) | 3 DeWitt |
 | 2                | DeWitt       |                                            |    |    | 3                                               | DeCita | Aug1 1954 (a.) | 3 DeWitt |
-```
+
 
 **Notes:**
 
