@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+<head>
+{% include head.html %}
+</head>
+<body{% if page.body_class %} class="{{ page.body_class }}"{% endif %}>
+<a class="skip" href="#main">Skip to content</a>
+{% include masthead.html %}
+<main id="main">
+{{ content }}
+</main>
+{% unless page.no_footer %}{% include footer.html %}{% endunless %}
+</body>
+</html>

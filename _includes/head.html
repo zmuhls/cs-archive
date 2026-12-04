@@ -1,0 +1,12 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>{% if page.title and page.title != site.title %}{{ page.title | strip_html }} | {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ page.description | default: site.description | strip_html | strip_newlines | truncate: 200 }}">
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+{% if page.atlas %}<link rel="stylesheet" href="{{ '/assets/vendor/leaflet/leaflet.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/atlas/atlas.css' | relative_url }}">
+<script defer src="{{ '/assets/vendor/leaflet/leaflet.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/atlas/geo.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/atlas/atlas-data.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/atlas/atlas.js' | relative_url }}"></script>{% endif %}
