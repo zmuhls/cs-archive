@@ -1,0 +1,30 @@
+---
+layout: default
+title: County accounts
+description: A short, sourced account of common-school history for each of New York's 62 counties, with the places each account names.
+permalink: /counties/
+---
+{% assign atlas = site.data.atlas %}
+<div class="page">
+  <header class="page-head">
+    <h1>County accounts</h1>
+    <p class="lede">{{ page.description }}</p>
+  </header>
+  <div class="notice"><p><strong>What these are.</strong> Each account draws on local histories, state plans and the state register. They give context for a county. They are not a transcription of the register, which survives here for only {{ atlas.counts.ledger_counties }} counties.</p></div>
+  <ul class="index-nav" aria-label="Counties">
+    {% for c in atlas.counties %}<li><a href="#{{ c.slug }}">{{ c.name }}</a></li>{% endfor %}
+  </ul>
+  {% for c in atlas.counties %}{% assign account = atlas.accounts[c.name] %}
+  <section class="county-block" id="{{ c.slug }}">
+    <h2>{{ c.name }} County</h2>
+    <p class="small"><a href="{{ '/map/' | relative_url }}#county={{ c.name | url_encode }}">Show on the map</a>, {{ c.records }} records{% if c.places > 0 %} &nbsp; <a href="{{ '/places/' | relative_url }}#{{ c.slug }}">{{ c.places }} places</a>{% endif %}</p>
+    <div class="prose">
+      {% for para in account.paragraphs %}<p>{{ para | escape }}</p>{% endfor %}
+      {% if account.places.size > 0 %}<p class="small">Places named: {% for link in account.places %}<a href="{{ '/map/' | relative_url }}#place={{ link.id }}">{{ link.as_written }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}.</p>{% endif %}
+      <ol class="sources">
+        {% for s in account.sources %}<li><a href="{{ s.url }}">{{ s.title | escape }}</a>. {{ s.locator | escape }}</li>{% endfor %}
+      </ol>
+    </div>
+  </section>
+  {% endfor %}
+</div>
