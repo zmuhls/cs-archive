@@ -1,5 +1,8 @@
 # Common School Archive atlas
 
+> **Frozen snapshot.** The maintained map is at `/map/` on the main site and is built from `atlas/data/` by `pipeline/scripts/build_atlas_index.py`. This folder stays as the offline copy handed over in November 2026. Its `index.html` forwards to `/map/` when served from the public site, keeping `#county=` and `#period=` links working; opened from disk it runs as before.
+
+
 An offline-first Leaflet atlas for studying New York State's common schools, district organization, and the administrative record. **Open `index.html` in a browser after extracting this folder.** A static HTTP server is optional: `python3 -m http.server 8000` from this folder, then open http://localhost:8000. There is no account, database, tile server, CDN call, or runtime network requirement. Source links require internet access when opened.
 
 ## What the atlas shows
