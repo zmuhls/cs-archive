@@ -11,7 +11,11 @@
 (function () {
   if (!/\.github\.io$/.test(location.hostname)) return;
   var path = location.pathname.replace(/research\/common-school-handoff\/atlas\/(index\.html)?$/, 'map/');
-  if (path !== location.pathname) location.replace(path + location.hash);
+  if (path === location.pathname) return;
+  // A path that starts with two slashes would be read as another host, so keep exactly one
+  // and forward only when the address stays on this site.
+  var target = new URL('/' + path.replace(/^\/+/, '') + location.hash, location.origin);
+  if (target.origin === location.origin) location.replace(target.href);
 })();
 </script>
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
