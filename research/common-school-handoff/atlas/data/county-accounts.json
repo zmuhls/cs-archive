@@ -642,7 +642,10 @@
   },
   "Monroe": {
     "paragraphs": [
-      "Clarkson’s school history includes both an academy and a network of local districts. The town’s architectural survey dates the surviving brick academy building to 1853, after the earlier academy burned in 1852. The 1869–70 county gazetteer gives a broader picture of the town: for the year ending September 30, 1868, it reports ten school districts employing eleven teachers, 477 children attending, and average attendance of 204. Records also survive for a cross-town district: the University at Albany holds minutes and reports of Kendall and Hamlin District 8, formerly Clarkson (or Union) and Kendall District 12, dated 1838–1920. Those surviving materials document a different district, not necessarily the academy."
+      "Clarkson’s school history includes both an academy and a network of local districts. The town’s architectural survey dates the surviving brick academy building to 1853, after the earlier academy burned in 1852. The 1869–70 county gazetteer gives a broader picture of the town: for the year ending September 30, 1868, it reports ten school districts employing eleven teachers, 477 children attending, and average attendance of 204. Records also survive for a cross-town district: the University at Albany holds minutes and reports of Kendall and Hamlin District 8, formerly Clarkson (or Union) and Kendall District 12, dated 1838–1920. Those surviving materials document a different district, not necessarily the academy.",
+      "Wheatland District No. 10 (North Road): George E. Slocum’s later history gives two dates for the division. His account on pages 102–103 expressly dates it to 1843; on page 55 he places it two years after the 1842 construction of the Scottsville school, implying 1844. The accounts agree that the western portion went to the Garbutt district and the eastern portion to Scottsville District No. 1. Slocum reports that the east portion included the old schoolhouse and that its bricks were reused in the 1844 Scottsville addition. The addition is a separate event from the legal division. Neither account establishes a surveyed boundary or a precise schoolhouse location. [4] [5]",
+      "Why the dates may differ: the contemporary state digest explains that if trustees did not consent to an alteration, the existing districts continued unchanged until three months after written notice was served. The law directed the town clerk to record the superintendent’s proceedings. A late-1843 order could therefore have taken effect in 1844, but no order, consent or notice for No. 10 has been verified. Both dates remain in view without assigning either to a specific legal step. [6] In Williams v. Larkin (1846), a different case, the court held that one transfer took effect immediately with trustee consent and noted that two transfers ordered together could take effect at different times. Check consent or notice separately for the Garbutt and Scottsville transfers. [11]",
+      "Local records to check: Wheatland School Papers, vol. 22, has an 1843 section (PDF pp. 290–356) and an 1844 section (pp. 358–419). Compare Garbutt and Scottsville trustees’ reports and look for the recorded order, consent or proof of service in the town clerk’s proceedings. The 1834–1860 supervisors’ book and the 1842–1843 town audits provide parallel checks; the District No. 1 attendance register for 1850–1854 is a later operating record, not proof of the split date. None of these leads establishes the boundaries or warrants a new site marker. [7] [8] [9] A separate comparison is Scottsville’s annexation of District No. 2. Slocum describes a contested annexation in 1868 and a new building on Brown’s Avenue the following year. Check Wheatland School Papers, vol. 24 (1860–1884), for the local proceedings. This later case does not date the No. 10 split. [5] [10]"
     ],
     "sources": [
       {
@@ -659,6 +662,46 @@
         "locator": "Abstract, scope and content, biographical/historical",
         "title": "Kendall and Hamlin District 8 records finding aid",
         "url": "https://archives.albany.edu/description/catalog/mss084"
+      },
+      {
+        "title": "George E. Slocum, Wheatland: A Brief Sketch of Its History",
+        "url": "https://www.libraryweb.org/~digitized/books/Wheatland_Monroe_County_NY_a_Brief_Sketch.pdf#page=103",
+        "locator": "Pp. 102–103, explicit 1843 date and division"
+      },
+      {
+        "title": "Slocum’s school history, reprinted in Skivington’s expanded volume 4",
+        "url": "https://www.libraryweb.org/~digitized/Wheatland/Slocum/Wheatland_Monroe_County_NY_Skivington_1940_vol_4.pdf#page=58",
+        "locator": "P. 55, relative chronology, 1844 addition and reused bricks, and later annexation"
+      },
+      {
+        "title": "Samuel S. Randall, A Digest of the Common School System of the State of New-York (1844)",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Books_from_the_Library_of_Congress_%28IA_digestofcommonsc00rand%29.pdf#page=100",
+        "locator": "PDF pp. 98–101, town proceedings, trustee consent and notice"
+      },
+      {
+        "title": "Wheatland School Papers, vol. 22",
+        "url": "https://www.libraryweb.org/~digitized/Wheatland/Records/Wheatland_records_vol._22_school_papers_1835-1844.pdf#page=289",
+        "locator": "Vol. 22, 1835–1844; PDF pp. 290–356 and 358–419"
+      },
+      {
+        "title": "Rochester Public Library, Wheatland Historical Association Digital Collections",
+        "url": "https://roccitylibrary.org/digital-collections/wheatland-historical-association-digital-collections/",
+        "locator": "Official records: supervisors’ book, District No. 1 attendance register, school papers"
+      },
+      {
+        "title": "Wheatland Town Audits, vol. 4",
+        "url": "https://www.libraryweb.org/~digitized/Wheatland/Records/Wheatland_records_vol._4_town_audits.pdf#page=1",
+        "locator": "Vol. 4, 1842 accounts and February 1843 audit"
+      },
+      {
+        "title": "Wheatland School Papers, vol. 24",
+        "url": "https://www.libraryweb.org/~digitized/Wheatland/Records/Wheatland_records_vol._24_school_papers_1860-1884.pdf",
+        "locator": "Vol. 24, local records for the 1868 annexation lead"
+      },
+      {
+        "title": "Williams v. Larkin (New York Supreme Court, 1846)",
+        "url": "https://hallapproved.com/ny/cases/supreme-court/1846/5620293/",
+        "locator": "3 Denio 114, 116; comparable case, not a ruling on Wheatland"
       }
     ]
   },
