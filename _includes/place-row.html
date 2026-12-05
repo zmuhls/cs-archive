@@ -1,0 +1,21 @@
+{% assign p = include.place %}{% assign atlas = site.data.atlas %}
+<div class="place-row" id="{{ p.id }}">
+  <div>
+    <h3><a href="{{ '/map/' | relative_url }}#place={{ p.id }}">{{ p.name }}</a></h3>
+    <span class="tag{% if p.precision == 'unresolved' %} warn{% endif %}">{% assign prec = atlas.precisions | where: "key", p.precision | first %}{{ prec.label }}</span>
+  </div>
+  <div>
+    {% if p.precision == 'unresolved' %}<p class="why">Why there is no pin: {{ p.note }}</p>
+    {% else %}<p class="why">Pin from: <a href="{{ p.coord_source_url }}">{{ p.coord_source }}</a>{% if p.note %}. {{ p.note }}{% endif %}</p>{% endif %}
+    {% if p.records.size > 0 %}<ul>
+      {% for rid in p.records %}{% assign r = atlas.records | where: "id", rid | first %}<li><a href="{{ '/map/' | relative_url }}#record={{ r.id }}">{{ r.title }}</a>, {{ r.event_label }}</li>{% endfor %}
+    </ul>{% endif %}
+    {% if p.items.size > 0 %}<ul>
+      {% for iid in p.items %}{% assign item = site.artifacts | where: "artifact_id", iid | first %}<li>Item: <a href="{{ item.url | relative_url }}">{{ item.title | remove: '"' }}</a></li>{% endfor %}
+    </ul>{% endif %}
+    {% if p.leads.size > 0 %}<ul>
+      {% for lid in p.leads %}{% assign lead = atlas.leads | where: "id", lid | first %}<li>Open question: {{ lead.question }}{% if lead.source_url %} <a href="{{ lead.source_url }}">{{ lead.source_label }}</a>{% endif %}</li>{% endfor %}
+    </ul>{% endif %}
+    {% if p.accounts.size > 0 %}<p class="why">Named in the account of {% for name in p.accounts %}<a href="{{ '/counties/' | relative_url }}#{{ name | slugify }}">{{ name }} County</a>{% unless forloop.last %}, {% endunless %}{% endfor %}.</p>{% endif %}
+  </div>
+</div>

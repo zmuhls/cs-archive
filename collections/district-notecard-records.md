@@ -1,9 +1,12 @@
 ---
 layout: single
 title: "District Notecard Records"
-description: "Index notecards cataloging school district information from NYS Archives Series B0594 (126 pages)"
+description: "Index notecards cataloging school district information from NYS Archives Series B0594 (63 cards, each read twice)"
 permalink: /collections/district-notecard-records/
 toc: true
+machine_text: true
+reading_note: "Each page appears twice below: two separate machine readings of the same photograph. Where the two differ, the photograph decides."
+scan_url: "https://media.githubusercontent.com/media/zmuhls/cs-archive/main/raw/scans/NYS%20Archives/B0594/District-Notecard-Records.pdf"
 toc_label: "Pages"
 toc_icon: "sticky-note"
 ---

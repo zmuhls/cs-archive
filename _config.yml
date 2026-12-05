@@ -12,11 +12,9 @@ url: "https://zmuhls.github.io"
 baseurl: "/cs-archive"  # GitHub Actions workflow overrides this during build
 repository: "zmuhls/cs-archive"
 
-# Theme
-# Use gem locally, remote_theme on GitHub Pages
-theme: minimal-mistakes-jekyll
-remote_theme: mmistakes/minimal-mistakes@4.26.2
-minimal_mistakes_skin: "default"
+# Layouts and styles live in this repository (_layouts, _includes, assets/css).
+# No remote theme: the map, essay and item pages share one stylesheet.
+theme: null
 
 # Build Settings
 markdown: kramdown
@@ -25,11 +23,8 @@ permalink: /:collection/:name/
 
 # Plugins
 plugins:
-  - jekyll-paginate
   - jekyll-sitemap
   - jekyll-feed
-  - jekyll-include-cache
-  - jekyll-remote-theme
 
 # Collections
 collections:
@@ -44,23 +39,11 @@ defaults:
       type: artifacts
     values:
       layout: artifact
-      sidebar:
-        nav: "archive"
   - scope:
       path: ""
       type: pages
     values:
       layout: single
-      sidebar:
-        nav: "archive"
-
-# Pagination
-paginate: 24
-paginate_path: /page:num/
-
-# Search
-search: true
-search_full_content: true
 
 # Analytics (optional - configure later)
 # analytics:
@@ -113,6 +96,8 @@ exclude:
   - .env
   - tinker-cookbook/
   - tmp/
+  - atlas/
+  - assets/maps/   # earlier standalone map prototype, replaced by /map/
 
 # Explicitly include thumbnail assets for use in cards/galleries
 include:

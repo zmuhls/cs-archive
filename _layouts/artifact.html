@@ -1,843 +1,120 @@
 ---
 layout: default
 ---
-
-<article class="artifact-page">
-  <header class="artifact-header">
-    <h1 class="artifact-title">{{ page.title }}</h1>
-    <div class="artifact-meta">
-      <span class="artifact-id">{{ page.artifact_id }}</span>
-      <span class="artifact-type">{{ page.item_type | replace: "_", " " | capitalize }}</span>
-      {% if page.decade %}<span class="artifact-decade">{{ page.decade }}</span>{% endif %}
-      {% if page.location and page.location != "" %}<span class="artifact-location">{{ page.location }}</span>{% endif %}
-    </div>
+{% assign links = site.data.atlas.items[page.artifact_id] %}
+{% assign images = page.source_images %}
+<div class="page">
+  <header class="page-head">
+    <p class="small"><a href="{{ '/browse/' | relative_url }}">Items</a></p>
+    <h1>{{ page.title | remove: '"' }}</h1>
+    <dl class="facts">
+      <div><dt>Item</dt><dd>{{ page.artifact_id }}</dd></div>
+      <div><dt>Kind</dt><dd>{{ page.item_type | replace: "_", " " | capitalize }}</dd></div>
+      {% if page.decade %}<div><dt>Decade</dt><dd>{{ page.decade }}</dd></div>{% endif %}
+      <div><dt>Photographs</dt><dd>{{ images.size | default: 0 }}</dd></div>
+    </dl>
   </header>
 
-  <div class="artifact-content">
-    <div class="artifact-main">
-      <!-- Source Images Gallery -->
-      {% if page.source_images.size > 0 %}
-      <section class="image-gallery">
-        <h2>Source Images</h2>
-        <div class="gallery-grid">
-          {% for image in page.source_images %}
-          {% if image.filename %}
-          {% assign thumb_src = '/derived/thumbs/' | append: image.filename | relative_url %}
-          {% assign full_src = '/derived/thumbs/' | append: image.filename | relative_url %}
-          {% else %}
-          {% assign thumb_src = image.thumbnail %}
-          {% assign full_src = image.full %}
-          {% endif %}
-          <figure class="gallery-item">
-            <a href="{{ full_src }}" target="_blank" title="View full image">
-              <img src="{{ thumb_src }}" alt="{{ page.title }} - {{ image.id }}" loading="lazy">
-            </a>
-            <figcaption>{{ image.id }}</figcaption>
-          </figure>
-          {% endfor %}
-        </div>
+  {% if links.flags.size > 0 %}
+  <div class="flagged" role="note">
+    <p><strong>Check the photograph before citing this page.</strong></p>
+    <ul>
+      {% for flag in links.flags %}<li>{{ flag.note }}{% unless flag.checked %} <span class="tag">found automatically</span>{% endunless %}</li>{% endfor %}
+    </ul>
+  </div>
+  {% endif %}
+
+  <div class="item-layout">
+    <figure class="item-figure">
+      {% if images.size > 0 %}
+      {% assign first = images[0] %}
+      <a class="main" id="item-main" href="{{ '/derived/thumbs/' | append: first.filename | relative_url }}"><img id="item-img" src="{{ '/derived/thumbs/' | append: first.filename | relative_url }}" alt="Photograph of the item: {{ page.title | remove: '"' | escape }}"></a>
+      <figcaption>Photograph <span id="item-n">1</span> of {{ images.size }}, file <span id="item-file">{{ first.filename }}</span>. Select the image to open it at full size.</figcaption>
+      {% if images.size > 1 %}
+      <ul class="item-strip" aria-label="Photographs of this item">
+        {% for img in images %}<li><button type="button" data-n="{{ forloop.index }}" data-file="{{ img.filename }}" data-src="{{ '/derived/thumbs/' | append: img.filename | relative_url }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}" aria-label="Photograph {{ forloop.index }}"><img src="{{ '/derived/thumbs/' | append: img.filename | relative_url }}" alt="" loading="lazy"></button></li>{% endfor %}
+      </ul>
+      {% endif %}
+      {% else %}
+      <p class="notice">No photograph is attached to this item.</p>
+      {% endif %}
+    </figure>
+
+    <div>
+      {% if page.notes %}
+      <section class="item-section">
+        <h2>What it is</h2>
+        <p>{{ page.notes }}</p>
+        <p class="source-note">This description and the title were written by a model looking at the photograph. Nobody has checked them yet.</p>
       </section>
       {% endif %}
 
-      <!-- Transcription -->
-      <section class="transcription">
-        <h2>Transcription</h2>
-        <div class="transcription-content">
-          {{ content }}
-        </div>
+      {% if links.places.size > 0 or links.counties.size > 0 %}
+      <section class="item-section">
+        <h2>Places named</h2>
+        <ul class="link-list">
+          {% for link in links.places %}{% assign place = site.data.atlas.places | where: "id", link.id | first %}
+          <li><a href="{{ '/map/' | relative_url }}#place={{ link.id }}">{{ place.name }}</a>{% if place.county != "" %}, {{ place.county }} County{% endif %}
+            <span class="why">Label reads “{{ link.as_written }}”; {{ link.role }}.{% if link.note %} {{ link.note }}{% endif %}{% if place.precision == 'unresolved' %} Not pinned: {{ place.note }}{% endif %}</span></li>
+          {% endfor %}
+          {% for link in links.counties %}
+          <li><a href="{{ '/map/' | relative_url }}#county={{ link.county | url_encode }}">{{ link.county }} County</a>
+            <span class="why">Label reads “{{ link.as_written }}”. No town is named.{% if link.note %} {{ link.note }}{% endif %}</span></li>
+          {% endfor %}
+        </ul>
+        <p class="source-note">Places come from the machine-read label on this item, matched to a gazetteer by hand.</p>
       </section>
-    </div>
+      {% elsif page.location and page.location != "Untitled Document" %}
+      <section class="item-section">
+        <h2>Places named</h2>
+        <p class="source-note">The machine-read label says “{{ page.location }}”. It has not been matched to a place on the map.</p>
+      </section>
+      {% endif %}
 
-    <aside class="artifact-sidebar">
-      <!-- Metadata Panel with Mobile Toggle -->
-      <section class="metadata-panel" id="metadata-panel">
-        <!-- Mobile Toggle Button (hidden on desktop) -->
-        <button class="metadata-toggle" id="metadata-toggle" aria-expanded="false" aria-controls="metadata-details">
-          <span class="metadata-summary">
-            <span class="summary-id">{{ page.artifact_id }}</span>
-            <span class="summary-type">{{ page.item_type | replace: "_", " " | capitalize }}</span>
-          </span>
-          <span class="toggle-right">
-            <span class="toggle-label">Show details</span>
-            <span class="toggle-icon" aria-hidden="true"></span>
-          </span>
-        </button>
+      {% if links.records.size > 0 %}
+      <section class="item-section">
+        <h2>On the map</h2>
+        <ul class="link-list">
+          {% for rid in links.records %}{% assign r = site.data.atlas.records | where: "id", rid | first %}
+          <li><a href="{{ '/map/' | relative_url }}#record={{ r.id }}">{{ r.title }}</a>, {{ r.event_label }}</li>
+          {% endfor %}
+        </ul>
+      </section>
+      {% endif %}
 
-        <!-- Collapsible Details -->
-        <div class="metadata-details" id="metadata-details">
-          <h3 class="metadata-heading">Document Information</h3>
-          <dl class="metadata-list">
-            <dt>Artifact ID</dt>
-            <dd>{{ page.artifact_id }}</dd>
-
-            <dt>Document Type</dt>
-            <dd>{{ page.item_type | replace: "_", " " | capitalize }}</dd>
-
-            <dt>Collection</dt>
-            <dd>{{ page.collection | capitalize }}</dd>
-
-            {% if page.location and page.location != "" %}
-            <dt>Location</dt>
-            <dd>{{ page.location }}</dd>
-            {% endif %}
-
-            {% if page.decade %}
-            <dt>Decade</dt>
-            <dd>{{ page.decade }}</dd>
-            {% endif %}
-
-            {% if page.county %}
-            <dt>County</dt>
-            <dd>{{ page.county }}</dd>
-            {% endif %}
-
-            <dt>Word Count</dt>
-            <dd>{{ page.word_count | default: 0 }}</dd>
-
-            <dt>OCR Confidence</dt>
-            <dd>{{ page.confidence | times: 100 | round }}%</dd>
-
-            <dt>Source Images</dt>
-            <dd>{{ page.source_images.size }} image{% if page.source_images.size != 1 %}s{% endif %}</dd>
-
-            {% if page.is_research %}
-            <dt>Classification</dt>
-            <dd>Research Material</dd>
-            {% endif %}
-          </dl>
-
-          {% if page.notes and page.notes != "" %}
-          <h3>Notes</h3>
-          <p class="artifact-notes">{{ page.notes }}</p>
-          {% endif %}
-        </div>
+      <section class="item-section">
+        <h2>Transcript</h2>
+        {% if page.reviewed_transcript %}
+        <div class="prose">{{ page.reviewed_transcript | markdownify }}</div>
+        <p class="source-note">Reviewed against the photograph{% if page.reviewed_by %} by {{ page.reviewed_by }}{% endif %}{% if page.reviewed_on %} on {{ page.reviewed_on }}{% endif %}.</p>
+        {% else %}
+        <p>No one has checked a transcript of this item against the photograph yet.</p>
+        {% endif %}
+        <details class="fold">
+          <summary>Machine-read text <span>{{ page.word_count }} words, not checked</span></summary>
+          <div class="fold-body machine-text">
+            <p class="source-note">A model read this text from the photograph. Expect wrong names, numbers and dates, repeated passages, and text that belongs to a different page. It is kept so the item can be found by searching.</p>
+            {{ content }}
+          </div>
+        </details>
       </section>
 
-      <!-- Navigation -->
-      <nav class="artifact-nav">
-        <a href="{{ '/browse/' | relative_url }}" class="btn">Browse All</a>
-        <a href="{{ '/search/' | relative_url }}" class="btn">Search Archive</a>
-        <button class="btn btn-flag" id="flag-review-btn">🔁 Re-process</button>
-      </nav>
-    </aside>
-  </div>
-</article>
-
-<!-- Flag for Review Modal -->
-<div id="flag-modal" class="flag-modal">
-  <div class="flag-modal-content">
-    <button class="modal-close" id="modal-close-btn" aria-label="Close modal">&times;</button>
-    <h3>🔁 Request Re-processing</h3>
-    <p class="flag-artifact-info">{{ page.artifact_id }}</p>
-
-    <label for="flag-reason">Reason</label>
-    <select id="flag-reason" required>
-      <option value="">Select...</option>
-      <option value="quality">Transcription quality</option>
-      <option value="gaps">Missing or unclear sections</option>
-      <option value="errors">Text errors</option>
-      <option value="mismatch">Document mismatch</option>
-      <option value="other">Other</option>
-    </select>
-
-    <label for="flag-comment">Details (optional)</label>
-    <textarea id="flag-comment" placeholder="Any additional context..."></textarea>
-
-    <div class="flag-buttons">
-      <button class="btn btn-cancel" id="flag-cancel">Cancel</button>
-      <button class="btn btn-submit" id="flag-submit">Submit</button>
+      <p class="small"><a href="https://github.com/{{ site.repository }}/issues/new?title={{ 'Problem with item ' | append: page.artifact_id | url_encode }}">Report a problem with this item</a></p>
     </div>
   </div>
 </div>
-
+{% if images.size > 1 %}
 <script>
-(function() {
-  const modal = document.getElementById('flag-modal');
-  const openBtn = document.getElementById('flag-review-btn');
-  const cancelBtn = document.getElementById('flag-cancel');
-  const submitBtn = document.getElementById('flag-submit');
-  const reasonSelect = document.getElementById('flag-reason');
-  const commentTextarea = document.getElementById('flag-comment');
-
-  // Artifact metadata from Jekyll
-  const artifactId = '{{ page.artifact_id }}';
-  const itemType = '{{ page.item_type | replace: "_", " " | capitalize }}';
-  const confidence = '{{ page.confidence | times: 100 | round }}';
-  const pageUrl = '{{ page.url | absolute_url }}';
-  const repo = '{{ site.repository | default: "zmuhls/cs-archive" }}';
-
-  const reasonLabels = {
-    'quality': 'Transcription quality',
-    'gaps': 'Missing or unclear sections',
-    'errors': 'Text errors',
-    'mismatch': 'Document mismatch',
-    'other': 'Other'
-  };
-
-  function openModal() {
-    modal.classList.add('active');
-    document.body.style.overflow = 'hidden';
-  }
-
-  function closeModal() {
-    modal.classList.remove('active');
-    document.body.style.overflow = '';
-    reasonSelect.value = '';
-    commentTextarea.value = '';
-  }
-
-  function submitFlag() {
-    const reason = reasonSelect.value;
-    if (!reason) {
-      reasonSelect.focus();
-      return;
-    }
-
-    const reasonText = reasonLabels[reason] || reason;
-    const comment = commentTextarea.value.trim();
-    const today = new Date().toISOString().split('T')[0];
-
-    const title = `Re-process: ${artifactId}`;
-    const body = `**Artifact:** ${artifactId}
-**Type:** ${itemType}
-**Reason:** ${reasonText}
-
-${comment ? `**Details:**\n${comment}` : ''}
-
----
-[View artifact](${pageUrl})`;
-
-    const issueUrl = `https://github.com/${repo}/issues/new?` +
-      `title=${encodeURIComponent(title)}&` +
-      `body=${encodeURIComponent(body)}&` +
-      `labels=review-flag`;
-
-    window.open(issueUrl, '_blank');
-    closeModal();
-  }
-
-  // Event listeners
-  openBtn.addEventListener('click', openModal);
-  cancelBtn.addEventListener('click', closeModal);
-  submitBtn.addEventListener('click', submitFlag);
-
-  // Close button (X) listener
-  const modalCloseBtn = document.getElementById('modal-close-btn');
-  if (modalCloseBtn) {
-    modalCloseBtn.addEventListener('click', closeModal);
-  }
-
-  // Close on backdrop click
-  modal.addEventListener('click', function(e) {
-    if (e.target === modal) closeModal();
+(function () {
+  var strip = document.querySelector('.item-strip');
+  strip.addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    document.getElementById('item-img').src = b.dataset.src;
+    document.getElementById('item-main').href = b.dataset.src;
+    document.getElementById('item-n').textContent = b.dataset.n;
+    document.getElementById('item-file').textContent = b.dataset.file;
+    strip.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
   });
-
-  // Close on Escape key
-  document.addEventListener('keydown', function(e) {
-    if (e.key === 'Escape' && modal.classList.contains('active')) {
-      closeModal();
-    }
-  });
-})();
-
-// Collapsible metadata panel on mobile
-(function() {
-  const toggle = document.getElementById('metadata-toggle');
-  const details = document.getElementById('metadata-details');
-
-  if (toggle && details) {
-    toggle.addEventListener('click', function() {
-      const expanded = this.getAttribute('aria-expanded') === 'true';
-      this.setAttribute('aria-expanded', !expanded);
-      details.classList.toggle('expanded');
-
-      // Update toggle label
-      const label = this.querySelector('.toggle-label');
-      if (label) {
-        label.textContent = expanded ? 'Show details' : 'Hide details';
-      }
-    });
-  }
 })();
 </script>
-
-<style>
-.artifact-page {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 1rem;
-}
-
-.artifact-header {
-  margin-bottom: 2rem;
-  padding-bottom: 1rem;
-  border-bottom: 2px solid #e1e1e1;
-}
-
-.artifact-title {
-  font-size: 1.75rem;
-  margin-bottom: 0.5rem;
-}
-
-.artifact-meta {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-}
-
-.artifact-meta span {
-  background: #f0f0f0;
-  padding: 0.25rem 0.75rem;
-  border-radius: 4px;
-  font-size: 0.875rem;
-}
-
-.artifact-id {
-  font-family: monospace;
-  background: #e8e8e8 !important;
-}
-
-/* Responsive Typography */
-@media (max-width: 768px) {
-  .artifact-title {
-    font-size: 1.5rem;
-  }
-
-  .artifact-main h2 {
-    font-size: 1.1rem;
-  }
-}
-
-@media (max-width: 480px) {
-  .artifact-page {
-    padding: 0.75rem;
-  }
-
-  .artifact-title {
-    font-size: 1.25rem;
-    line-height: 1.3;
-  }
-
-  .artifact-header {
-    margin-bottom: 1.25rem;
-    padding-bottom: 0.75rem;
-  }
-
-  .artifact-meta span {
-    padding: 0.2rem 0.5rem;
-    font-size: 0.75rem;
-  }
-
-  .artifact-main h2 {
-    font-size: 1rem;
-  }
-
-  .transcription-content {
-    padding: 1rem;
-    font-size: 0.95rem;
-    line-height: 1.6;
-  }
-}
-
-.artifact-content {
-  display: grid;
-  grid-template-columns: 1fr 300px;
-  gap: 2rem;
-}
-
-@media (max-width: 900px) {
-  .artifact-content {
-    grid-template-columns: 1fr;
-  }
-  .artifact-sidebar {
-    order: -1;
-  }
-}
-
-.artifact-main section {
-  margin-bottom: 2rem;
-}
-
-.artifact-main h2 {
-  font-size: 1.25rem;
-  margin-bottom: 1rem;
-  padding-bottom: 0.5rem;
-  border-bottom: 1px solid #e1e1e1;
-}
-
-/* Image Gallery */
-.gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-  gap: 1rem;
-}
-
-.gallery-item {
-  margin: 0;
-}
-
-.gallery-item a {
-  display: block;
-  min-height: 44px;
-  min-width: 44px;
-}
-
-.gallery-item img {
-  width: 100%;
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
-  border-radius: 4px;
-  border: 1px solid #ddd;
-  transition: transform 0.2s, box-shadow 0.2s;
-}
-
-.gallery-item img:hover {
-  transform: scale(1.02);
-  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-}
-
-.gallery-item figcaption {
-  font-size: 0.75rem;
-  color: #666;
-  text-align: center;
-  margin-top: 0.25rem;
-  font-family: monospace;
-}
-
-/* Gallery Responsive */
-@media (max-width: 600px) {
-  .gallery-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 0.75rem;
-  }
-
-  .gallery-item figcaption {
-    font-size: 0.7rem;
-  }
-}
-
-@media (max-width: 480px) {
-  .gallery-grid {
-    gap: 0.5rem;
-  }
-}
-
-/* Transcription */
-.transcription-content {
-  background: #fafafa;
-  padding: 1.5rem;
-  border-radius: 4px;
-  border: 1px solid #e1e1e1;
-  font-family: Georgia, serif;
-  line-height: 1.7;
-  white-space: pre-wrap;
-  word-wrap: break-word;
-  overflow-wrap: break-word;
-  word-break: break-word;
-  max-width: 100%;
-  overflow-x: hidden;
-}
-
-/* Sidebar */
-.artifact-sidebar {
-  position: sticky;
-  top: 1rem;
-  align-self: start;
-}
-
-.metadata-panel {
-  background: #f8f8f8;
-  padding: 1.25rem;
-  border-radius: 4px;
-  margin-bottom: 1rem;
-}
-
-.metadata-panel h3,
-.metadata-heading {
-  font-size: 1rem;
-  margin-bottom: 1rem;
-  padding-bottom: 0.5rem;
-  border-bottom: 1px solid #ddd;
-}
-
-/* Metadata Toggle (hidden on desktop) */
-.metadata-toggle {
-  display: none;
-}
-
-/* Mobile Collapsible Metadata */
-@media (max-width: 768px) {
-  .artifact-sidebar {
-    position: static;
-    order: 0;
-    margin-bottom: 1.5rem;
-  }
-
-  .metadata-panel {
-    padding: 0;
-    background: transparent;
-  }
-
-  .metadata-toggle {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    width: 100%;
-    padding: 1rem;
-    background: #f8f8f8;
-    border: 1px solid #e1e1e1;
-    border-radius: 8px;
-    cursor: pointer;
-    font-family: inherit;
-    min-height: 56px;
-    text-align: left;
-  }
-
-  .metadata-toggle:focus {
-    outline: 2px solid #333;
-    outline-offset: 2px;
-  }
-
-  .metadata-summary {
-    display: flex;
-    gap: 0.5rem;
-    flex-wrap: wrap;
-    align-items: center;
-  }
-
-  .summary-id {
-    font-family: monospace;
-    font-size: 0.8rem;
-    background: #e8e8e8;
-    padding: 0.25rem 0.5rem;
-    border-radius: 3px;
-  }
-
-  .summary-type {
-    font-size: 0.75rem;
-    background: #333;
-    color: white;
-    padding: 0.25rem 0.5rem;
-    border-radius: 3px;
-    text-transform: capitalize;
-  }
-
-  .toggle-right {
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-    flex-shrink: 0;
-  }
-
-  .toggle-label {
-    font-size: 0.8rem;
-    color: #666;
-  }
-
-  .toggle-icon::after {
-    content: '\25BC';
-    font-size: 0.65rem;
-    color: #666;
-    transition: transform 0.2s;
-    display: inline-block;
-  }
-
-  .metadata-toggle[aria-expanded="true"] .toggle-icon::after {
-    transform: rotate(180deg);
-  }
-
-  .metadata-details {
-    display: none;
-    padding: 1rem;
-    background: #f8f8f8;
-    border: 1px solid #e1e1e1;
-    border-top: none;
-    border-radius: 0 0 8px 8px;
-  }
-
-  .metadata-details.expanded {
-    display: block;
-    animation: expandDown 0.2s ease-out;
-  }
-
-  .metadata-details .metadata-heading {
-    margin-top: 0;
-  }
-}
-
-@keyframes expandDown {
-  from {
-    opacity: 0;
-    transform: translateY(-10px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.metadata-list {
-  margin: 0;
-}
-
-.metadata-list dt {
-  font-weight: 600;
-  font-size: 0.75rem;
-  text-transform: uppercase;
-  color: #666;
-  margin-top: 0.75rem;
-}
-
-.metadata-list dt:first-child {
-  margin-top: 0;
-}
-
-.metadata-list dd {
-  margin: 0.25rem 0 0 0;
-  font-size: 0.9rem;
-}
-
-.artifact-notes {
-  font-size: 0.875rem;
-  color: #555;
-  line-height: 1.5;
-}
-
-.artifact-nav {
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-}
-
-.artifact-nav .btn {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 0.875rem 1rem;
-  min-height: 48px;
-  background: #333;
-  color: white;
-  text-decoration: none;
-  border-radius: 4px;
-  font-size: 0.9rem;
-  transition: background 0.2s;
-}
-
-.artifact-nav .btn:hover,
-.artifact-nav .btn:focus {
-  background: #555;
-}
-
-.artifact-nav .btn:focus-visible {
-  outline: 2px solid #0066cc;
-  outline-offset: 2px;
-}
-
-@media (max-width: 480px) {
-  .artifact-nav {
-    gap: 0.75rem;
-  }
-
-  .artifact-nav .btn {
-    padding: 1rem;
-    font-size: 1rem;
-  }
-}
-
-/* Flag for Review Button */
-.btn-flag {
-  background: #e74c3c !important;
-  border: none;
-  cursor: pointer;
-  font-family: inherit;
-}
-.btn-flag:hover {
-  background: #c0392b !important;
-}
-
-/* Flag Modal */
-.flag-modal {
-  display: none;
-  position: fixed;
-  inset: 0;
-  background: rgba(0,0,0,0.6);
-  z-index: 9999;
-  justify-content: center;
-  align-items: center;
-  padding: 1rem;
-}
-.flag-modal.active {
-  display: flex;
-}
-
-.flag-modal-content {
-  background: white;
-  padding: 2rem;
-  border-radius: 8px;
-  max-width: 500px;
-  width: 100%;
-  max-height: 90vh;
-  overflow-y: auto;
-}
-
-.flag-modal-content h3 {
-  margin: 0 0 0.5rem 0;
-  font-size: 1.25rem;
-}
-
-.flag-artifact-info {
-  margin: 0 0 1.5rem 0;
-  color: #666;
-  font-size: 0.9rem;
-}
-
-.flag-modal-content label {
-  display: block;
-  font-weight: 600;
-  font-size: 0.875rem;
-  margin-bottom: 0.5rem;
-  color: #333;
-}
-
-.flag-modal-content select,
-.flag-modal-content textarea {
-  width: 100%;
-  padding: 0.75rem;
-  margin-bottom: 1rem;
-  border: 1px solid #ccc;
-  border-radius: 4px;
-  font-family: inherit;
-  font-size: 0.9rem;
-}
-
-.flag-modal-content select:focus,
-.flag-modal-content textarea:focus {
-  outline: none;
-  border-color: #333;
-}
-
-.flag-modal-content textarea {
-  min-height: 100px;
-  resize: vertical;
-}
-
-.flag-buttons {
-  display: flex;
-  gap: 0.75rem;
-  justify-content: flex-end;
-  margin-top: 1rem;
-}
-
-.flag-buttons .btn {
-  padding: 0.75rem 1.25rem;
-  border: none;
-  border-radius: 4px;
-  cursor: pointer;
-  font-family: inherit;
-  font-size: 0.875rem;
-}
-
-.flag-buttons .btn-cancel {
-  background: #e0e0e0;
-  color: #333;
-}
-.flag-buttons .btn-cancel:hover {
-  background: #d0d0d0;
-}
-
-.flag-buttons .btn-submit {
-  background: #e74c3c;
-  color: white;
-}
-.flag-buttons .btn-submit:hover {
-  background: #c0392b;
-}
-
-/* Modal Close Button */
-.modal-close {
-  position: absolute;
-  top: 0.75rem;
-  right: 0.75rem;
-  width: 44px;
-  height: 44px;
-  border: none;
-  background: transparent;
-  font-size: 1.75rem;
-  color: #666;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 50%;
-  transition: background 0.2s, color 0.2s;
-  line-height: 1;
-}
-.modal-close:hover,
-.modal-close:focus {
-  background: #f0f0f0;
-  color: #333;
-}
-.flag-modal-content {
-  position: relative;
-}
-
-/* Mobile Modal - Bottom Sheet Pattern */
-@media (max-width: 600px) {
-  .flag-modal {
-    align-items: flex-end;
-    padding: 0;
-  }
-
-  .flag-modal-content {
-    max-width: 100%;
-    max-height: 85vh;
-    padding: 1.25rem;
-    padding-top: 3rem;
-    border-radius: 16px 16px 0 0;
-    animation: slideUp 0.3s ease-out;
-  }
-
-  .flag-modal-content h3 {
-    font-size: 1.1rem;
-  }
-
-  .flag-modal-content select,
-  .flag-modal-content textarea {
-    padding: 0.875rem;
-    font-size: 1rem; /* Prevents iOS zoom on focus */
-    min-height: 48px;
-  }
-
-  .flag-buttons {
-    flex-direction: column;
-    gap: 0.5rem;
-  }
-
-  .flag-buttons .btn {
-    width: 100%;
-    padding: 1rem;
-    min-height: 48px;
-    font-size: 1rem;
-  }
-}
-
-@media (max-width: 480px) {
-  .flag-modal-content {
-    max-height: 80vh;
-    padding: 1rem;
-    padding-top: 3rem;
-  }
-}
-
-@keyframes slideUp {
-  from {
-    transform: translateY(100%);
-    opacity: 0.5;
-  }
-  to {
-    transform: translateY(0);
-    opacity: 1;
-  }
-}
-</style>
+{% endif %}

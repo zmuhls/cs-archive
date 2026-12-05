@@ -1,0 +1,4 @@
+item,flag,note
+AG001,title-text-mismatch,"Labeled an enrollment chart, 1845–1945. The machine text opens with a 1926–27 teachers' association announcement and repeats passages. The confidence score of 1.0 is the model's own and was not checked against the photographs."
+AG005,title-text-mismatch,"Labeled a pamphlet of an 1855 address at Utica. The machine text is a 1927 list of district officers and meetings, so the text and the label describe different documents."
+AG005,date-conflict,"The label gives August 2, 1855. An earlier machine-built map dated the same photograph 1927."

@@ -1,26 +1,22 @@
 ---
 layout: default
 title: "Timeline: From Charity to Commonwealth"
+description: "An essay on public education in New York from charity schools to state centralization, 1784 to 1948, with links into the map."
 permalink: /timeline/
 ---
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <style>
     :root {
-      --ink-black: #1a1a1a;
-      --parchment: #f5f0e6;
-      --aged-paper: #e8e0d0;
-      --sepia: #704214;
-      --sepia-light: #8b6914;
-      --slate: #4a5568;
-      --faded-red: #8b4049;
-      --colonial-blue: #2c4a6e;
-      --archive-gold: #b8860b;
-      --timeline-line: #c4b89a;
+      --ink-black: #172e23;
+      --parchment: #f4eddd;
+      --aged-paper: #ebe2cc;
+      --sepia: #19392b;
+      --sepia-light: #557044;
+      --slate: #3d4f43;
+      --faded-red: #8a3b2a;
+      --colonial-blue: #203e63;
+      --archive-gold: #c3ac72;
+      --timeline-line: #c9bea7;
     }
 
     .timeline-wrapper * {
@@ -28,17 +24,16 @@ permalink: /timeline/
     }
 
     .timeline-wrapper {
-      font-family: 'Source Sans 3', -apple-system, sans-serif;
+      font-family: var(--sans);
       background: var(--parchment);
       color: var(--ink-black);
       line-height: 1.7;
       font-size: 17px;
-      margin: -2rem -2rem 0 -2rem;
     }
 
     /* Header */
     .timeline-header {
-      background: linear-gradient(180deg, var(--ink-black) 0%, #2d2d2d 100%);
+      background: linear-gradient(180deg, #19392b 0%, #24503d 100%);
       color: var(--parchment);
       padding: 4rem 2rem 5rem;
       text-align: center;
@@ -59,12 +54,13 @@ permalink: /timeline/
     }
 
     .timeline-header h1 {
-      font-family: 'Libre Baskerville', Georgia, serif;
+      font-family: var(--serif);
       font-size: clamp(2rem, 5vw, 3.2rem);
       font-weight: 400;
       letter-spacing: 0.02em;
       margin-bottom: 1rem;
       position: relative;
+      color: var(--parchment);
     }
 
     .timeline-header .subtitle {
@@ -76,7 +72,7 @@ permalink: /timeline/
     }
 
     .date-range {
-      font-family: 'Libre Baskerville', Georgia, serif;
+      font-family: var(--serif);
       font-size: 1.4rem;
       color: var(--archive-gold);
       letter-spacing: 0.15em;
@@ -88,7 +84,7 @@ permalink: /timeline/
       border-bottom: 1px solid var(--timeline-line);
       padding: 0 1rem;
       position: sticky;
-      top: 0;
+      top: var(--masthead-h);
       z-index: 100;
       box-shadow: 0 2px 10px rgba(0,0,0,0.08);
     }
@@ -123,7 +119,7 @@ permalink: /timeline/
 
     .era-tab:hover {
       color: var(--sepia);
-      background: rgba(112, 66, 20, 0.05);
+      background: rgba(25, 57, 43, 0.06);
     }
 
     .era-tab.active {
@@ -151,7 +147,7 @@ permalink: /timeline/
     }
 
     .era-header h2 {
-      font-family: 'Libre Baskerville', Georgia, serif;
+      font-family: var(--serif);
       font-size: 1.8rem;
       color: var(--sepia);
       margin-bottom: 0.5rem;
@@ -230,7 +226,7 @@ permalink: /timeline/
     }
 
     .event-year {
-      font-family: 'Libre Baskerville', Georgia, serif;
+      font-family: var(--serif);
       font-size: 1.3rem;
       color: var(--sepia);
       font-weight: 700;
@@ -238,7 +234,7 @@ permalink: /timeline/
     }
 
     .event-title {
-      font-family: 'Libre Baskerville', Georgia, serif;
+      font-family: var(--serif);
       font-size: 1.15rem;
       color: var(--ink-black);
       margin-bottom: 0.5rem;
@@ -396,11 +392,6 @@ permalink: /timeline/
       }
     }
   </style>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-</head>
-<body>
 
 <div class="timeline-wrapper">
 
@@ -419,7 +410,11 @@ permalink: /timeline/
   </div>
 </nav>
 
-<main class="timeline-container">
+<div class="timeline-container">
+
+  <div class="notice" style="max-width:none">
+    <p><strong>This essay is a guide to the periods.</strong> The records behind each one are on the map: <a href="{{ '/map/' | relative_url }}#era=common">early common schools, 1812–1852</a>; <a href="{{ '/map/' | relative_url }}#era=union">union free schools, 1853–1910</a>; <a href="{{ '/map/' | relative_url }}#era=fire">the Capitol fire and reconstruction, 1911–1924</a>; <a href="{{ '/map/' | relative_url }}#era=aid">centralization, 1925–1946</a>; <a href="{{ '/map/' | relative_url }}#era=plan">statewide planning, 1947–1954</a>.</p>
+  </div>
 
   <div class="timeline-legend">
     <div class="legend-item">
@@ -794,7 +789,7 @@ permalink: /timeline/
     </div>
   </section>
 
-</main>
+</div>
 
 </div>
 
@@ -854,5 +849,3 @@ document.querySelectorAll('.era-section').forEach(section => {
 });
 </script>
 
-</body>
-</html>

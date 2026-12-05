@@ -4,6 +4,11 @@ title: "Amityville Board of Education Records"
 description: "Meeting minutes and administrative records from the Amityville Union Free School District (665 pages)"
 permalink: /collections/amityville-records/
 toc: true
+machine_text: true
+scan_url: "https://media.githubusercontent.com/media/zmuhls/cs-archive/main/raw/scans/NYS%20Archives/A4456/Amityville-Records.pdf"
+checked_note: "One entry from these minutes has been read against the scan."
+checked_link: "/map/#q=amityville"
+checked_link_text: "See it on the map"
 toc_label: "Pages"
 toc_icon: "file-alt"
 ---
@@ -698,7 +703,7 @@ Meeting minutes and administrative records from the Amityville Union Free School
 
 The image provided is a test chart used for microfilming, not a historical document from the New York State Common School system. However, I will transcribe the visible text according to the rules you've provided:
 
-```
+
 START
 
 [ACROBY RESOLUTION TEST CHART]
@@ -959,7 +964,7 @@ Mr. Ruff recommended that two teachers and 35 "Universal" classroom desks be pur
 Motion made, duly seconded and carried, that in accordance with the recommendation of Mr. Ruff that the bid of the Wood Lumber Company of $180 be accepted and that the desks be purchased accordingly.
 
 Mr. Ruff reported that he had authorized the Fire and Drum Corps of the American Legion to use the Grammar School auditorium one night per week for practice. Moved, duly seconded and carried, that the action of Mr. Ruff in permitting the American Legion to use the Grammar School auditorium one night per week be and hereby is approved.
-```
+
 
 [stamp: Applied Image Inc.]
 [illegible]
@@ -1053,7 +1058,7 @@ adjourned.
 
 C. Mawry
 CLERK
-```
+
 
 [stamp: FILE COPY OF THE RECORDS OF AMITYVILLE]
 [DATE FILMED 4-14-94]
@@ -1859,7 +1864,7 @@ The President reported that he had tentatively given permission to the Boy Scout
 Mr. Ruff requested the Board to approve the appointment of Mr. Vehslage as Faculty Treasurer in place of Mr. Vrooman, resigned. Moved, duly seconded and carried, that the appointment of Mr. Vehslage be and herewith it is approved.
 
 On motion made, duly seconded and carried, it was voted that the minutes of the previous meeting be corrected to show the salary of Azella Wilkinson as $1,400.00.
-```
+
 
 [stamp: Amityville Common School District]
 [illegible section at bottom left]
@@ -2479,7 +2484,7 @@ There being no further business the meeting thereupon adjourned.
 
 [signature]
 Clerk.
-```
+
 
 [stamp: FILE CITY OF THE RECORDS OF AMITY VILLAGE
 NIGHT FILMED BY GOOD SHEPHERD WORK SERVICES
@@ -2688,7 +2693,7 @@ The Building and Grounds Committee reported: floor
 in the High School auditorium in a bad condition and
 recommended that immediate steps be taken to lay a
 new one.
-```
+
 
 [stamp: Amityville Common School District]
 [illegible]
@@ -3477,7 +3482,7 @@ Mr. H. D. Ovington of the Dictaphone Company appeared before the Board and asked
 The Clerk reported that Charles Vogel of Farmingdale was due $265.15 on contract for grading cemetery grounds and on motion it was ordered paid.
 
 The minutes of the previous meeting read and no objections noted were ordered adopted.
-```
+
 
 [stamp: Microfilmed by Good Shepherd Works Services, Omena Creator, P.O. Box 100, Omena, MI 49669]
 [FILM COPY OF THE RECORDS OF Arnotville]
@@ -3762,7 +3767,7 @@ The Libbien Press 8.30
 Waldau's Print Shop 40.50
 Long Island Lighting Company 76.05
 Alex Smith 2.00
-```
+
 
 [stamp: AMITYVILLE, N.Y.]
 [FULL CITY OF THE RECORDS OF AMITYVILLE]
@@ -3984,7 +3989,7 @@ RESOLVED, that Messrs. Clay, Dillon & Vandewater, Attorneys and Counsellors at L
 RESOLVED, that bids be opened at a meeting of the Board to be held in the High School Building, Amityville, Suffolk County, New York, on the 19th day of October, 1931, at 8:00 o'clock P. M.
 
 Mrs. John Kierman of Amityville in a communication dated Sept. 21, 1931 requested information as to whether or not the Board had any objections to teachers living at Kierman's Hotel. It was moved, seconded and carried, that the communication be placed on file and that the Clerk notify Mrs. Kierman that the Board had no objections to teachers staying at Kierman's Hotel and that the Board ever objected to them living there.
-```
+
 
 [stamp: Amityville Common School District]
 [illegible]
@@ -4096,7 +4101,7 @@ Charles E. Merrill Co.                   310.11
 J. L. Hammett Co.                        304.65
 D. C. Heath & Co.                        153.49
 The MacMillan Company                    282.09
-```
+
 
 [stamp: Common School District Records]
 [illegible]
@@ -4718,7 +4723,7 @@ The School Arts Magazine                      3.00
 Mrs. E. E. Regelman                          60.00
 Unqua Laundry                                2.78
 The H. W. Wilson Co.                          4.50
-```
+
 
 [stamp: Applied Image, Inc.]
 [illegible]
@@ -5086,7 +5091,7 @@ The Amityville Democratic Club in a letter dated November 2nd requested that the
 It was moved, duly seconded and carried, that Architect Inglee be designated as Agent to receive and pass on to the contractors applications from those residents of the District who desire to work on the new school.
 
 The Amityville Chamber of Commerce in a communication dated November 28th asked permission to use the auditorium on Friday evening, January 29, 1932. On motion the Board authorized the use of the auditorium as requested.
-```
+
 
 [stamp: FILE COPY OF THE RECORDS OF Amityville]
 [MICROFILMED BY GOOD SHEPHERD MICRO SERVICES]
@@ -5970,7 +5975,7 @@ accordance with the recommendation of the General Accident
 Fire and Life Assurance Corporation, that the steps leading
 from the stove had been altered and the Clerk was instructed
 to notify the insurance company accordingly.
-```
+
 
 [stamp: Amityville Village Seal]
 [illegible - 180 consecutive lines unreadable]
@@ -6378,7 +6383,7 @@ The following bills were read by the Clerk and ordered referred to the Finance C
     The Mail Order Supply Company           5.20
     Carl Fischer, Inc.                      6.00
     Kathryn Frantz                          1.33
-```
+
 
 [stamp: Common School District No. 10]
 [illegible]
@@ -7204,7 +7209,7 @@ voted to adjourn.
 
 C. K. Warner
 Clerk.
-```
+
 
 [stamp: FILE COPY OF THE RECORDS OF AMITYVILLE
 MICROFILMED BY COMMERCIAL MICROFILMING
@@ -7920,7 +7925,7 @@ Kahn Chemical Company                 25.00
 Alex Smith                             2.00
 L. O. Smith & Corona Typewriters       6.07
 Ditto, Inc.                            6.17
-```
+
 
 [stamp: FILE COPY OF THE RECORDS OF AMITYVILLE]
 [DATE FILMED: 1-19-94]
@@ -8378,7 +8383,7 @@ It was moved, seconded and carried, that an assistant to Mrs. Mayo be employed a
 Mr. Ruff reported that the Amityville Village Players had made application for the use of the High School Auditorium for December 10th for the presentation of a play, the proceeds to go to the Junior Red Cross. On motion the application was granted.
 
 It was moved, seconded and carried, that Miss Brown be engaged as dental hygienist at a salary of $47.50 per week for a period of about twelve weeks.
-```
+
 
 [stamp: Common School District Records, Amityville, NY]
 [illegible] 4-14-14
@@ -8548,7 +8553,7 @@ There being no further business, on motion, the meeting voted to adjourn.
 
 Florence Hartman
 Acting Clerk
-```
+
 
 [stamp: Received 1-4-33]
 [illegible - 271 consecutive lines unreadable]
@@ -10598,7 +10603,7 @@ Henry W. Leigh, Amityville, N. Y.  1,825.00
 Mr. Whitmore moved and Mr. Haab seconded the motion that the contract be awarded to the lowest bidder, Henry W. Leigh, and that service start on Monday, November 6th. This motion unanimously carried.
 
 The Clerk reported that following the adoption of the tax rate at the October 10th special meeting a certified copy of the resolution had been sent to each of the supervisors of the townships in which the district is located and that shortly thereafter Supervisor Johnson of the Town of Babylon had
-```
+
 
 [Note: The last sentence is cut off in the image and cannot be fully transcribed.]
 
@@ -12651,7 +12656,7 @@ The Building and Grounds Committee reported that Mr. Ruff favored the employment
 The Transportation Committee reported that Mr. Leigh had been asked to transport the pupils at the rate of $12.50 per day but that he had rejected the proposal. The Committee further reported that Mr. Leigh wanted $20.00 per day. At this point in the proceeding Mr. Leigh was consulted via the telephone and agreed to accept a rate of $18.00 per day. Mr. Kutcham moved and Mr. Haab seconded the motion that contract for the transportation of pupils for the current school year be awarded to Henry W. Leigh at the rate of $18.00 per day. This motion unanimously carried.
 
 The Purchasing Committee reported that Montgomery & Company had been awarded an order for manual training hardware at $118.26 pursuant to resolution of the Board but that it had not been accepted as their bid was for $145.26.
-```
+
 
 [stamp: Applied Image, Inc.]
 [illegible]
@@ -12985,7 +12990,7 @@ The President declared the meeting adjourned.
 
 C. K. Warren
 Clerk
-```
+
 
 [stamp: Common School District of Amityville]
 [File copy of the records of Amityville]
@@ -13145,7 +13150,7 @@ The Bruce Pub. Company                      3.00
 The Unman Laundry, Inc.                      0.14
 Chivers Book Binding Co.                    8.00
 N. Westermann Co., Inc.                      1.00
-```
+
 
 [stamp: Applied Image, Inc.]
 [illegible]
@@ -13604,7 +13609,7 @@ moved and Mr. Hubb seconded the motion that the district
 pay the cost of the test paper for the fourth, fifth and
 sixth grades as requested by Mr. Jones. This motion
 unanimously carried.
-```
+
 
 [stamp: Common School Board, Clinton, NY]
 [illegible section at bottom left]
@@ -15943,7 +15948,7 @@ vacuum cleaning system.
 On motion made by Dr. Van Dyck, seconded and carried,
 it was resolved that the Building Committee be instructed
 to investigate
-```
+
 
 [stamp: FILE COPY OF THE RECORDS OF ARMITVILLE
 DATE FILLED 1-4-94]
@@ -16359,7 +16364,7 @@ On motion duly made, seconded and carried, the bid of the Harrisburg Boiler Comp
 On motion made by Dr. Van Dyck, seconded, the following resolution was unanimously adopted,
 
 RESOLVED, that the Principal of the Grammar School, under the immediate direction and supervision of the Supervising Principal and shall complete charge of the Grammar School and shall perform such duties as may be delegated by the Supervising Principal; that he shall be responsible for the enforcement of the regulations of the Board of Education and the direction of the Supervising Principal in the matter of buildings and grounds and of all activities connected therewith and of all teachers, pupils, janitors and others occupied in or about the building and grounds and shall report promptly to the Supervising Principal any neglect of duty upon the part of any employee under his jurisdiction. He will also supervise care of the text books and supplies, temperature and ventilation of the different
-```
+
 
 [stamp: SEA CLIFF, N.Y.]
 [FILMED BY GOOD SHEPHERD WORK SERVICES]
@@ -16599,7 +16604,7 @@ presented to the District through the Board, the play-ground
 equipment at the Grammar School. On motion of Dr. Van Dyck,
 seconded and carried, the Board thanked Mrs. Diehl and
 expressed its approval of the play-ground equipment.
-```
+
 
 [stamp: FILE COPY OF THE RECORD OF AMIT VILLE
 DATE FILMED 9-4-64
@@ -17064,7 +17069,7 @@ There being no further business, the meeting thereupon adjourned.
 
 C. Warner
 Clerk
-```
+
 
 [stamp: Common School District Records, 1800s-1900s]
 [illegible]
@@ -18762,7 +18767,7 @@ their graduating classes.
 Very truly yours,
 
 George A. Brown, Principal
-```
+
 
 [stamp: FILE COPY OF THE RECORDS OF ARLINGTON WILLIAM]
 [DATE FILMED 4-4-04]
@@ -18969,7 +18974,7 @@ Rebecca C. Leigh 251.20
 There being no further business, the meeting thorenupon adjourned.
 
 [illegible signature]
-```
+
 
 [Note: The document appears to be a copy of meeting minutes from the Antiville High School district, likely from the late 19th or early 20th century. The archaic spelling ("thorenupon" for "thereupon") and formatting are preserved as requested. The signature at the bottom is illegible, so it's marked as [illegible].]
 
@@ -19407,7 +19412,7 @@ On motion duly made, seconded and carried, the Clerk
 was instructed to write a letter to Mr. George Curtis,
 thanking him for the splendid address he gave at the High
 School Graduation Exercises.
-```
+
 
 [stamp: High School, Amityville]  
 [FULL COPY OF THE RECORDS OF AMITYVILLE]  
@@ -19712,7 +19717,7 @@ adjourned.
 
 C. F. Warren
 Clork.
-```
+
 
 [stamp: FILE COPY OF THE RECORDS OF Annyville]
 [MICROFILMED BY GOOD SHEPHERD FILM SERVICES
@@ -20077,7 +20082,7 @@ Special Franchise Property 1,000.00
 Total Assessed Valuation $ 524,740.00
 
 WHEREAS, the Board of Assessors of the Town of Babylon have certified that the valuation of taxable property of said Town, located in said school district for the year 1926-27
-```
+
 
 [Note: The last sentence is cut off in the image and cannot be fully transcribed.]
 
@@ -20174,7 +20179,7 @@ Motion made, duly seconded and carried, that a Committee be appointed to draft a
 The President appointed the following Committee: Mr. Carswell, Dr. Van Dyck and Mr. Vogel.
 
 There being no further business - the meeting therupon adjourned.
-```
+
 
 [stamp: Amityville Common School District]
 [signature: Clerk]
@@ -21274,7 +21279,7 @@ Thompson, State Senator for this District, and that they
 be requested to use their best endeavours to introduce this
 act in the Assembly and Senate so that it may be passed at
 the present session of the Legislature.
-```
+
 
 [stamp: FILE COPY OF THE RECORDS OF AMITYVILLE
 MICROFILMED BY GOLD SHEPHERD MICROFILM
@@ -21889,7 +21894,7 @@ Teachers' Committee recommended that the following be offered contracts:
 
 Dorothy Hieber $2000.00 year
 Alice Wall 2000.00 "
-```
+
 
 [stamp: File Copy of the Records of Antiville, Date Filed 1-14-1904]
 [Microcop Resolution Test Chart No. 2]
@@ -22162,7 +22167,7 @@ adjoined.
 
 C. Marry
 Clerk
-```
+
 
 [stamp: FILE COPY OF THE RECORDS OF APT. VILLAGE
 DATE FILMED 4-14-04]
@@ -22542,7 +22547,7 @@ There being no further business, the meeting therupon adjourned.
 
 C. K. Warren
 Secretary.
-```
+
 
 [stamp: FILE COPY OF THE RECORDS OF ANNIVILLE
 HIGH SCHOOL OPERATED BY GOOD HARBOR UNION
@@ -23057,7 +23062,7 @@ Iroquois Publishing Company                                          37.00
 Houghton Mifflin Company                                            21.96
 Bacon & Vincent Co.                                                 10.10
 F. M. Ambrose Company                                               31.84
-```
+
 
 [stamp: Rochester Common School District]
 [illegible]
@@ -23178,7 +23183,7 @@ Central Scientific Company                  180.85
 There being no further business, the meeting thereupon adjourned.
 
 [illegible]                          Secretary
-```
+
 
 [stamp: FILE COPY OF THE RECORDS OF AMITY VILLE
 DATE FILLED 1-4-94
@@ -23269,7 +23274,7 @@ Motion made, duly seconded and carried, that a petition or whatever steps necess
 Motion made, duly seconded and carried, that the Finance Committee investigate the special fund of $125.00 (Approximately), now on deposit with the Bank of Amityville.
 
 Motion made, duly seconded and carried, that the Finance Committee, in conjunction with Mr. Ruff, investigate the advisability of starting a "school bank."
-```
+
 
 [stamp: FILE COPY OF THE RECORDS OF AMITYVILLE]
 [DATE FILLED: 4-14-07]
@@ -24046,7 +24051,7 @@ There being no further business, the meeting thereupon adjourned.
 
 C. Whitney
 Secretary.
-```
+
 
 [stamp: Amityville]
 [illegible - 192 consecutive lines unreadable]
@@ -24205,7 +24210,7 @@ T. Ketchem                                      54.64
 There being no further business, the meeting thereupon adjourned.
 
 [illegible]                                      Secretary.
-```
+
 
 [stamp: FILE COPY OF THE RECORDS OF AMITYVILLE
 MICROFILMED BY GOOD SHEPHERD WORK SERVICES
@@ -25144,7 +25149,7 @@ adjourned.
 
 [signature: C. W. Warren]
 Secretary
-```
+
 
 [stamp: Meeting Adjourned]
 [illegible]
@@ -26422,7 +26427,7 @@ Mr. Samuel T. Haff appeared before the Board and stressed the importance of maki
 Motion made, duly seconded and carried, that the matter of emergency repairs to the Grammar School roof, totaling $75.00, be and is hereby referred to the Building and Grounds Committee with full power to act.
 
 Motion made, duly seconded and carried, that the Transportation Committee advertise in the name of the Board, for bids for transportation of pupils for the ensuing school year. The following notice was thoroughly advertised for two weeks and the Clerk was directed to call a special meeting of the Board for September 18, 1939, to receive said bids
-```
+
 
 [Note: The document appears to be a transcription of a meeting minute from the New York State Common School system, likely from the early 20th century based on the date mentioned (1939). The original document seems to have been microfilmed, as indicated by the "MICROFILMED BY GOOD SHEPHERD WORK SERVICES" stamp on the left side. The text is presented in a formal, typewritten style typical of official records from that era.]
 
@@ -26997,7 +27002,7 @@ The President announced that the regular order of business would be dispensed wi
 The Clerk read letter of Thomas J. Cuff, Attorney at Law, Hempstead, New York, written on behalf of the V. P. Moore Engineering Company, Inc.; threatening to commence action to collect an outstanding balance alleged to be due them of $200.00. On motion made, duly seconded and carried, the Clerk was instructed to answer the letter.
 
 The Clerk read letter of Mr. E. T. Bregaw to Mr. Clinton Ingles, informing the Board of his intention to leave the teaching profession at the end of the current school year in order to enter upon a business career. The Clerk read Mr. Ingles's letter in answer, expressing the regret of the Board and the people of the Village in the loss of his future services. Motion made, duly seconded and carried, that the Clerk thank Mr. Bregaw for his timely notice of his intention to leave the faculty and that the Board express through its Secretary its regrets.
-```
+
 
 [Note: The document contains standard formatting typical of official meeting minutes from the early 20th century, including formal language and specific roles within the Board of Education. The transcription preserves all original capitalization, punctuation, and archaic spellings as instructed.]
 
@@ -29237,7 +29242,7 @@ Leidlaw Brothers, Inc.     $ 17.90
 There being no further business, the meeting the respons[ible] adjourned.
 
 Clerk.
-```
+
 
 [stamp: FILE COPY OF THE RECORDS OF AMITY VILLAGE
 MICROFILMED BY GOOD SHEPHERD WORK SERVICES
@@ -30580,7 +30585,7 @@ adjourned.
 
 C. R. Werren.
 Clerk.
-```
+
 
 [stamp: Common School District Records, April 1844]
 [illegible]
@@ -30922,7 +30927,7 @@ Clerk.
 
 [stamp: Common School District No. 1]
 [illegible]
-```
+
 
 Notes:
 - The document appears to be a financial record or ledger from a common school district.
@@ -31038,7 +31043,7 @@ Other Expenses of Business Admin.  400.00
 Educational Administration
 Census                             250.00
 Truant Officer                     300.00
-```
+
 
 [Note: The document appears to be a financial record or meeting minutes from the Amityville school district, detailing contracts awarded for various school improvements and the adoption of a budget for the 1930-31 school year. The text is presented in a typewritten format typical of official records from the early 20th century.]
 
@@ -31340,7 +31345,7 @@ Motion made, duly seconded and carried, that the contract for the painting of th
 There being no further business the meeting thereupon adjourned.
 
 Clerk.
-```
+
 
 [stamp: FILE COPY OF THE RECORDS OF ARNIS VILLE
 MICROFILMED BY GOOD SHEPHERD WORK SERVICES
@@ -31413,7 +31418,7 @@ The Clerk was instructed to notify Jesse W. Smith that effective September 1, 19
 Application of August Dingfield for position of Assistant Janitor read by the Clerk. Motion made, duly seconded and carried, that August Dingfield be engaged as Assistant Janitor at a salary of $50.00 per week, subject to the approval of the Board, effective as of September 1, 1930.
 
 The Clerk read the budget of expenses for the school year 1930-31, as adopted by the electors at the annual meeting, totaling $117,125.00, as follows:
-```
+
 
 [stamp: FILE COPY OF THE RECORDS OF AMITYVILLE]
 [NICROFILMED BY GOOD SHEPHERD MICRO SERVICES COWEN, OPERATOR - 1984]
@@ -31520,7 +31525,7 @@ Unque Agency, Inc.                                   113.09
 There being no further business, the meeting thereupon adjourned.
 
 C. [illegible]                                      Clerk.
-```
+
 
 [stamp: FILE COPY OF THE RECORDS OF AMHERSTVILLE
 INTERPRETED BY GOOD SHEPHERD UNIT SERVICES

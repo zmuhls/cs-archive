@@ -42,272 +42,272 @@ This collection gathers materials across the archive that explicitly reference t
 
 ### 1840s
 
-- [1845?]({{ '/artifacts/S0033_06/' | relative_url }})
-  [![IMG_0625](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0625.jpeg)]({{ '/artifacts/S0033_06/' | relative_url }})
+- [1845?]({{ '/artifacts/s0033-06/' | relative_url }})
+  [![IMG_0625](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0625.jpeg)]({{ '/artifacts/s0033-06/' | relative_url }})
 
 ### 1850s
 
-- [1855]({{ '/artifacts/S0014_005/' | relative_url }})
-  [![IMG_3337](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3337.jpeg)]({{ '/artifacts/S0014_005/' | relative_url }})
+- [1855]({{ '/artifacts/s0014-005/' | relative_url }})
+  [![IMG_3337](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3337.jpeg)]({{ '/artifacts/s0014-005/' | relative_url }})
 
 ### 1880s
 
-- [1881 — Saratoga, New York]({{ '/artifacts/CG0004/' | relative_url }})
-  [![IMG_0694](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0694.jpeg)]({{ '/artifacts/CG0004/' | relative_url }})
+- [1881 — Saratoga, New York]({{ '/artifacts/cg0004/' | relative_url }})
+  [![IMG_0694](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0694.jpeg)]({{ '/artifacts/cg0004/' | relative_url }})
 
-- [1882 — Yonkers, New York]({{ '/artifacts/CG0004/' | relative_url }})
-  [![IMG_0707](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0707.jpeg)]({{ '/artifacts/CG0004/' | relative_url }})
+- [1882 — Yonkers, New York]({{ '/artifacts/cg0004/' | relative_url }})
+  [![IMG_0707](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0707.jpeg)]({{ '/artifacts/cg0004/' | relative_url }})
 
-- [1884? — Baldwin Street, Elmira, N.Y.]({{ '/artifacts/S0046-19/' | relative_url }})
-  [![IMG_0727](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0727.jpeg)]({{ '/artifacts/S0046-19/' | relative_url }})
+- [1884? — Baldwin Street, Elmira, N.Y.]({{ '/artifacts/s0046-19/' | relative_url }})
+  [![IMG_0727](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0727.jpeg)]({{ '/artifacts/s0046-19/' | relative_url }})
 
-- [1885?]({{ '/artifacts/S0047/' | relative_url }})
-  [![IMG_0728](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0728.jpeg)]({{ '/artifacts/S0047/' | relative_url }})
+- [1885?]({{ '/artifacts/s0047/' | relative_url }})
+  [![IMG_0728](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0728.jpeg)]({{ '/artifacts/s0047/' | relative_url }})
 
-- [1887? — Elizabethtown]({{ '/artifacts/S0047-002/' | relative_url }})
-  [![IMG_0729](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0729.jpeg)]({{ '/artifacts/S0047-002/' | relative_url }})
+- [1887? — Elizabethtown]({{ '/artifacts/s0047-002/' | relative_url }})
+  [![IMG_0729](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0729.jpeg)]({{ '/artifacts/s0047-002/' | relative_url }})
 
-- [1887 — Elizabethtown, New York]({{ '/artifacts/S0048/' | relative_url }})
-  [![IMG_0730](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0730.jpeg)]({{ '/artifacts/S0048/' | relative_url }})
+- [1887 — Elizabethtown, New York]({{ '/artifacts/s0048/' | relative_url }})
+  [![IMG_0730](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0730.jpeg)]({{ '/artifacts/s0048/' | relative_url }})
 
-- [1888? — Watkins, 1888]({{ '/artifacts/S0048-10/' | relative_url }})
-  [![IMG_0739](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0739.jpeg)]({{ '/artifacts/S0048-10/' | relative_url }})
+- [1888? — Watkins, 1888]({{ '/artifacts/s0048-10/' | relative_url }})
+  [![IMG_0739](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0739.jpeg)]({{ '/artifacts/s0048-10/' | relative_url }})
 
-- [1889? — Brooklyn, 1889]({{ '/artifacts/S0048-011/' | relative_url }})
-  [![IMG_0740](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0740.jpeg)]({{ '/artifacts/S0048-011/' | relative_url }})
+- [1889? — Brooklyn, 1889]({{ '/artifacts/s0048-011/' | relative_url }})
+  [![IMG_0740](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0740.jpeg)]({{ '/artifacts/s0048-011/' | relative_url }})
 
-- [1889? — Brooklyn, N.Y.]({{ '/artifacts/CG0008/' | relative_url }})
-  [![IMG_3344](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3344.jpeg)]({{ '/artifacts/CG0008/' | relative_url }})
+- [1889? — Brooklyn, N.Y.]({{ '/artifacts/cg0008/' | relative_url }})
+  [![IMG_3344](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3344.jpeg)]({{ '/artifacts/cg0008/' | relative_url }})
 
-- [1889? — Brooklyn, N.Y.]({{ '/artifacts/CG0008/' | relative_url }})
-  [![IMG_3345](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3345.jpeg)]({{ '/artifacts/CG0008/' | relative_url }})
+- [1889? — Brooklyn, N.Y.]({{ '/artifacts/cg0008/' | relative_url }})
+  [![IMG_3345](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3345.jpeg)]({{ '/artifacts/cg0008/' | relative_url }})
 
 ### 1890s
 
-- [1890?]({{ '/artifacts/S0045_13/' | relative_url }})
-  [![IMG_0689](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0689.jpeg)]({{ '/artifacts/S0045_13/' | relative_url }})
+- [1890?]({{ '/artifacts/s0045-13/' | relative_url }})
+  [![IMG_0689](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0689.jpeg)]({{ '/artifacts/s0045-13/' | relative_url }})
 
-- [1890? — Saratoga Springs, NY]({{ '/artifacts/S0049/' | relative_url }})
-  [![IMG_0741](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0741.jpeg)]({{ '/artifacts/S0049/' | relative_url }})
+- [1890? — Saratoga Springs, NY]({{ '/artifacts/s0049/' | relative_url }})
+  [![IMG_0741](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0741.jpeg)]({{ '/artifacts/s0049/' | relative_url }})
 
-- [1891 — Saratoga Springs, N.Y.]({{ '/artifacts/S0051/' | relative_url }})
-  [![IMG_0774](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0774.jpeg)]({{ '/artifacts/S0051/' | relative_url }})
+- [1891 — Saratoga Springs, N.Y.]({{ '/artifacts/s0051/' | relative_url }})
+  [![IMG_0774](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0774.jpeg)]({{ '/artifacts/s0051/' | relative_url }})
 
 - [1892]({{ '/artifacts/s0020-002/' | relative_url }})
   [![IMG_3358](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3358.jpeg)]({{ '/artifacts/s0020-002/' | relative_url }})
 
-- [1894 — Saratoga Springs, N.Y.]({{ '/artifacts/S0052/' | relative_url }})
-  [![IMG_0776](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0776.jpeg)]({{ '/artifacts/S0052/' | relative_url }})
+- [1894 — Saratoga Springs, N.Y.]({{ '/artifacts/s0052/' | relative_url }})
+  [![IMG_0776](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0776.jpeg)]({{ '/artifacts/s0052/' | relative_url }})
 
-- [1894? — Saratoga Springs, New York]({{ '/artifacts/S0020/' | relative_url }})
-  [![IMG_3357](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3357.jpeg)]({{ '/artifacts/S0020/' | relative_url }})
+- [1894? — Saratoga Springs, New York]({{ '/artifacts/s0020/' | relative_url }})
+  [![IMG_3357](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3357.jpeg)]({{ '/artifacts/s0020/' | relative_url }})
 
-- [1894?]({{ '/artifacts/S0020/' | relative_url }})
-  [![IMG_3359](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3359.jpeg)]({{ '/artifacts/S0020/' | relative_url }})
+- [1894?]({{ '/artifacts/s0020/' | relative_url }})
+  [![IMG_3359](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3359.jpeg)]({{ '/artifacts/s0020/' | relative_url }})
 
-- [1895 — Syracuse, New York]({{ '/artifacts/S0054/' | relative_url }})
-  [![IMG_0792](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0792.jpeg)]({{ '/artifacts/S0054/' | relative_url }})
+- [1895 — Syracuse, New York]({{ '/artifacts/s0054/' | relative_url }})
+  [![IMG_0792](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0792.jpeg)]({{ '/artifacts/s0054/' | relative_url }})
 
-- [1895?]({{ '/artifacts/S0054-16/' | relative_url }})
-  [![IMG_0793](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0793.jpeg)]({{ '/artifacts/S0054-16/' | relative_url }})
+- [1895?]({{ '/artifacts/s0054-16/' | relative_url }})
+  [![IMG_0793](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0793.jpeg)]({{ '/artifacts/s0054-16/' | relative_url }})
 
-- [1896 — New York City]({{ '/artifacts/S0021-003/' | relative_url }})
-  [![IMG_3363](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3363.jpeg)]({{ '/artifacts/S0021-003/' | relative_url }})
+- [1896 — New York City]({{ '/artifacts/s0021-003/' | relative_url }})
+  [![IMG_3363](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3363.jpeg)]({{ '/artifacts/s0021-003/' | relative_url }})
 
-- [1897 — Rochester, N.Y. and New York City]({{ '/artifacts/S0054-018/' | relative_url }})
-  [![IMG_0795](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0795.jpeg)]({{ '/artifacts/S0054-018/' | relative_url }})
+- [1897 — Rochester, N.Y. and New York City]({{ '/artifacts/s0054-018/' | relative_url }})
+  [![IMG_0795](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0795.jpeg)]({{ '/artifacts/s0054-018/' | relative_url }})
 
-- [1897 — New York City, New York]({{ '/artifacts/S0021_002/' | relative_url }})
-  [![IMG_3362](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3362.jpeg)]({{ '/artifacts/S0021_002/' | relative_url }})
+- [1897 — New York City, New York]({{ '/artifacts/s0021-002/' | relative_url }})
+  [![IMG_3362](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3362.jpeg)]({{ '/artifacts/s0021-002/' | relative_url }})
 
-- [1897 — New York City, New York]({{ '/artifacts/S0023/' | relative_url }})
-  [![IMG_3374](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3374.jpeg)]({{ '/artifacts/S0023/' | relative_url }})
+- [1897 — New York City, New York]({{ '/artifacts/s0023/' | relative_url }})
+  [![IMG_3374](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3374.jpeg)]({{ '/artifacts/s0023/' | relative_url }})
 
-- [1897?]({{ '/artifacts/S0024_1/' | relative_url }})
-  [![IMG_3375](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3375.jpeg)]({{ '/artifacts/S0024_1/' | relative_url }})
+- [1897?]({{ '/artifacts/s0024-1/' | relative_url }})
+  [![IMG_3375](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3375.jpeg)]({{ '/artifacts/s0024-1/' | relative_url }})
 
-- [1897?]({{ '/artifacts/S0026-0012/' | relative_url }})
-  [![IMG_3390](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3390.jpeg)]({{ '/artifacts/S0026-0012/' | relative_url }})
+- [1897?]({{ '/artifacts/s0026-0012/' | relative_url }})
+  [![IMG_3390](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3390.jpeg)]({{ '/artifacts/s0026-0012/' | relative_url }})
 
-- [1897? — New York City]({{ '/artifacts/S0026-17/' | relative_url }})
-  [![IMG_3395](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3395.jpeg)]({{ '/artifacts/S0026-17/' | relative_url }})
+- [1897? — New York City]({{ '/artifacts/s0026-17/' | relative_url }})
+  [![IMG_3395](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3395.jpeg)]({{ '/artifacts/s0026-17/' | relative_url }})
 
-- [1898 — Rochester, N.Y.]({{ '/artifacts/S0056/' | relative_url }})
-  [![IMG_0809](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0809.jpeg)]({{ '/artifacts/S0056/' | relative_url }})
+- [1898 — Rochester, N.Y.]({{ '/artifacts/s0056/' | relative_url }})
+  [![IMG_0809](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0809.jpeg)]({{ '/artifacts/s0056/' | relative_url }})
 
 ### 1900s
 
-- [1900?]({{ '/artifacts/S0043-002/' | relative_url }})
-  [![IMG_0665](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0665.jpeg)]({{ '/artifacts/S0043-002/' | relative_url }})
+- [1900?]({{ '/artifacts/s0043-002/' | relative_url }})
+  [![IMG_0665](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0665.jpeg)]({{ '/artifacts/s0043-002/' | relative_url }})
 
-- [1900 — Thousand Islands, N.Y.]({{ '/artifacts/CG0002/' | relative_url }})
-  [![IMG_0671](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0671.jpeg)]({{ '/artifacts/CG0002/' | relative_url }})
+- [1900 — Thousand Islands, N.Y.]({{ '/artifacts/cg0002/' | relative_url }})
+  [![IMG_0671](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0671.jpeg)]({{ '/artifacts/cg0002/' | relative_url }})
 
-- [1900? — New York, N.Y.]({{ '/artifacts/S0026/' | relative_url }})
-  [![IMG_3386](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3386.jpeg)]({{ '/artifacts/S0026/' | relative_url }})
+- [1900? — New York, N.Y.]({{ '/artifacts/s0026/' | relative_url }})
+  [![IMG_3386](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3386.jpeg)]({{ '/artifacts/s0026/' | relative_url }})
 
-- [1901? — Buffalo, New York]({{ '/artifacts/S0043-016/' | relative_url }})
-  [![IMG_0672](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0672.jpeg)]({{ '/artifacts/S0043-016/' | relative_url }})
+- [1901? — Buffalo, New York]({{ '/artifacts/s0043-016/' | relative_url }})
+  [![IMG_0672](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0672.jpeg)]({{ '/artifacts/s0043-016/' | relative_url }})
 
-- [1901 — Buffalo, N.Y.]({{ '/artifacts/CG0002/' | relative_url }})
-  [![IMG_0673](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0673.jpeg)]({{ '/artifacts/CG0002/' | relative_url }})
+- [1901 — Buffalo, N.Y.]({{ '/artifacts/cg0002/' | relative_url }})
+  [![IMG_0673](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0673.jpeg)]({{ '/artifacts/cg0002/' | relative_url }})
 
-- [1901? — Buffalo, New York]({{ '/artifacts/S0043-018/' | relative_url }})
-  [![IMG_0674](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0674.jpeg)]({{ '/artifacts/S0043-018/' | relative_url }})
+- [1901? — Buffalo, New York]({{ '/artifacts/s0043-018/' | relative_url }})
+  [![IMG_0674](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0674.jpeg)]({{ '/artifacts/s0043-018/' | relative_url }})
 
-- [1901 — Buffalo, N.Y.]({{ '/artifacts/S0044/' | relative_url }})
-  [![IMG_0675](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0675.jpeg)]({{ '/artifacts/S0044/' | relative_url }})
+- [1901 — Buffalo, N.Y.]({{ '/artifacts/s0044/' | relative_url }})
+  [![IMG_0675](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0675.jpeg)]({{ '/artifacts/s0044/' | relative_url }})
 
-- [1901 — Buffalo, New York]({{ '/artifacts/S0044_3/' | relative_url }})
-  [![IMG_0676](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0676.jpeg)]({{ '/artifacts/S0044_3/' | relative_url }})
+- [1901 — Buffalo, New York]({{ '/artifacts/s0044-3/' | relative_url }})
+  [![IMG_0676](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0676.jpeg)]({{ '/artifacts/s0044-3/' | relative_url }})
 
-- [1902? — Saratoga, New York]({{ '/artifacts/S0044_004/' | relative_url }})
-  [![IMG_0677](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0677.jpeg)]({{ '/artifacts/S0044_004/' | relative_url }})
+- [1902? — Saratoga, New York]({{ '/artifacts/s0044-004/' | relative_url }})
+  [![IMG_0677](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0677.jpeg)]({{ '/artifacts/s0044-004/' | relative_url }})
 
-- [1905]({{ '/artifacts/S0045_04/' | relative_url }})
-  [![IMG_0683](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0683.jpeg)]({{ '/artifacts/S0045_04/' | relative_url }})
+- [1905]({{ '/artifacts/s0045-04/' | relative_url }})
+  [![IMG_0683](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0683.jpeg)]({{ '/artifacts/s0045-04/' | relative_url }})
 
-- [1905 — Syracuse, New York]({{ '/artifacts/S0045/' | relative_url }})
-  [![IMG_0684](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0684.jpeg)]({{ '/artifacts/S0045/' | relative_url }})
+- [1905 — Syracuse, New York]({{ '/artifacts/s0045/' | relative_url }})
+  [![IMG_0684](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0684.jpeg)]({{ '/artifacts/s0045/' | relative_url }})
 
-- [1906 — Syracuse]({{ '/artifacts/S0045/' | relative_url }})
-  [![IMG_0692](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0692.jpeg)]({{ '/artifacts/S0045/' | relative_url }})
+- [1906 — Syracuse]({{ '/artifacts/s0045/' | relative_url }})
+  [![IMG_0692](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0692.jpeg)]({{ '/artifacts/s0045/' | relative_url }})
 
 ### 1910s
 
-- [1911? — New York, New York]({{ '/artifacts/S0026/' | relative_url }})
-  [![IMG_3388](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3388.jpeg)]({{ '/artifacts/S0026/' | relative_url }})
+- [1911? — New York, New York]({{ '/artifacts/s0026/' | relative_url }})
+  [![IMG_3388](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3388.jpeg)]({{ '/artifacts/s0026/' | relative_url }})
 
-- [1911?]({{ '/artifacts/S0026/' | relative_url }})
-  [![IMG_3394](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3394.jpeg)]({{ '/artifacts/S0026/' | relative_url }})
+- [1911?]({{ '/artifacts/s0026/' | relative_url }})
+  [![IMG_3394](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3394.jpeg)]({{ '/artifacts/s0026/' | relative_url }})
 
 ### 1920s
 
-- [1922?]({{ '/artifacts/S0009_0001/' | relative_url }})
-  [![IMG_3326](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3326.jpeg)]({{ '/artifacts/S0009_0001/' | relative_url }})
+- [1922?]({{ '/artifacts/s0009-0001/' | relative_url }})
+  [![IMG_3326](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3326.jpeg)]({{ '/artifacts/s0009-0001/' | relative_url }})
 
-- [1923?]({{ '/artifacts/S0030-002/' | relative_url }})
-  [![IMG_0615](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0615.jpeg)]({{ '/artifacts/S0030-002/' | relative_url }})
+- [1923?]({{ '/artifacts/s0030-002/' | relative_url }})
+  [![IMG_0615](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0615.jpeg)]({{ '/artifacts/s0030-002/' | relative_url }})
 
-- [1925?]({{ '/artifacts/S0033-004/' | relative_url }})
-  [![IMG_0623](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0623.jpeg)]({{ '/artifacts/S0033-004/' | relative_url }})
+- [1925?]({{ '/artifacts/s0033-004/' | relative_url }})
+  [![IMG_0623](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0623.jpeg)]({{ '/artifacts/s0033-004/' | relative_url }})
 
-- [1926?]({{ '/artifacts/S0034-005/' | relative_url }})
-  [![IMG_0631](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0631.jpeg)]({{ '/artifacts/S0034-005/' | relative_url }})
+- [1926?]({{ '/artifacts/s0034-005/' | relative_url }})
+  [![IMG_0631](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0631.jpeg)]({{ '/artifacts/s0034-005/' | relative_url }})
 
-- [1927]({{ '/artifacts/S0035-002/' | relative_url }})
-  [![IMG_0635](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0635.jpeg)]({{ '/artifacts/S0035-002/' | relative_url }})
+- [1927]({{ '/artifacts/s0035-002/' | relative_url }})
+  [![IMG_0635](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0635.jpeg)]({{ '/artifacts/s0035-002/' | relative_url }})
 
-- [1927? — Utica (event), Albany (publisher)]({{ '/artifacts/AG005/' | relative_url }})
-  [![IMG_0654](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0654.jpeg)]({{ '/artifacts/AG005/' | relative_url }})
+- [1927? — Utica (event), Albany (publisher)]({{ '/artifacts/ag005/' | relative_url }})
+  [![IMG_0654](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0654.jpeg)]({{ '/artifacts/ag005/' | relative_url }})
 
-- [1927? — New York State Teachers' Association history notes]({{ '/artifacts/AG006/' | relative_url }})
-  [![IMG_0655](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0655.jpeg)]({{ '/artifacts/AG006/' | relative_url }})
+- [1927? — New York State Teachers' Association history notes]({{ '/artifacts/ag006/' | relative_url }})
+  [![IMG_0655](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0655.jpeg)]({{ '/artifacts/ag006/' | relative_url }})
 
 ### 1940s
 
-- [1941]({{ '/artifacts/S0031_001/' | relative_url }})
-  [![IMG_0619](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0619.jpeg)]({{ '/artifacts/S0031_001/' | relative_url }})
+- [1941]({{ '/artifacts/s0031-001/' | relative_url }})
+  [![IMG_0619](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0619.jpeg)]({{ '/artifacts/s0031-001/' | relative_url }})
 
 ### 2000s
 
-- [2000 — New York City, New York]({{ '/artifacts/S0026-19/' | relative_url }})
-  [![IMG_3397](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3397.jpeg)]({{ '/artifacts/S0026-19/' | relative_url }})
+- [2000 — New York City, New York]({{ '/artifacts/s0026-19/' | relative_url }})
+  [![IMG_3397](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3397.jpeg)]({{ '/artifacts/s0026-19/' | relative_url }})
 
 ### Undated
 
-- [Undated]({{ '/artifacts/S0033_002/' | relative_url }})
-  [![IMG_0621](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0621.jpeg)]({{ '/artifacts/S0033_002/' | relative_url }})
+- [Undated]({{ '/artifacts/s0033-002/' | relative_url }})
+  [![IMG_0621](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0621.jpeg)]({{ '/artifacts/s0033-002/' | relative_url }})
 
-- [Undated — Rochester, New York]({{ '/artifacts/S0034/' | relative_url }})
-  [![IMG_0627](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0627.jpeg)]({{ '/artifacts/S0034/' | relative_url }})
+- [Undated — Rochester, New York]({{ '/artifacts/s0034/' | relative_url }})
+  [![IMG_0627](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0627.jpeg)]({{ '/artifacts/s0034/' | relative_url }})
 
-- [Undated]({{ '/artifacts/S0034_3/' | relative_url }})
-  [![IMG_0629](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0629.jpeg)]({{ '/artifacts/S0034_3/' | relative_url }})
+- [Undated]({{ '/artifacts/s0034-3/' | relative_url }})
+  [![IMG_0629](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0629.jpeg)]({{ '/artifacts/s0034-3/' | relative_url }})
 
-- [Undated]({{ '/artifacts/S0034_07/' | relative_url }})
-  [![IMG_0633](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0633.jpeg)]({{ '/artifacts/S0034_07/' | relative_url }})
+- [Undated]({{ '/artifacts/s0034-07/' | relative_url }})
+  [![IMG_0633](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0633.jpeg)]({{ '/artifacts/s0034-07/' | relative_url }})
 
-- [Undated — NYS Teachers Association publications overview]({{ '/artifacts/AG004/' | relative_url }})
-  [![IMG_0638](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0638.jpeg)]({{ '/artifacts/AG004/' | relative_url }})
+- [Undated — NYS Teachers Association publications overview]({{ '/artifacts/ag004/' | relative_url }})
+  [![IMG_0638](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0638.jpeg)]({{ '/artifacts/ag004/' | relative_url }})
 
-- [Undated — NYS Teachers Association publications overview]({{ '/artifacts/AG004/' | relative_url }})
-  [![IMG_0640](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0640.jpeg)]({{ '/artifacts/AG004/' | relative_url }})
+- [Undated — NYS Teachers Association publications overview]({{ '/artifacts/ag004/' | relative_url }})
+  [![IMG_0640](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0640.jpeg)]({{ '/artifacts/ag004/' | relative_url }})
 
-- [Undated — NYS Teachers Association summary sheet]({{ '/artifacts/AG004/' | relative_url }})
-  [![IMG_0649](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0649.jpeg)]({{ '/artifacts/AG004/' | relative_url }})
+- [Undated — NYS Teachers Association summary sheet]({{ '/artifacts/ag004/' | relative_url }})
+  [![IMG_0649](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0649.jpeg)]({{ '/artifacts/ag004/' | relative_url }})
 
-- [Undated]({{ '/artifacts/S0036-019/' | relative_url }})
-  [![IMG_0662](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0662.jpeg)]({{ '/artifacts/S0036-019/' | relative_url }})
+- [Undated]({{ '/artifacts/s0036-019/' | relative_url }})
+  [![IMG_0662](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0662.jpeg)]({{ '/artifacts/s0036-019/' | relative_url }})
 
-- [Undated]({{ '/artifacts/S0042/' | relative_url }})
-  [![IMG_0663](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0663.jpeg)]({{ '/artifacts/S0042/' | relative_url }})
+- [Undated]({{ '/artifacts/s0042/' | relative_url }})
+  [![IMG_0663](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0663.jpeg)]({{ '/artifacts/s0042/' | relative_url }})
 
-- [Undated — Cliff Haven, New York]({{ '/artifacts/S0044-010/' | relative_url }})
-  [![IMG_0680](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0680.jpeg)]({{ '/artifacts/S0044-010/' | relative_url }})
+- [Undated — Cliff Haven, New York]({{ '/artifacts/s0044-010/' | relative_url }})
+  [![IMG_0680](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0680.jpeg)]({{ '/artifacts/s0044-010/' | relative_url }})
 
-- [Undated]({{ '/artifacts/S0044/' | relative_url }})
-  [![IMG_0681](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0681.jpeg)]({{ '/artifacts/S0044/' | relative_url }})
+- [Undated]({{ '/artifacts/s0044/' | relative_url }})
+  [![IMG_0681](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0681.jpeg)]({{ '/artifacts/s0044/' | relative_url }})
 
-- [Undated]({{ '/artifacts/S0045/' | relative_url }})
-  [![IMG_0685](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0685.jpeg)]({{ '/artifacts/S0045/' | relative_url }})
+- [Undated]({{ '/artifacts/s0045/' | relative_url }})
+  [![IMG_0685](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0685.jpeg)]({{ '/artifacts/s0045/' | relative_url }})
 
-- [Undated — Fort William Henry Hotel, Fort Edward, N.Y.]({{ '/artifacts/S0046-18/' | relative_url }})
-  [![IMG_0726](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0726.jpeg)]({{ '/artifacts/S0046-18/' | relative_url }})
+- [Undated — Fort William Henry Hotel, Fort Edward, N.Y.]({{ '/artifacts/s0046-18/' | relative_url }})
+  [![IMG_0726](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0726.jpeg)]({{ '/artifacts/s0046-18/' | relative_url }})
 
-- [Undated]({{ '/artifacts/S0050/' | relative_url }})
-  [![IMG_0771](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0771.jpeg)]({{ '/artifacts/S0050/' | relative_url }})
+- [Undated]({{ '/artifacts/s0050/' | relative_url }})
+  [![IMG_0771](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0771.jpeg)]({{ '/artifacts/s0050/' | relative_url }})
 
-- [Undated]({{ '/artifacts/S0052/' | relative_url }})
-  [![IMG_0775](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0775.jpeg)]({{ '/artifacts/S0052/' | relative_url }})
+- [Undated]({{ '/artifacts/s0052/' | relative_url }})
+  [![IMG_0775](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0775.jpeg)]({{ '/artifacts/s0052/' | relative_url }})
 
-- [Undated]({{ '/artifacts/S0015/' | relative_url }})
-  [![IMG_3338](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3338.jpeg)]({{ '/artifacts/S0015/' | relative_url }})
+- [Undated]({{ '/artifacts/s0015/' | relative_url }})
+  [![IMG_3338](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3338.jpeg)]({{ '/artifacts/s0015/' | relative_url }})
 
-- [Undated]({{ '/artifacts/S0021/' | relative_url }})
-  [![IMG_3364](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3364.jpeg)]({{ '/artifacts/S0021/' | relative_url }})
+- [Undated]({{ '/artifacts/s0021/' | relative_url }})
+  [![IMG_3364](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3364.jpeg)]({{ '/artifacts/s0021/' | relative_url }})
 
-- [Undated — New York, N.Y.]({{ '/artifacts/S0024/' | relative_url }})
-  [![IMG_3376](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3376.jpeg)]({{ '/artifacts/S0024/' | relative_url }})
+- [Undated — New York, N.Y.]({{ '/artifacts/s0024/' | relative_url }})
+  [![IMG_3376](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3376.jpeg)]({{ '/artifacts/s0024/' | relative_url }})
 
-- [Undated]({{ '/artifacts/S0026/' | relative_url }})
-  [![IMG_3378](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3378.jpeg)]({{ '/artifacts/S0026/' | relative_url }})
+- [Undated]({{ '/artifacts/s0026/' | relative_url }})
+  [![IMG_3378](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3378.jpeg)]({{ '/artifacts/s0026/' | relative_url }})
 
-- [Undated — New York, New York]({{ '/artifacts/S0026-002/' | relative_url }})
-  [![IMG_3379](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3379.jpeg)]({{ '/artifacts/S0026-002/' | relative_url }})
+- [Undated — New York, New York]({{ '/artifacts/s0026-002/' | relative_url }})
+  [![IMG_3379](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3379.jpeg)]({{ '/artifacts/s0026-002/' | relative_url }})
 
-- [Undated — New York, New York]({{ '/artifacts/S0026-04/' | relative_url }})
-  [![IMG_3381](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3381.jpeg)]({{ '/artifacts/S0026-04/' | relative_url }})
+- [Undated — New York, New York]({{ '/artifacts/s0026-04/' | relative_url }})
+  [![IMG_3381](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3381.jpeg)]({{ '/artifacts/s0026-04/' | relative_url }})
 
-- [Undated — New York, N.Y.]({{ '/artifacts/S0026/' | relative_url }})
-  [![IMG_3382](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3382.jpeg)]({{ '/artifacts/S0026/' | relative_url }})
+- [Undated — New York, N.Y.]({{ '/artifacts/s0026/' | relative_url }})
+  [![IMG_3382](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3382.jpeg)]({{ '/artifacts/s0026/' | relative_url }})
 
-- [Undated]({{ '/artifacts/S0026-06/' | relative_url }})
-  [![IMG_3384](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3384.jpeg)]({{ '/artifacts/S0026-06/' | relative_url }})
+- [Undated]({{ '/artifacts/s0026-06/' | relative_url }})
+  [![IMG_3384](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3384.jpeg)]({{ '/artifacts/s0026-06/' | relative_url }})
 
-- [Undated — New York State]({{ '/artifacts/S0026/' | relative_url }})
-  [![IMG_3385](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3385.jpeg)]({{ '/artifacts/S0026/' | relative_url }})
+- [Undated — New York State]({{ '/artifacts/s0026/' | relative_url }})
+  [![IMG_3385](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3385.jpeg)]({{ '/artifacts/s0026/' | relative_url }})
 
-- [Undated — New York]({{ '/artifacts/S0026_09/' | relative_url }})
-  [![IMG_3387](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3387.jpeg)]({{ '/artifacts/S0026_09/' | relative_url }})
+- [Undated — New York]({{ '/artifacts/s0026-09/' | relative_url }})
+  [![IMG_3387](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3387.jpeg)]({{ '/artifacts/s0026-09/' | relative_url }})
 
-- [Undated]({{ '/artifacts/S0026-11/' | relative_url }})
-  [![IMG_3389](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3389.jpeg)]({{ '/artifacts/S0026-11/' | relative_url }})
+- [Undated]({{ '/artifacts/s0026-11/' | relative_url }})
+  [![IMG_3389](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3389.jpeg)]({{ '/artifacts/s0026-11/' | relative_url }})
 
-- [Undated — New York, New York]({{ '/artifacts/S0026-13/' | relative_url }})
-  [![IMG_3391](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3391.jpeg)]({{ '/artifacts/S0026-13/' | relative_url }})
+- [Undated — New York, New York]({{ '/artifacts/s0026-13/' | relative_url }})
+  [![IMG_3391](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3391.jpeg)]({{ '/artifacts/s0026-13/' | relative_url }})
 
-- [Undated]({{ '/artifacts/S0026/' | relative_url }})
-  [![IMG_3392](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3392.jpeg)]({{ '/artifacts/S0026/' | relative_url }})
+- [Undated]({{ '/artifacts/s0026/' | relative_url }})
+  [![IMG_3392](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3392.jpeg)]({{ '/artifacts/s0026/' | relative_url }})
 
-- [Undated]({{ '/artifacts/S0026/' | relative_url }})
-  [![IMG_3393](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3393.jpeg)]({{ '/artifacts/S0026/' | relative_url }})
+- [Undated]({{ '/artifacts/s0026/' | relative_url }})
+  [![IMG_3393](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3393.jpeg)]({{ '/artifacts/s0026/' | relative_url }})
 
-- [Undated]({{ '/artifacts/S0030-6/' | relative_url }})
-  [![IMG_3425](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3425.jpeg)]({{ '/artifacts/S0030-6/' | relative_url }})
+- [Undated]({{ '/artifacts/s0030-6/' | relative_url }})
+  [![IMG_3425](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3425.jpeg)]({{ '/artifacts/s0030-6/' | relative_url }})
 
-- [Undated]({{ '/artifacts/S0058/' | relative_url }})
-  [![IMG_3491](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3491.jpeg)]({{ '/artifacts/S0058/' | relative_url }})
+- [Undated]({{ '/artifacts/s0058/' | relative_url }})
+  [![IMG_3491](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3491.jpeg)]({{ '/artifacts/s0058/' | relative_url }})
 
 ---
 
@@ -315,202 +315,202 @@ This collection gathers materials across the archive that explicitly reference t
 
 ### Annual Meetings & Proceedings
 
-- [1900 — Thousand Islands, N.Y. (CG0002)]({{ '/artifacts/CG0002/' | relative_url }})
-  [![IMG_0671](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0671.jpeg)]({{ '/artifacts/CG0002/' | relative_url }})
+- [1900 — Thousand Islands, N.Y. (CG0002)]({{ '/artifacts/cg0002/' | relative_url }})
+  [![IMG_0671](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0671.jpeg)]({{ '/artifacts/cg0002/' | relative_url }})
 
-- [1901 — Buffalo, N.Y. (CG0002)]({{ '/artifacts/CG0002/' | relative_url }})
-  [![IMG_0673](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0673.jpeg)]({{ '/artifacts/CG0002/' | relative_url }})
+- [1901 — Buffalo, N.Y. (CG0002)]({{ '/artifacts/cg0002/' | relative_url }})
+  [![IMG_0673](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0673.jpeg)]({{ '/artifacts/cg0002/' | relative_url }})
 
-- [1881 — Saratoga, New York (CG0004)]({{ '/artifacts/CG0004/' | relative_url }})
-  [![IMG_0694](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0694.jpeg)]({{ '/artifacts/CG0004/' | relative_url }})
+- [1881 — Saratoga, New York (CG0004)]({{ '/artifacts/cg0004/' | relative_url }})
+  [![IMG_0694](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0694.jpeg)]({{ '/artifacts/cg0004/' | relative_url }})
 
-- [1882 — Yonkers, New York (CG0004)]({{ '/artifacts/CG0004/' | relative_url }})
-  [![IMG_0707](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0707.jpeg)]({{ '/artifacts/CG0004/' | relative_url }})
+- [1882 — Yonkers, New York (CG0004)]({{ '/artifacts/cg0004/' | relative_url }})
+  [![IMG_0707](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0707.jpeg)]({{ '/artifacts/cg0004/' | relative_url }})
 
-- [1922? (S0009_0001)]({{ '/artifacts/S0009_0001/' | relative_url }})
-  [![IMG_3326](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3326.jpeg)]({{ '/artifacts/S0009_0001/' | relative_url }})
+- [1922? (S0009_0001)]({{ '/artifacts/s0009-0001/' | relative_url }})
+  [![IMG_3326](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3326.jpeg)]({{ '/artifacts/s0009-0001/' | relative_url }})
 
-- [Undated (S0015)]({{ '/artifacts/S0015/' | relative_url }})
-  [![IMG_3338](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3338.jpeg)]({{ '/artifacts/S0015/' | relative_url }})
+- [Undated (S0015)]({{ '/artifacts/s0015/' | relative_url }})
+  [![IMG_3338](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3338.jpeg)]({{ '/artifacts/s0015/' | relative_url }})
 
-- [1894? — Saratoga Springs, New York (S0020)]({{ '/artifacts/S0020/' | relative_url }})
-  [![IMG_3357](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3357.jpeg)]({{ '/artifacts/S0020/' | relative_url }})
+- [1894? — Saratoga Springs, New York (S0020)]({{ '/artifacts/s0020/' | relative_url }})
+  [![IMG_3357](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3357.jpeg)]({{ '/artifacts/s0020/' | relative_url }})
 
-- [Undated (S0021)]({{ '/artifacts/S0021/' | relative_url }})
-  [![IMG_3364](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3364.jpeg)]({{ '/artifacts/S0021/' | relative_url }})
+- [Undated (S0021)]({{ '/artifacts/s0021/' | relative_url }})
+  [![IMG_3364](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3364.jpeg)]({{ '/artifacts/s0021/' | relative_url }})
 
-- [1897 — New York City, New York (S0021_002)]({{ '/artifacts/S0021_002/' | relative_url }})
-  [![IMG_3362](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3362.jpeg)]({{ '/artifacts/S0021_002/' | relative_url }})
+- [1897 — New York City, New York (S0021_002)]({{ '/artifacts/s0021-002/' | relative_url }})
+  [![IMG_3362](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3362.jpeg)]({{ '/artifacts/s0021-002/' | relative_url }})
 
-- [1897? (S0024_1)]({{ '/artifacts/S0024_1/' | relative_url }})
-  [![IMG_3375](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3375.jpeg)]({{ '/artifacts/S0024_1/' | relative_url }})
+- [1897? (S0024_1)]({{ '/artifacts/s0024-1/' | relative_url }})
+  [![IMG_3375](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3375.jpeg)]({{ '/artifacts/s0024-1/' | relative_url }})
 
-- [1897? (S0026-0012)]({{ '/artifacts/S0026-0012/' | relative_url }})
-  [![IMG_3390](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3390.jpeg)]({{ '/artifacts/S0026-0012/' | relative_url }})
+- [1897? (S0026-0012)]({{ '/artifacts/s0026-0012/' | relative_url }})
+  [![IMG_3390](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3390.jpeg)]({{ '/artifacts/s0026-0012/' | relative_url }})
 
-- [1897? — New York City (S0026-17)]({{ '/artifacts/S0026-17/' | relative_url }})
-  [![IMG_3395](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3395.jpeg)]({{ '/artifacts/S0026-17/' | relative_url }})
+- [1897? — New York City (S0026-17)]({{ '/artifacts/s0026-17/' | relative_url }})
+  [![IMG_3395](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3395.jpeg)]({{ '/artifacts/s0026-17/' | relative_url }})
 
-- [1926? (S0034-005)]({{ '/artifacts/S0034-005/' | relative_url }})
-  [![IMG_0631](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0631.jpeg)]({{ '/artifacts/S0034-005/' | relative_url }})
+- [1926? (S0034-005)]({{ '/artifacts/s0034-005/' | relative_url }})
+  [![IMG_0631](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0631.jpeg)]({{ '/artifacts/s0034-005/' | relative_url }})
 
-- [Undated (S0042)]({{ '/artifacts/S0042/' | relative_url }})
-  [![IMG_0663](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0663.jpeg)]({{ '/artifacts/S0042/' | relative_url }})
+- [Undated (S0042)]({{ '/artifacts/s0042/' | relative_url }})
+  [![IMG_0663](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0663.jpeg)]({{ '/artifacts/s0042/' | relative_url }})
 
-- [1900? (S0043-002)]({{ '/artifacts/S0043-002/' | relative_url }})
-  [![IMG_0665](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0665.jpeg)]({{ '/artifacts/S0043-002/' | relative_url }})
+- [1900? (S0043-002)]({{ '/artifacts/s0043-002/' | relative_url }})
+  [![IMG_0665](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0665.jpeg)]({{ '/artifacts/s0043-002/' | relative_url }})
 
-- [1901? — Buffalo, New York (S0043-016)]({{ '/artifacts/S0043-016/' | relative_url }})
-  [![IMG_0672](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0672.jpeg)]({{ '/artifacts/S0043-016/' | relative_url }})
+- [1901? — Buffalo, New York (S0043-016)]({{ '/artifacts/s0043-016/' | relative_url }})
+  [![IMG_0672](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0672.jpeg)]({{ '/artifacts/s0043-016/' | relative_url }})
 
-- [1901 — Buffalo, N.Y. (S0044)]({{ '/artifacts/S0044/' | relative_url }})
-  [![IMG_0675](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0675.jpeg)]({{ '/artifacts/S0044/' | relative_url }})
+- [1901 — Buffalo, N.Y. (S0044)]({{ '/artifacts/s0044/' | relative_url }})
+  [![IMG_0675](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0675.jpeg)]({{ '/artifacts/s0044/' | relative_url }})
 
-- [Undated (S0044)]({{ '/artifacts/S0044/' | relative_url }})
-  [![IMG_0681](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0681.jpeg)]({{ '/artifacts/S0044/' | relative_url }})
+- [Undated (S0044)]({{ '/artifacts/s0044/' | relative_url }})
+  [![IMG_0681](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0681.jpeg)]({{ '/artifacts/s0044/' | relative_url }})
 
-- [Undated — Cliff Haven, New York (S0044-010)]({{ '/artifacts/S0044-010/' | relative_url }})
-  [![IMG_0680](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0680.jpeg)]({{ '/artifacts/S0044-010/' | relative_url }})
+- [Undated — Cliff Haven, New York (S0044-010)]({{ '/artifacts/s0044-010/' | relative_url }})
+  [![IMG_0680](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0680.jpeg)]({{ '/artifacts/s0044-010/' | relative_url }})
 
-- [1902? — Saratoga, New York (S0044_004)]({{ '/artifacts/S0044_004/' | relative_url }})
-  [![IMG_0677](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0677.jpeg)]({{ '/artifacts/S0044_004/' | relative_url }})
+- [1902? — Saratoga, New York (S0044_004)]({{ '/artifacts/s0044-004/' | relative_url }})
+  [![IMG_0677](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0677.jpeg)]({{ '/artifacts/s0044-004/' | relative_url }})
 
-- [1905 — Syracuse, New York (S0045)]({{ '/artifacts/S0045/' | relative_url }})
-  [![IMG_0684](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0684.jpeg)]({{ '/artifacts/S0045/' | relative_url }})
+- [1905 — Syracuse, New York (S0045)]({{ '/artifacts/s0045/' | relative_url }})
+  [![IMG_0684](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0684.jpeg)]({{ '/artifacts/s0045/' | relative_url }})
 
-- [1906 — Syracuse (S0045)]({{ '/artifacts/S0045/' | relative_url }})
-  [![IMG_0692](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0692.jpeg)]({{ '/artifacts/S0045/' | relative_url }})
+- [1906 — Syracuse (S0045)]({{ '/artifacts/s0045/' | relative_url }})
+  [![IMG_0692](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0692.jpeg)]({{ '/artifacts/s0045/' | relative_url }})
 
-- [Undated (S0045)]({{ '/artifacts/S0045/' | relative_url }})
-  [![IMG_0685](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0685.jpeg)]({{ '/artifacts/S0045/' | relative_url }})
+- [Undated (S0045)]({{ '/artifacts/s0045/' | relative_url }})
+  [![IMG_0685](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0685.jpeg)]({{ '/artifacts/s0045/' | relative_url }})
 
-- [1905 (S0045_04)]({{ '/artifacts/S0045_04/' | relative_url }})
-  [![IMG_0683](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0683.jpeg)]({{ '/artifacts/S0045_04/' | relative_url }})
+- [1905 (S0045_04)]({{ '/artifacts/s0045-04/' | relative_url }})
+  [![IMG_0683](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0683.jpeg)]({{ '/artifacts/s0045-04/' | relative_url }})
 
-- [1890? (S0045_13)]({{ '/artifacts/S0045_13/' | relative_url }})
-  [![IMG_0689](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0689.jpeg)]({{ '/artifacts/S0045_13/' | relative_url }})
+- [1890? (S0045_13)]({{ '/artifacts/s0045-13/' | relative_url }})
+  [![IMG_0689](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0689.jpeg)]({{ '/artifacts/s0045-13/' | relative_url }})
 
-- [Undated — Fort William Henry Hotel, Fort Edward, N.Y. (S0046-18)]({{ '/artifacts/S0046-18/' | relative_url }})
-  [![IMG_0726](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0726.jpeg)]({{ '/artifacts/S0046-18/' | relative_url }})
+- [Undated — Fort William Henry Hotel, Fort Edward, N.Y. (S0046-18)]({{ '/artifacts/s0046-18/' | relative_url }})
+  [![IMG_0726](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0726.jpeg)]({{ '/artifacts/s0046-18/' | relative_url }})
 
-- [1884? — Baldwin Street, Elmira, N.Y. (S0046-19)]({{ '/artifacts/S0046-19/' | relative_url }})
-  [![IMG_0727](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0727.jpeg)]({{ '/artifacts/S0046-19/' | relative_url }})
+- [1884? — Baldwin Street, Elmira, N.Y. (S0046-19)]({{ '/artifacts/s0046-19/' | relative_url }})
+  [![IMG_0727](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0727.jpeg)]({{ '/artifacts/s0046-19/' | relative_url }})
 
-- [1885? (S0047)]({{ '/artifacts/S0047/' | relative_url }})
-  [![IMG_0728](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0728.jpeg)]({{ '/artifacts/S0047/' | relative_url }})
+- [1885? (S0047)]({{ '/artifacts/s0047/' | relative_url }})
+  [![IMG_0728](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0728.jpeg)]({{ '/artifacts/s0047/' | relative_url }})
 
-- [1887? — Elizabethtown (S0047-002)]({{ '/artifacts/S0047-002/' | relative_url }})
-  [![IMG_0729](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0729.jpeg)]({{ '/artifacts/S0047-002/' | relative_url }})
+- [1887? — Elizabethtown (S0047-002)]({{ '/artifacts/s0047-002/' | relative_url }})
+  [![IMG_0729](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0729.jpeg)]({{ '/artifacts/s0047-002/' | relative_url }})
 
-- [1887 — Elizabethtown, New York (S0048)]({{ '/artifacts/S0048/' | relative_url }})
-  [![IMG_0730](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0730.jpeg)]({{ '/artifacts/S0048/' | relative_url }})
+- [1887 — Elizabethtown, New York (S0048)]({{ '/artifacts/s0048/' | relative_url }})
+  [![IMG_0730](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0730.jpeg)]({{ '/artifacts/s0048/' | relative_url }})
 
-- [1891 — Saratoga Springs, N.Y. (S0051)]({{ '/artifacts/S0051/' | relative_url }})
-  [![IMG_0774](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0774.jpeg)]({{ '/artifacts/S0051/' | relative_url }})
+- [1891 — Saratoga Springs, N.Y. (S0051)]({{ '/artifacts/s0051/' | relative_url }})
+  [![IMG_0774](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0774.jpeg)]({{ '/artifacts/s0051/' | relative_url }})
 
-- [1894 — Saratoga Springs, N.Y. (S0052)]({{ '/artifacts/S0052/' | relative_url }})
-  [![IMG_0776](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0776.jpeg)]({{ '/artifacts/S0052/' | relative_url }})
+- [1894 — Saratoga Springs, N.Y. (S0052)]({{ '/artifacts/s0052/' | relative_url }})
+  [![IMG_0776](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0776.jpeg)]({{ '/artifacts/s0052/' | relative_url }})
 
-- [Undated (S0052)]({{ '/artifacts/S0052/' | relative_url }})
-  [![IMG_0775](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0775.jpeg)]({{ '/artifacts/S0052/' | relative_url }})
+- [Undated (S0052)]({{ '/artifacts/s0052/' | relative_url }})
+  [![IMG_0775](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0775.jpeg)]({{ '/artifacts/s0052/' | relative_url }})
 
-- [1895 — Syracuse, New York (S0054)]({{ '/artifacts/S0054/' | relative_url }})
-  [![IMG_0792](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0792.jpeg)]({{ '/artifacts/S0054/' | relative_url }})
+- [1895 — Syracuse, New York (S0054)]({{ '/artifacts/s0054/' | relative_url }})
+  [![IMG_0792](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0792.jpeg)]({{ '/artifacts/s0054/' | relative_url }})
 
-- [1897 — Rochester, N.Y. and New York City (S0054-018)]({{ '/artifacts/S0054-018/' | relative_url }})
-  [![IMG_0795](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0795.jpeg)]({{ '/artifacts/S0054-018/' | relative_url }})
+- [1897 — Rochester, N.Y. and New York City (S0054-018)]({{ '/artifacts/s0054-018/' | relative_url }})
+  [![IMG_0795](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0795.jpeg)]({{ '/artifacts/s0054-018/' | relative_url }})
 
-- [1895? (S0054-16)]({{ '/artifacts/S0054-16/' | relative_url }})
-  [![IMG_0793](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0793.jpeg)]({{ '/artifacts/S0054-16/' | relative_url }})
+- [1895? (S0054-16)]({{ '/artifacts/s0054-16/' | relative_url }})
+  [![IMG_0793](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0793.jpeg)]({{ '/artifacts/s0054-16/' | relative_url }})
 
-- [1898 — Rochester, N.Y. (S0056)]({{ '/artifacts/S0056/' | relative_url }})
-  [![IMG_0809](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0809.jpeg)]({{ '/artifacts/S0056/' | relative_url }})
+- [1898 — Rochester, N.Y. (S0056)]({{ '/artifacts/s0056/' | relative_url }})
+  [![IMG_0809](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0809.jpeg)]({{ '/artifacts/s0056/' | relative_url }})
 
 ### Membership & Organization
 
-- [1896 — New York City (S0021-003)]({{ '/artifacts/S0021-003/' | relative_url }})
-  [![IMG_3363](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3363.jpeg)]({{ '/artifacts/S0021-003/' | relative_url }})
+- [1896 — New York City (S0021-003)]({{ '/artifacts/s0021-003/' | relative_url }})
+  [![IMG_3363](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3363.jpeg)]({{ '/artifacts/s0021-003/' | relative_url }})
 
-- [Undated (S0026)]({{ '/artifacts/S0026/' | relative_url }})
-  [![IMG_3378](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3378.jpeg)]({{ '/artifacts/S0026/' | relative_url }})
+- [Undated (S0026)]({{ '/artifacts/s0026/' | relative_url }})
+  [![IMG_3378](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3378.jpeg)]({{ '/artifacts/s0026/' | relative_url }})
 
-- [Undated — New York State (S0026)]({{ '/artifacts/S0026/' | relative_url }})
-  [![IMG_3385](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3385.jpeg)]({{ '/artifacts/S0026/' | relative_url }})
+- [Undated — New York State (S0026)]({{ '/artifacts/s0026/' | relative_url }})
+  [![IMG_3385](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3385.jpeg)]({{ '/artifacts/s0026/' | relative_url }})
 
-- [Undated (S0026-06)]({{ '/artifacts/S0026-06/' | relative_url }})
-  [![IMG_3384](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3384.jpeg)]({{ '/artifacts/S0026-06/' | relative_url }})
+- [Undated (S0026-06)]({{ '/artifacts/s0026-06/' | relative_url }})
+  [![IMG_3384](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3384.jpeg)]({{ '/artifacts/s0026-06/' | relative_url }})
 
-- [Undated — Rochester, New York (S0034)]({{ '/artifacts/S0034/' | relative_url }})
-  [![IMG_0627](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0627.jpeg)]({{ '/artifacts/S0034/' | relative_url }})
+- [Undated — Rochester, New York (S0034)]({{ '/artifacts/s0034/' | relative_url }})
+  [![IMG_0627](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0627.jpeg)]({{ '/artifacts/s0034/' | relative_url }})
 
-- [1926? (S0034-005)]({{ '/artifacts/S0034-005/' | relative_url }})
-  [![IMG_0631](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0631.jpeg)]({{ '/artifacts/S0034-005/' | relative_url }})
+- [1926? (S0034-005)]({{ '/artifacts/s0034-005/' | relative_url }})
+  [![IMG_0631](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0631.jpeg)]({{ '/artifacts/s0034-005/' | relative_url }})
 
-- [Undated (S0036-019)]({{ '/artifacts/S0036-019/' | relative_url }})
-  [![IMG_0662](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0662.jpeg)]({{ '/artifacts/S0036-019/' | relative_url }})
+- [Undated (S0036-019)]({{ '/artifacts/s0036-019/' | relative_url }})
+  [![IMG_0662](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0662.jpeg)]({{ '/artifacts/s0036-019/' | relative_url }})
 
-- [1900? (S0043-002)]({{ '/artifacts/S0043-002/' | relative_url }})
-  [![IMG_0665](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0665.jpeg)]({{ '/artifacts/S0043-002/' | relative_url }})
+- [1900? (S0043-002)]({{ '/artifacts/s0043-002/' | relative_url }})
+  [![IMG_0665](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0665.jpeg)]({{ '/artifacts/s0043-002/' | relative_url }})
 
-- [1901? — Buffalo, New York (S0043-018)]({{ '/artifacts/S0043-018/' | relative_url }})
-  [![IMG_0674](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0674.jpeg)]({{ '/artifacts/S0043-018/' | relative_url }})
+- [1901? — Buffalo, New York (S0043-018)]({{ '/artifacts/s0043-018/' | relative_url }})
+  [![IMG_0674](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0674.jpeg)]({{ '/artifacts/s0043-018/' | relative_url }})
 
-- [1901 — Buffalo, New York (S0044_3)]({{ '/artifacts/S0044_3/' | relative_url }})
-  [![IMG_0676](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0676.jpeg)]({{ '/artifacts/S0044_3/' | relative_url }})
+- [1901 — Buffalo, New York (S0044_3)]({{ '/artifacts/s0044-3/' | relative_url }})
+  [![IMG_0676](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0676.jpeg)]({{ '/artifacts/s0044-3/' | relative_url }})
 
 - [1892 (s0020-002)]({{ '/artifacts/s0020-002/' | relative_url }})
   [![IMG_3358](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3358.jpeg)]({{ '/artifacts/s0020-002/' | relative_url }})
 
 ### Advocacy & Policy
 
-- [1927? — Utica (event), Albany (publisher) (AG005)]({{ '/artifacts/AG005/' | relative_url }})
-  [![IMG_0654](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0654.jpeg)]({{ '/artifacts/AG005/' | relative_url }})
+- [1927? — Utica (event), Albany (publisher) (AG005)]({{ '/artifacts/ag005/' | relative_url }})
+  [![IMG_0654](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0654.jpeg)]({{ '/artifacts/ag005/' | relative_url }})
 
-- [1855 (S0014_005)]({{ '/artifacts/S0014_005/' | relative_url }})
-  [![IMG_3337](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3337.jpeg)]({{ '/artifacts/S0014_005/' | relative_url }})
+- [1855 (S0014_005)]({{ '/artifacts/s0014-005/' | relative_url }})
+  [![IMG_3337](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3337.jpeg)]({{ '/artifacts/s0014-005/' | relative_url }})
 
-- [Undated (S0034_3)]({{ '/artifacts/S0034_3/' | relative_url }})
-  [![IMG_0629](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0629.jpeg)]({{ '/artifacts/S0034_3/' | relative_url }})
+- [Undated (S0034_3)]({{ '/artifacts/s0034-3/' | relative_url }})
+  [![IMG_0629](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0629.jpeg)]({{ '/artifacts/s0034-3/' | relative_url }})
 
-- [Undated (S0050)]({{ '/artifacts/S0050/' | relative_url }})
-  [![IMG_0771](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0771.jpeg)]({{ '/artifacts/S0050/' | relative_url }})
+- [Undated (S0050)]({{ '/artifacts/s0050/' | relative_url }})
+  [![IMG_0771](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0771.jpeg)]({{ '/artifacts/s0050/' | relative_url }})
 
 ### Publications & Periodicals
 
-- [Undated — NYS Teachers Association publications overview (AG004)]({{ '/artifacts/AG004/' | relative_url }})
-  [![IMG_0638](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0638.jpeg)]({{ '/artifacts/AG004/' | relative_url }})
+- [Undated — NYS Teachers Association publications overview (AG004)]({{ '/artifacts/ag004/' | relative_url }})
+  [![IMG_0638](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0638.jpeg)]({{ '/artifacts/ag004/' | relative_url }})
 
-- [Undated — NYS Teachers Association publications overview (AG004)]({{ '/artifacts/AG004/' | relative_url }})
-  [![IMG_0640](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0640.jpeg)]({{ '/artifacts/AG004/' | relative_url }})
+- [Undated — NYS Teachers Association publications overview (AG004)]({{ '/artifacts/ag004/' | relative_url }})
+  [![IMG_0640](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0640.jpeg)]({{ '/artifacts/ag004/' | relative_url }})
 
-- [1927? — New York State Teachers' Association history notes (AG006)]({{ '/artifacts/AG006/' | relative_url }})
-  [![IMG_0655](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0655.jpeg)]({{ '/artifacts/AG006/' | relative_url }})
+- [1927? — New York State Teachers' Association history notes (AG006)]({{ '/artifacts/ag006/' | relative_url }})
+  [![IMG_0655](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0655.jpeg)]({{ '/artifacts/ag006/' | relative_url }})
 
-- [Undated — New York, N.Y. (S0026)]({{ '/artifacts/S0026/' | relative_url }})
-  [![IMG_3382](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3382.jpeg)]({{ '/artifacts/S0026/' | relative_url }})
+- [Undated — New York, N.Y. (S0026)]({{ '/artifacts/s0026/' | relative_url }})
+  [![IMG_3382](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3382.jpeg)]({{ '/artifacts/s0026/' | relative_url }})
 
-- [Undated — New York, New York (S0026-04)]({{ '/artifacts/S0026-04/' | relative_url }})
-  [![IMG_3381](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3381.jpeg)]({{ '/artifacts/S0026-04/' | relative_url }})
+- [Undated — New York, New York (S0026-04)]({{ '/artifacts/s0026-04/' | relative_url }})
+  [![IMG_3381](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3381.jpeg)]({{ '/artifacts/s0026-04/' | relative_url }})
 
-- [Undated — New York, New York (S0026-13)]({{ '/artifacts/S0026-13/' | relative_url }})
-  [![IMG_3391](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3391.jpeg)]({{ '/artifacts/S0026-13/' | relative_url }})
+- [Undated — New York, New York (S0026-13)]({{ '/artifacts/s0026-13/' | relative_url }})
+  [![IMG_3391](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_3391.jpeg)]({{ '/artifacts/s0026-13/' | relative_url }})
 
-- [1941 (S0031_001)]({{ '/artifacts/S0031_001/' | relative_url }})
-  [![IMG_0619](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0619.jpeg)]({{ '/artifacts/S0031_001/' | relative_url }})
+- [1941 (S0031_001)]({{ '/artifacts/s0031-001/' | relative_url }})
+  [![IMG_0619](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0619.jpeg)]({{ '/artifacts/s0031-001/' | relative_url }})
 
-- [Undated (S0042)]({{ '/artifacts/S0042/' | relative_url }})
-  [![IMG_0663](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0663.jpeg)]({{ '/artifacts/S0042/' | relative_url }})
+- [Undated (S0042)]({{ '/artifacts/s0042/' | relative_url }})
+  [![IMG_0663](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0663.jpeg)]({{ '/artifacts/s0042/' | relative_url }})
 
-- [1905 (S0045_04)]({{ '/artifacts/S0045_04/' | relative_url }})
-  [![IMG_0683](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0683.jpeg)]({{ '/artifacts/S0045_04/' | relative_url }})
+- [1905 (S0045_04)]({{ '/artifacts/s0045-04/' | relative_url }})
+  [![IMG_0683](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0683.jpeg)]({{ '/artifacts/s0045-04/' | relative_url }})
 
 ### Bound Volumes & Archival Notes
 
-- [Undated (S0042)]({{ '/artifacts/S0042/' | relative_url }})
-  [![IMG_0663](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0663.jpeg)]({{ '/artifacts/S0042/' | relative_url }})
+- [Undated (S0042)]({{ '/artifacts/s0042/' | relative_url }})
+  [![IMG_0663](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0663.jpeg)]({{ '/artifacts/s0042/' | relative_url }})
 
-- [Undated (S0052)]({{ '/artifacts/S0052/' | relative_url }})
-  [![IMG_0775](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0775.jpeg)]({{ '/artifacts/S0052/' | relative_url }})
+- [Undated (S0052)]({{ '/artifacts/s0052/' | relative_url }})
+  [![IMG_0775](https://media.githubusercontent.com/media/zmuhls/cs-archive/main/derived/thumbs/IMG_0775.jpeg)]({{ '/artifacts/s0052/' | relative_url }})
 
 ---
 

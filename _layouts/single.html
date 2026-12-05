@@ -1,0 +1,52 @@
+---
+layout: default
+---
+<div class="page">
+  <header class="page-head">
+    <h1>{{ page.title }}</h1>
+    {% if page.description %}<p class="lede">{{ page.description }}</p>{% endif %}
+  </header>
+  {% if page.machine_text %}
+  <div class="notice">
+    <p><strong>This page is machine-read text that nobody has checked.</strong> A model transcribed the scans, and it misreads names, numbers and dates, repeats passages and sometimes invents them. Use the page to find where something might be, then read the scan before citing it.{% if page.scan_url %} <a href="{{ page.scan_url }}">Open the scan</a>.{% endif %}</p>
+    {% if page.reading_note %}<p>{{ page.reading_note }}</p>{% endif %}
+    {% if page.checked_note %}<p>{{ page.checked_note }}{% if page.checked_link %} <a href="{{ page.checked_link | relative_url }}">{{ page.checked_link_text }}</a>.{% endif %}</p>{% endif %}
+  </div>
+  {% endif %}
+  {% if page.toc %}
+  <details class="fold toc" id="toc" hidden>
+    <summary>On this page <span id="toc-count"></span></summary>
+    <div class="fold-body"><ol id="toc-list"></ol></div>
+  </details>
+  {% endif %}
+  {% comment %}
+    The generated transcripts point at page images by repository path. Those folders are not part of the built
+    site, so the paths are rewritten to GitHub: plain files from raw.githubusercontent.com (the smaller table
+    thumbnails), Git LFS files from media.githubusercontent.com. Every image loads only when it is scrolled to.
+  {% endcomment %}
+  {% assign body = content %}
+  {% if page.machine_text %}
+    {% assign thumb_src = 'src="https://raw.githubusercontent.com/' | append: site.repository | append: '/main/output/ocr/tables/thumbs/' %}
+    {% assign lfs_src = 'src="https://media.githubusercontent.com/media/' | append: site.repository | append: '/main/tinker-cookbook/' %}
+    {% assign body = body | replace: 'src="output/ocr/tables/images/', thumb_src | replace: 'src="tinker-cookbook/', lfs_src | replace: '<img src=', '<img loading="lazy" decoding="async" src=' %}
+  {% endif %}
+  <div class="prose{% if page.wide or page.machine_text %} wide{% endif %}{% if page.machine_text %} machine-text{% endif %}" id="content">
+{{ body }}
+  </div>
+</div>
+{% if page.toc %}
+<script>
+(function () {
+  var heads = document.querySelectorAll('#content h2');
+  if (heads.length < 3) return;
+  var list = document.getElementById('toc-list');
+  heads.forEach(function (h, i) {
+    if (!h.id) h.id = 'section-' + (i + 1);
+    var li = document.createElement('li'), a = document.createElement('a');
+    a.href = '#' + h.id; a.textContent = h.textContent; li.appendChild(a); list.appendChild(li);
+  });
+  document.getElementById('toc-count').textContent = '(' + heads.length + ' sections)';
+  document.getElementById('toc').hidden = false;
+})();
+</script>
+{% endif %}

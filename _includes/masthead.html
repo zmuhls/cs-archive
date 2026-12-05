@@ -1,0 +1,9 @@
+<header class="masthead">
+  <a class="site-name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+  <nav aria-label="Site">
+    <ul>
+      {% for item in site.data.navigation.main %}{% assign here = false %}{% assign head = page.url | slice: 0, item.url.size %}{% if head == item.url %}{% assign here = true %}{% endif %}{% if item.url == '/browse/' and page.collection == 'artifacts' %}{% assign here = true %}{% endif %}{% if item.url == '/places/' and page.url contains '/counties/' %}{% assign here = true %}{% endif %}
+      <li><a href="{{ item.url | relative_url }}"{% if here %} aria-current="page"{% endif %}>{{ item.title }}</a></li>{% endfor %}
+    </ul>
+  </nav>
+</header>
