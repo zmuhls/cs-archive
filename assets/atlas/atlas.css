@@ -239,3 +239,28 @@ body.embed { margin: 0; }
 .place-group h3 { margin: 1.1rem 0 0.25rem; padding-bottom: 0.2rem; border-bottom: 1px solid var(--shadow); font: 600 0.9375rem var(--sans); color: var(--forest); }
 .place-line { display: flex; justify-content: space-between; gap: 0.75rem; padding: 0.3rem 0; border-bottom: 1px solid var(--rule); }
 .place-line small { color: var(--shadow); white-space: nowrap; }
+
+/* Keep navigation and date entry available without dragging on touchscreens. */
+.map-layers { position: relative; }
+.map-layers fieldset { position: absolute; right: 0; min-width: 11rem; margin: .25rem 0 0; padding: .35rem .65rem; border: 1px solid var(--shadow); border-radius: 3px; background: var(--ivory); }
+.map-layers label { display: flex; align-items: center; min-height: 2.75rem; gap: .45rem; }
+.map-layers input { accent-color: var(--forest); }
+.map-layers small { display: block; color: var(--shadow); }
+.atlas [hidden] { display: none !important; }
+.tl-form:not([hidden]) { display: flex; align-items: flex-end; flex-wrap: wrap; gap: .45rem; padding: .4rem 0; }
+.tl-form label { display: grid; gap: .15rem; }
+.tl-form input { width: 5.25rem; font-size: 1rem; padding: .4rem; border: 1px solid var(--shadow); border-radius: 3px; }
+#tl-error { width: 100%; margin: 0; }
+.mobile-atlas-jumps { display: none; }
+@media (max-width: 820px) {
+  .atlas-full .mobile-atlas-jumps { display: flex; flex-wrap: wrap; gap: .15rem .75rem; padding: 0 .75rem; border-bottom: 1px solid var(--rule); }
+  .mobile-atlas-jumps a { display: inline-flex; min-height: 2.75rem; align-items: center; }
+  .tl-head { gap: .55rem; flex-wrap: wrap; }
+  .tl-era select { max-width: min(9rem, 41vw); font-size: 1rem; min-height: 2.75rem; }
+  #tl-custom, #tl-reset, .map-tools .map-btn { min-height: 2.75rem; }
+  #tl-custom, #tl-reset { padding-inline: .25rem; }
+  .map-layers[open] { z-index: 2; }
+  #atlas-map .leaflet-control-zoom a { width: 42px; height: 42px; line-height: 42px; }
+  #atlas-map, #era, #q { scroll-margin-top: calc(var(--masthead-h) + .5rem); }
+  .field input[type=search], .field select { font-size: 1rem; }
+}

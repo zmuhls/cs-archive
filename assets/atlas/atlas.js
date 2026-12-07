@@ -7,7 +7,12 @@
 
   var D = window.CSA;
   var root = document.getElementById('atlas');
-  if (!root || !D) return;
+  if (!root) return;
+  if (!D) {
+    document.getElementById('map-fail').hidden = false;
+    document.getElementById('map-fail').textContent = 'Archive data could not load. Try reloading, or use the places and county pages.';
+    return;
+  }
 
   var MODE = root.dataset.mode || 'full';
   var FULL = MODE === 'full';
@@ -164,7 +169,7 @@
 
   // ----------------------------------------------------------------- map
 
-  var map = null, markers = {}, countyLayer = null, tiles = null, fitBounds = null;
+  var map = null, markers = {}, outlines = [], countyLayer = null, tiles = null, fitBounds = null;
 
   function pinStyle(p, count, on) {
     var zoom = map ? map.getZoom() : 7;
@@ -178,11 +183,35 @@
   function initMap() {
     // ?nomap=1 skips the map on purpose, to check that the list works without it.
     if (!window.L || !window.CSA_GEO || /[?&]nomap=1/.test(location.search)) throw new Error('map library missing or switched off');
-    map = L.map('atlas-map', { zoomSnap: 0.25, minZoom: 5, maxZoom: 16, scrollWheelZoom: FULL, attributionControl: true });
+    var small = window.matchMedia('(max-width: 820px)').matches;
+    map = L.map('atlas-map', { zoomSnap: 0.25, minZoom: 4, maxZoom: 16, scrollWheelZoom: FULL && !small, attributionControl: true });
+    function reflow() { if (map) map.invalidateSize({ pan: false, debounceMoveend: true }); }
+    if (window.ResizeObserver) {
+      var observer = new ResizeObserver(reflow);
+      observer.observe($('atlas-map'));
+    } else window.addEventListener('resize', reflow);
+    window.addEventListener('pageshow', reflow);
+    function tileStatus(on) { $('tile-status').hidden = !on; }
+    
     map.attributionControl.setPrefix(false);
     tiles = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
       maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>; counties: U.S. Census'
     }).addTo(map);
+    var tileFailed = false, tileSucceeded = false;
+    tiles.on('loading', function () { tileFailed = false; tileSucceeded = false; });
+    tiles.on('tileerror', function () { tileFailed = true; });
+    tiles.on('tileload', function () { tileSucceeded = true; });
+    tiles.on('load', function () {
+      if (!tileFailed || tileSucceeded) return;
+      // Let Leaflet finish processing the last tile before detaching its layer.
+      setTimeout(function () {
+        if (!map || !tileFailed || tileSucceeded || !map.hasLayer(tiles)) return;
+        map.removeLayer(tiles);
+        $('basemap').checked = false;
+        tileStatus(true);
+        if (countyLayer) countyLayer.setStyle(countyStyle);
+      }, 0);
+    });
     countyLayer = L.geoJSON(window.CSA_GEO.counties, {
       style: countyStyle,
       onEachFeature: function (feature, layer) {
@@ -192,15 +221,15 @@
     }).addTo(map);
     fitBounds = countyLayer.getBounds();
     map.fitBounds(fitBounds, { padding: [8, 8] });
-    map.on('zoomend', function () { renderMap(lastCounts); });
+    map.on('zoomend', function () { renderMap(lastCounts, lastMatching); });
 
     Object.keys(window.CSA_GEO.outlines || {}).forEach(function (key) {
       var record = D.records.filter(function (r) { return r.outline === key; })[0];
-      L.geoJSON(window.CSA_GEO.outlines[key], {
+      var layer = L.geoJSON(window.CSA_GEO.outlines[key], {
         style: { color: '#9a7a1c', weight: 2, dashArray: '5 4', fillColor: '#c3ac72', fillOpacity: 0.25 }
       }).bindTooltip('<b>District outline traced from an old map</b><span>An interpretation, not a surveyed boundary</span>', { sticky: true, className: 'place-tip' })
-        .on('click', function (e) { L.DomEvent.stopPropagation(e); if (record) choose({ record: record.id, place: '', county: record.county }); })
-        .addTo(map);
+        .on('click', function (e) { L.DomEvent.stopPropagation(e); if (record) choose({ record: record.id, tab: 'records' }, true); });
+      outlines.push({ layer: layer, id: record && record.id });
     });
 
     D.places.forEach(function (p) {
@@ -222,10 +251,16 @@
               : { color: '#66645b', weight: 1, fillColor: '#efeee9', fillOpacity: tiles && map && map.hasLayer(tiles) ? 0.04 : 0.55 };
   }
 
-  var lastView = '', lastCounts = {};
-  function renderMap(placeCounts) {
+  var lastView = '', lastCounts = {}, lastMatching = [];
+  function renderMap(placeCounts, matching) {
     if (!map) return;
     lastCounts = placeCounts;
+    lastMatching = matching;
+    var matchingIds = new Set(matching.map(function (r) { return r.id; }));
+    outlines.forEach(function (o) {
+      if ($('layer-outlines').checked && matchingIds.has(o.id)) { if (!map.hasLayer(o.layer)) o.layer.addTo(map); }
+      else if (map.hasLayer(o.layer)) map.removeLayer(o.layer);
+    });
     countyLayer.setStyle(countyStyle);
     var shown = 0;
     Object.keys(markers).forEach(function (id) {
@@ -233,6 +268,7 @@
       var visible = count > 0 || id === state.place;
       if (!visible && !narrowed()) visible = (!state.county || p.county === state.county);
       if (state.precision && p.precision !== state.precision && id !== state.place) visible = false;
+      visible = visible && $('layer-places').checked;
       if (visible) {
         shown++;
         if (m.setStyle) m.setStyle(pinStyle(p, count, id === state.place));
@@ -299,6 +335,25 @@
       if (from > to) { if (e.target.id === 'tl-from') { to = from; $('tl-to').value = to; } else { from = to; $('tl-from').value = from; } }
       setState(from <= Y0 && to >= Y1 ? { from: null, to: null, undated: false } : { from: from, to: to, undated: false });
     }
+    var form = $('tl-form'), custom = $('tl-custom'), first = $('year-from'), last = $('year-to');
+    [first, last].forEach(function (el) { el.min = Y0; el.max = Y1; });
+    custom.addEventListener('click', function () {
+      form.hidden = !form.hidden; custom.setAttribute('aria-expanded', String(!form.hidden));
+      if (!form.hidden) {
+        first.value = state.from == null ? Y0 : state.from;
+        last.value = state.to == null ? Y1 : state.to;
+        $('tl-error').hidden = true;
+        first.focus();
+      }
+    });
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var start = +first.value, end = +last.value;
+      $('tl-error').hidden = start <= end;
+      if (start > end) { last.focus(); return; }
+      setState({ from: start, to: end, undated: false, record: '' }, true);
+      form.hidden = true; custom.setAttribute('aria-expanded', 'false'); custom.focus();
+    });
     $('tl-from').addEventListener('input', onRange);
     $('tl-to').addEventListener('input', onRange);
 
@@ -512,7 +567,7 @@
     D.places.forEach(function (p) { if (p.lat == null && p.within_id && placeCounts[p.id]) placeCounts[p.within_id] = Math.max(placeCounts[p.within_id] || 0, placeCounts[p.id]); });
 
     renderTimeline(matchOther, matching.length, undatedCount);
-    var shown = renderMap(placeCounts);
+    var shown = renderMap(placeCounts, matching);
     var placed = Object.keys(placeCounts).length;
 
     var foot = $('atlas-foot');
@@ -541,10 +596,10 @@
   }
 
   // Choosing a pin, county or record is a navigation step: it goes in history and, on a phone, scrolls to the result.
-  function choose(change) {
+  function choose(change, keepFilters) {
     if (change.place) { change.tab = 'records'; if (!('county' in change)) change.county = ''; }
     // A record opened from the date strip or an outline must not be hidden by a filter set earlier.
-    if (change.record) change = Object.assign({}, blank, change);
+    if (change.record && !keepFilters) change = Object.assign({}, blank, change);
     setState(change, true);
     if (!FULL) return;
     var target = change.record ? $('rec-' + change.record) : $('focus').firstChild ? $('focus') : $('panel');
@@ -604,9 +659,29 @@
       if (window.console) console.warn('Map unavailable:', err);
     }
     $('fit').addEventListener('click', function () { if (map) map.flyToBounds(fitBounds, { padding: [8, 8], duration: 0.5 }); });
+    if (!map) {
+      $('map-layers').hidden = true;
+      $('fit').hidden = true;
+      $('legend').hidden = true;
+      var fallback = document.createElement('a');
+      fallback.href = MAP_URL + '?nomap=1' + hashFor(state);
+      fallback.textContent = 'Open the full record list';
+      if (!FULL) $('map-fail').append(' ', fallback);
+    }
+    ['layer-places', 'layer-outlines'].forEach(function (id) {
+      $(id).addEventListener('change', function () { render(); });
+    });
+    root.addEventListener('click', function (e) {
+      var button = e.target.closest('[data-jump]');
+      if (!button) return;
+      e.preventDefault();
+      var target = $(button.dataset.jump);
+      target.focus({ preventScroll: true });
+      target.scrollIntoView({ block: 'start' });
+    });
     $('basemap').addEventListener('change', function () {
       if (!map) return;
-      if (this.checked) tiles.addTo(map); else map.removeLayer(tiles);
+      if (this.checked) { $('tile-status').hidden = true; tiles.addTo(map); } else map.removeLayer(tiles);
       countyLayer.setStyle(countyStyle);
     });
     $('map-card').addEventListener('click', function (e) { if (e.target.closest('[data-close]')) setState({ place: '', county: '', record: '' }); });

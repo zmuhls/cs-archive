@@ -13,7 +13,15 @@
     <p class="map-fail" id="map-fail" hidden>The map could not load. The list and filters still work.</p>
     <div class="map-tools">
       <button type="button" class="map-btn" id="fit">Whole state</button>
-      <label class="map-btn"><input type="checkbox" id="basemap" checked> Modern map</label>
+      <details class="map-layers" id="map-layers">
+        <summary class="map-btn">Layers</summary>
+        <fieldset aria-label="Map layers">
+          <label><input type="checkbox" id="layer-places" checked> Places</label>
+          <label><input type="checkbox" id="layer-outlines" checked> District outlines</label>
+          <label><input type="checkbox" id="basemap" checked> Modern basemap</label>
+          <small id="tile-status" hidden>Street tiles unavailable. Archive layers still work.</small>
+        </fieldset>
+      </details>
     </div>
     <details class="legend" id="legend">
       <summary>What the pins mean</summary>
@@ -34,8 +42,15 @@
         <select id="era"></select>
       </label>
       <p class="tl-readout" id="tl-readout" aria-live="polite"></p>
+      <button type="button" class="text-btn" id="tl-custom" aria-expanded="false" aria-controls="tl-form">Years</button>
       <button type="button" class="text-btn" id="tl-reset" hidden>Reset<span class="long"> dates</span></button>
     </div>
+    <form id="tl-form" class="tl-form" hidden>
+      <label>From <input id="year-from" type="number" inputmode="numeric" required></label>
+      <label>To <input id="year-to" type="number" inputmode="numeric" required></label>
+      <button type="submit" class="map-btn">Apply</button>
+      <p id="tl-error" role="alert" hidden>Enter a starting year no later than the ending year.</p>
+    </form>
     <div class="tl-strip" id="tl-strip">
       <div class="tl-bands" id="tl-bands" aria-hidden="true"></div>
       <div class="tl-context" id="tl-context"></div>
@@ -47,6 +62,12 @@
     </div>
     <div class="tl-eras" id="tl-eras"></div>
   </section>
+
+  <nav class="mobile-atlas-jumps" aria-label="Atlas views">
+    <a href="#atlas-map" data-jump="atlas-map">Map</a>
+    <a href="#timeline" data-jump="era">Timeline</a>
+    <a href="#panel" data-jump="q">Records and places</a>
+  </nav>
 
   <section class="panel" id="panel" aria-label="Records and places">
     <div class="panel-controls">
