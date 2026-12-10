@@ -655,21 +655,24 @@
     "stages": [
       {"date": "1859-10-12", "type": "vote", "label": "inhabitants’ call for union free school vote"},
       {"date": "1859-10-20", "type": "vote", "label": "trustees’ notice for November 3, 1859 schoolhouse meeting"},
+      {"date": "1859-11-03", "type": "vote", "label": "organizing meeting at old schoolhouse (union free resolution introduced)"},
+      {"date": "1859-11-09", "type": "vote", "label": "adjourned meeting (53–25 vote passed, then reconsidered and adjourned one week)"},
       {"date": "1911-04-27", "type": "record", "label": "1904 certified copy refiled with NYSED after the Capitol fire"}
     ],
     "collection": "archive",
     "county": "Allegany",
     "event_start": 1859,
     "event_end": 1911,
-    "event_label": "October 12 & 20, 1859 (call and notice); November 15, 1861 (affidavit); February 23, 1904 (certified copy); April 27, 1911 (NYSED post-fire receipt)",
-    "summary": "Three photographed sheets from NYSA Series B0554-82, Box 13, Folder 51 (‘1 Wellsville, Allegany County’) provide direct physical evidence of post-fire reconstruction after the March 29, 1911 Capitol fire. S0065-7 is State Superintendent Charles R. Skinner’s February 23, 1904 certified copy of Wellsville UFSD No. 1 organization papers stamped ‘NEW YORK STATE EDUCATION DEPARTMENT REC’D APR 27 1911’—29 days after the fire. S0065-0065 and S0065_9 preserve the attached October 12, 1859 inhabitants’ call, October 20, 1859 trustees’ notice for a November 3, 1859 schoolhouse vote under Laws of 1853, ch. 433, and trustee Welcome H. Coats’s posting affidavit sworn November 15, 1861. The papers do not establish the schoolhouse lot.",
+    "event_label": "October 12 & 20, 1859 (call and notice); November 3 & 9, 1859 (organizing meetings); November 15, 1861 (affidavit); February 23, 1904 (certified copy); April 27, 1911 (NYSED post-fire receipt)",
+    "summary": "Four photographed sheets from NYSA Series B0554-82, Box 13, Folder 51 (‘1 Wellsville, Allegany County’) provide direct physical evidence of post-fire reconstruction after the March 29, 1911 Capitol fire. S0065-7 is State Superintendent Charles R. Skinner’s February 23, 1904 certified copy of Wellsville UFSD No. 1 organization papers stamped ‘NEW YORK STATE EDUCATION DEPARTMENT REC’D APR 27 1911’—29 days after the fire. S0065-0065 and S0065_9 preserve the attached October 12, 1859 inhabitants’ call, October 20, 1859 trustees’ notice for a November 3, 1859 schoolhouse vote under Laws of 1853, ch. 433, and trustee Welcome H. Coats’s posting affidavit sworn November 15, 1861. S0065-11 (page 4 of the certified copies; previously misread as Folder C1 and misdated November 26, 1879) records the November 3 and November 9, 1859 organizing meetings at the old schoolhouse, where the union free resolution passed 53–25 on November 9 before being reconsidered and adjourned one week. The papers do not establish the schoolhouse lot.",
     "source_path": "/artifacts/s0065-7/",
-    "source_locator": "NYSA Series B0554-82, Box 13, Folder 51; archive items S0065-7, S0065-0065, and S0065_9 (IMG_3860–IMG_3862)",
+    "source_locator": "NYSA Series B0554-82, Box 13, Folder 51; archive items S0065-7, S0065-0065, S0065_9, and S0065-11 (IMG_3860–IMG_3862, IMG_3864)",
     "extra_sources": [
       {"site_path": "/artifacts/s0065-0065/", "label": "Item S0065-0065: October 12, 1859 inhabitants’ call (Wellsville District No. 1)"},
-      {"site_path": "/artifacts/s0065-9/", "label": "Item S0065_9: October 20, 1859 trustees’ notice and November 15, 1861 posting affidavit"}
+      {"site_path": "/artifacts/s0065-9/", "label": "Item S0065_9: October 20, 1859 trustees’ notice and November 15, 1861 posting affidavit"},
+      {"site_path": "/artifacts/s0065-11/", "label": "Item S0065-11: page 4 of November 3 & 9, 1859 organizing meeting minutes (old schoolhouse)"}
     ],
-    "review": "Verified directly against the archival photographs (IMG_3860.jpeg, IMG_3861.jpeg, IMG_3862.jpeg).",
+    "review": "Verified directly against the archival photographs (IMG_3860.jpeg, IMG_3861.jpeg, IMG_3862.jpeg, IMG_3864.jpeg).",
     "places": [
       {"place": "Wellsville", "county": "Allegany", "level": "town", "as_written": "School District No. 1, Town of Wellsville, Allegany County", "role": "district territory"}
     ]
@@ -765,6 +768,192 @@
     "places": [
       {"place": "Smithville Flats", "county": "Chenango", "level": "locality", "as_written": "Smithville Flats", "role": "school with teachers assigned"},
       {"place": "Brisben", "county": "Chenango", "level": "locality", "as_written": "Brisben", "role": "school with a teacher assigned"}
+    ]
+  },
+  {
+    "id": "broome-susquehanna-valley-home-1921-b0554",
+    "title": "Susquehanna Valley Home files Regents Rule 59 nonsectarian certification",
+    "kind": "Nonsectarian certification",
+    "types": ["record"],
+    "stages": [
+      {"date": "1921-09-28", "type": "record", "label": "certification signed by Principal B. B. R. Cook and Board President Robert S. Parsons"},
+      {"date": "1921-09-30", "type": "record", "label": "received by University of the State of New York"}
+    ],
+    "collection": "archive",
+    "county": "Broome",
+    "event_start": 1921,
+    "event_end": 1921,
+    "event_label": "September 28, 1921 (certified); September 30, 1921 (received by USNY)",
+    "summary": "Photographed archival item S0064_001 from NYSA Series B0554-82, Box 13, Folder 53 preserves a September 28, 1921 Regents Rule § 59 nonsectarian certification for the Susquehanna Valley Home and Industrial School for Orphan and Indigent Children in Broome County, signed by Principal B. B. R. Cook and Board President Robert S. Parsons and stamped received by the University of the State of New York on September 30, 1921. No municipality or street address appears on the sheet; machine metadata previously hallucinated ‘Saugatuck, Michigan, Van Buren County’, ‘Dr. R.H. Book’, and ‘SEP 18 1901’.",
+    "source_path": "/artifacts/s0064-001/",
+    "source_locator": "NYSA Series B0554-82, Box 13, Folder 53; archive item S0064_001 (IMG_3853.jpeg)",
+    "review": "Verified directly against the archival photograph (IMG_3853.jpeg). Kept at county level because no town, city, or street address is written on the sheet.",
+    "places": []
+  },
+  {
+    "id": "oneida-oriskany-falls-ufsd7-1896-1968-b0554",
+    "title": "NYSED reports Oriskany Falls UFSD No. 7 organization papers lost in 1911 Capitol fire",
+    "kind": "Post-fire record inquiry",
+    "types": ["record", "organization"],
+    "stages": [
+      {"date": "1896-03-19", "type": "organization", "label": "Regents admission of Oriskany Falls Union Free School (per 1922 compilation)"},
+      {"date": "1913", "type": "organization", "label": "graded as High School (per 1922 compilation)"},
+      {"date": "1968-10-16", "type": "record", "label": "attorney Lionel E. Krohn bond-issue inquiry (received by NYSED Law Division Oct. 23, 1968)"}
+    ],
+    "collection": "archive",
+    "county": "Oneida",
+    "also_counties": ["Madison"],
+    "event_start": 1896,
+    "event_end": 1968,
+    "event_label": "March 19, 1896 (Regents admission, per 1922 compilation); 1913 (graded as High School); October 16–late October 1968 (bond-issue inquiry and NYSED reply)",
+    "summary": "Photographed archival item S0069_001 from NYSA Series B0554-82, Box 13, Folder 41 preserves an onion-skin carbon reply from NYSED Division of Educational Finance Senior Audit Clerk Irma A. Wilkie to Oriskany Falls attorney Lionel E. Krohn answering his October 16, 1968 inquiry (visible through the translucent sheet, stamped received by Law Division October 23, 1968) for Union Free School District No. 7 of the Towns of Augusta, Marshall, and Sangerfield (Oneida County) and Madison County. Wilkie explains that NYSED holds no organization papers because many records were destroyed in the 1911 Capitol fire, and quotes Sara L. Gardiner’s December 31, 1922 compilation recording Regents admission on March 19, 1896 and grading as a High School in 1913. Machine metadata previously misdated the letter to the 1910s and garbled the district and correspondent names.",
+    "source_path": "/artifacts/s0069-001/",
+    "source_locator": "NYSA Series B0554-82, Box 13, Folder 41; archive item S0069_001 (IMG_3880.jpeg)",
+    "review": "Verified directly against the archival photograph (IMG_3880.jpeg). The Madison County town name on the underlying inquiry is obscured beneath typed text, so Madison is recorded at county level only.",
+    "places": [
+      {"place": "Oriskany Falls", "county": "Oneida", "level": "locality", "as_written": "Oriskany Falls Union Free School / Oriskany Falls, New York 13425", "role": "school community and correspondent address"},
+      {"place": "Augusta", "county": "Oneida", "level": "town", "as_written": "Union Free School District #7 of the town of Augusta", "role": "joint district territory"},
+      {"place": "Marshall", "county": "Oneida", "level": "town", "as_written": "Town of Marshall, Oneida County", "role": "joint district territory"},
+      {"place": "Sangerfield", "county": "Oneida", "level": "town", "as_written": "Town of Sangerfield, Oneida County", "role": "joint district territory"}
+    ]
+  },
+  {
+    "id": "cayuga-sterling5-1853-schoolhouse",
+    "title": "Sterling District No. 5 / No. 16 schoolhouse built ca. 1853 and preserved as museum",
+    "kind": "Schoolhouse",
+    "types": ["schoolhouse", "organization", "instruction", "reuse"],
+    "stages": [
+      {"date": "1853", "type": "schoolhouse", "label": "one-room schoolhouse built (mapped 1853, 1859, 1875)"},
+      {"date": "1946", "type": "organization", "label": "consolidated into Central School District No. 3"},
+      {"date": "1965-12-14", "type": "reuse", "label": "deeded by Central School District No. 3 to Town of Sterling as Town Hall"},
+      {"date": "1976", "type": "reuse", "label": "opened as Sterling Historical Society museum"}
+    ],
+    "collection": "outside",
+    "county": "Cayuga",
+    "event_start": 1853,
+    "event_end": 1976,
+    "event_label": "ca. 1853 (built); 1946 (consolidated); mid-1940s–early 1950s (migrant-worker classes); December 14, 1965 (deeded to Town); 1976 (museum); October 10, 2002 (NRHP)",
+    "summary": "National Register nomination NRIS #02001119 (listed October 10, 2002) verifies that the intact ca. 1853 one-room schoolhouse at 1294 State Route 104A in the Town of Sterling stands unmoved on its original parcel and resolves the District No. 5 vs. District No. 16 naming question: Section 8, p. 3 cites the December 14, 1965 deed from Central School District No. 3 to the Town of Sterling conveying ‘the Sterling District No. 5 schoolhouse, then known as District School No. 16.’ After 1946 consolidation, the building hosted classes for migrant-worker children in the mid-1940s through early 1950s (distinct from an unverified 1952 newspaper nursery-school lead), served as Town Hall from 1965, and opened as the Sterling Historical Society museum in 1976 (William G. Pomeroy Foundation historic marker erected 2021).",
+    "source_url": "https://npgallery.nps.gov/AssetDetail/NRIS/02001119",
+    "source_locator": "National Register of Historic Places, NRIS #02001119 (District School #5, Town of Sterling), Sec. 8 p. 3",
+    "extra_sources": [
+      {"url": "https://catalog.archives.gov/id/75316735", "label": "National Archives catalog record for NRIS #02001119 (NAID 75316735)"},
+      {"url": "https://catalog.archives.gov/medialz/electronic-records/rg-079/NPS_NY/02001119.pdf", "label": "National Register nomination PDF (02001119.pdf)"},
+      {"url": "https://www.wgpfoundation.org/historic-markers/district-school-5/", "label": "William G. Pomeroy Foundation historic marker: District School #5"},
+      {"url": "https://nysgeohub.ny.gov/arcgis/rest/services/Address/NYS_Address_Points/MapServer/0", "label": "NYS Address Points rooftop coordinate (CAYU026273, 1294 State Route 104A)"}
+    ],
+    "review": "Verified unmoved ca. 1853 schoolhouse standing on its original lot via NRIS #02001119, NYS SAM rooftop coordinates, and Pomeroy marker; 1965 deed resolves District No. 5 / No. 16 identity. A separate 1952 newspaper nursery-school lead remains unchecked.",
+    "places": [
+      {"place": "cayuga-sterling5-schoolhouse", "level": "site", "as_written": "Sterling District No. 5 / No. 16 Schoolhouse (1294 State Route 104A)", "role": "verified schoolhouse site"},
+      {"place": "Sterling", "county": "Cayuga", "level": "town", "as_written": "Town of Sterling", "role": "town"}
+    ]
+  },
+  {
+    "id": "dutchess-rhinebeck-oak16-1858-schoolhouse",
+    "title": "Oak Street one-room public schoolhouse built in Rhinebeck by 1858",
+    "kind": "Schoolhouse",
+    "types": ["schoolhouse", "reuse"],
+    "collection": "outside",
+    "county": "Dutchess",
+    "event_start": 1858,
+    "event_end": 1876,
+    "event_label": "By 1858 (built); by 1876 (ceased school use); January 15, 2021 (NRHP district listing)",
+    "summary": "The National Register Rhinebeck Village Historic District Boundary Increase nomination (NRIS #100006011, listed January 15, 2021, Sec. 7 pp. 5, 89 and Sec. 8 pp. 4–5) verifies the intact Gothic Revival board-and-batten one-room public schoolhouse standing unmoved at 16 Oak Street. Built by 1858 (shown on the 1858 village inset map; inventory header ca. 1880) for the African American and Irish-American Oak Street neighborhood, it had ceased school use by 1876 (labeled ‘B Shop’). Its district number is not stated, and it is unrelated to the unverified June 27, 1941 centralization gym venue.",
+    "source_url": "https://www.nps.gov/subjects/nationalregister/upload/Weekly-List-2021_revised20240523-508.pdf",
+    "source_locator": "National Register of Historic Places, NRIS #100006011 (Rhinebeck Village HD Boundary Increase), Sec. 7 pp. 5, 89; Sec. 8 pp. 4–5",
+    "extra_sources": [
+      {"url": "https://static1.squarespace.com/static/5f94961e3f1c910b7ac2136e/t/61e98a12e483142a8bd420a1/1642695198881/Historic+District+-+NY_Dutchess+Co_Rhinebeck+Village+HD+Boundary+Increase_Form.pdf", "label": "Rhinebeck Village HD Boundary Increase NRHP nomination form (PDF)"},
+      {"url": "https://nysgeohub.ny.gov/arcgis/rest/services/Address/NYS_Address_Points/MapServer/0", "label": "NYS Address Points rooftop coordinate (DUTC109530, 16 Oak St)"}
+    ],
+    "review": "Verified unmoved pre-1858 one-room schoolhouse standing on its original lot via NRIS #100006011 and NYS SAM rooftop coordinates; district number not stated.",
+    "places": [
+      {"place": "dutchess-rhinebeck-oak16-schoolhouse", "level": "site", "as_written": "16 Oak Street (Oak Street One-Room Schoolhouse)", "role": "verified schoolhouse site"},
+      {"place": "Rhinebeck", "county": "Dutchess", "level": "locality", "as_written": "Village of Rhinebeck", "role": "village"},
+      {"place": "Rhinebeck", "county": "Dutchess", "level": "town", "as_written": "Rhinebeck", "role": "town"}
+    ]
+  },
+  {
+    "id": "dutchess-rhinebeck-mulberry6-1931-school",
+    "title": "Rhinebeck builds 1931 brick school on Mulberry Street (former Bulkeley School)",
+    "kind": "School construction",
+    "types": ["schoolhouse", "reuse"],
+    "collection": "outside",
+    "county": "Dutchess",
+    "event_start": 1931,
+    "event_end": 1931,
+    "event_label": "1931 (built); August 8, 1979 & January 15, 2021 (NRHP listings)",
+    "summary": "National Register nominations for the Rhinebeck Village Historic District (NRIS #79001578, listed August 8, 1979, p. 39, then owned by Rhinebeck Central Schools as 2 Mulberry St) and its 2021 Boundary Increase (NRIS #100006011, Sec. 7 p. 105, 33 South St / 6 Mulberry St) verify the intact 1931 two-story Moderne brick school standing unmoved at 6 Mulberry Street. It is distinct from the 1870 Union Free School on Mulberry Street (Sec. 8 p. 12) whose older wing burned in 1939. Whether 6 Mulberry Street housed the school gym used for the June 27, 1941 centralization vote remains unverified pending primary minutes or contemporary newspaper confirmation.",
+    "source_url": "https://npgallery.nps.gov/AssetDetail/NRIS/79001578",
+    "source_locator": "National Register of Historic Places, NRIS #79001578 (p. 39) and NRIS #100006011 (Sec. 7 p. 105)",
+    "extra_sources": [
+      {"url": "https://catalog.archives.gov/medialz/electronic-records/rg-079/NPS_NY/79001578.pdf", "label": "NRIS #79001578 nomination PDF (Rhinebeck Village Historic District)"},
+      {"url": "https://static1.squarespace.com/static/5f94961e3f1c910b7ac2136e/t/61e98a12e483142a8bd420a1/1642695198881/Historic+District+-+NY_Dutchess+Co_Rhinebeck+Village+HD+Boundary+Increase_Form.pdf", "label": "NRIS #100006011 Boundary Increase nomination PDF"},
+      {"url": "https://villageofrhinebeck.gov/6-mulberry", "label": "Village of Rhinebeck: 6 Mulberry Street property page"},
+      {"url": "https://nysgeohub.ny.gov/arcgis/rest/services/Address/NYS_Address_Points/MapServer/0", "label": "NYS Address Points rooftop coordinate (DUTC096368, 6 Mulberry St)"}
+    ],
+    "review": "Verified unmoved 1931 school building via NRIS #79001578, NRIS #100006011, and NYS SAM rooftop coordinates; kept strictly separate from the unverified June 27, 1941 centralization gym meeting site.",
+    "places": [
+      {"place": "dutchess-rhinebeck-mulberry6-school", "level": "site", "as_written": "6 Mulberry Street (1931 brick school / former Bulkeley School)", "role": "verified school building site"},
+      {"place": "Rhinebeck", "county": "Dutchess", "level": "locality", "as_written": "Village of Rhinebeck", "role": "village"},
+      {"place": "Rhinebeck", "county": "Dutchess", "level": "town", "as_written": "Rhinebeck", "role": "town"}
+    ]
+  },
+  {
+    "id": "chenango-greene-canal10-1923-school",
+    "title": "Greene builds Canal Street School in 1923 with 1930 rear wing",
+    "kind": "School construction",
+    "types": ["schoolhouse", "reuse"],
+    "stages": [
+      {"date": "1923", "type": "schoolhouse", "label": "two-story Georgian Revival brick school built at 10 North Canal Street"},
+      {"date": "1930", "type": "schoolhouse", "label": "long rear wing added"}
+    ],
+    "collection": "outside",
+    "county": "Chenango",
+    "event_start": 1923,
+    "event_end": 1930,
+    "event_label": "1923 (built); 1930 (rear wing); September 9, 1982 (NRHP historic district listing)",
+    "summary": "The National Register nomination for the Greene Historic District (NRIS #82003350, listed September 9, 1982, NARA NAID 75316872, Sec. 7 p. 4 and Sec. 8 p. 5) verifies 10 North Canal Street (inventory #017-44-0143) as the Canal Street School, a 1923 two-story Georgian Revival brick school with a 1930 rear wing standing intact on its original lot and later reused by the Raymond Corporation for offices and training. It is distinct from both the 1859 Monell Street Village Academy and the post-centralization school at 40 South Canal Street occupied in January 1953. Because NRIS #82003350 does not explicitly confirm 10 North Canal Street as the Greene High School auditorium where voters met on May 5, 1941, that meeting venue remains unresolved pending contemporary newspaper or board-minute verification.",
+    "source_url": "https://npgallery.nps.gov/AssetDetail/NRIS/82003350",
+    "source_locator": "National Register of Historic Places, NRIS #82003350 (Greene Historic District), Sec. 7 p. 4 & Sec. 8 p. 5",
+    "extra_sources": [
+      {"url": "https://catalog.archives.gov/id/75316872", "label": "National Archives catalog record for NRIS #82003350 (NAID 75316872)"},
+      {"url": "https://catalog.archives.gov/medialz/electronic-records/rg-079/NPS_NY/82003350.pdf", "label": "Greene Historic District NRHP nomination PDF (82003350.pdf)"},
+      {"url": "https://www.evesun.com/news/stories/2010-11-18/10940/Schools-of-the-Past:-Greene-District-7", "label": "The Evening Sun (Nov. 18, 2010): Schools of the Past — Greene District 7"},
+      {"url": "https://nysgeohub.ny.gov/arcgis/rest/services/Address/NYS_Address_Points/MapServer/0", "label": "NYS Address Points rooftop coordinate (CHEN002853, 10 N Canal St)"}
+    ],
+    "review": "Verified unmoved 1923/1930 school building via NRIS #82003350 and NYS SAM rooftop coordinates; kept strictly separate from the unverified May 5, 1941 Greene High School auditorium meeting site.",
+    "places": [
+      {"place": "chenango-greene-canal10-school", "level": "site", "as_written": "Canal Street School (10 North Canal Street, Greene)", "role": "verified school building site"},
+      {"place": "Greene", "county": "Chenango", "level": "locality", "as_written": "Village of Greene", "role": "village"},
+      {"place": "Greene", "county": "Chenango", "level": "town", "as_written": "Greene", "role": "town"}
+    ]
+  },
+  {
+    "id": "rensselaer-pittstown9-1814-1982-minutes",
+    "title": "Pittstown District No. 9 minute book tracks schoolhouse from 1814 organization through 1939",
+    "kind": "Local report",
+    "types": ["organization", "schoolhouse", "local", "instruction"],
+    "stages": [
+      {"date": "1814-05-28", "type": "organization", "label": "district organized at William Rice’s"},
+      {"date": "1814-10", "type": "schoolhouse", "label": "first schoolhouse built on land donated by Silas Herrington"},
+      {"date": "1849", "type": "schoolhouse", "label": "nine-foot addition built"},
+      {"date": "1874-02", "type": "schoolhouse", "label": "schoolhouse rebuilt on same ground"},
+      {"date": "1937-05-06", "type": "local", "label": "vote for electric wiring"},
+      {"date": "1939-05", "type": "local", "label": "final annual meeting entered in 1814–1939 minute book"},
+      {"date": "1953", "type": "instruction", "label": "pupils transferred to Hoosic Valley Central School (Fall 1953)"},
+      {"date": "1982-12-22", "type": "schoolhouse", "label": "schoolhouse destroyed by arson"}
+    ],
+    "collection": "outside",
+    "county": "Rensselaer",
+    "event_start": 1814,
+    "event_end": 1982,
+    "event_label": "May 28, 1814 (organized); Oct. 1814 / 1849 / Feb. 1874 (schoolhouse); 1926–27 (14 pupils); 1932–39 (district business); Fall 1953 (Hoosic Valley Central); December 22, 1982 (destroyed by arson)",
+    "summary": "A Pittstown Historical Society summary of the surviving 1814–1939 District No. 9 minute book (Newsletter Issue XXXX, Fall 2021, pp. 1–4, by Sandra Jacon) documents organization on May 28, 1814 at William Rice’s, land donated by Silas Herrington at the junction of South Cross Road and St. Croix Road (now Otter Creek Road), construction in October 1814, a nine-foot addition in 1849, and rebuilding on the same ground in February 1874. Later entries separate classroom instruction (14 pupils in 1926–27; pupils moved to Hoosic Valley Central in Fall 1953) from continuing district business (1932 and May 5, 1936 Hoosick Falls High School transport votes, May 6, 1937 electric-wiring vote, penciled September 13, 1938 special meeting, and May 1939 last annual minute). The building was destroyed by arson on December 22, 1982, ruling out an extant building coordinate, and South Cross Road is no longer a modern street name in NYS Streets.",
+    "source_url": "https://cranberry-ocelot-sgs9.squarespace.com/s/40.pdf",
+    "source_locator": "Pittstown Historical Society Newsletter, Issue XXXX (Fall 2021), pp. 1–4 (summary of 1814–1939 District No. 9 minute book)",
+    "review": "Historical-society transcription/summary of surviving 1814–1939 minute book checked; pinned at town level because building was destroyed by arson in 1982 and historical road junction is unmapped.",
+    "places": [
+      {"place": "Pittstown", "county": "Rensselaer", "level": "town", "as_written": "Pittstown School District No. 9 (South Cross Rd & St. Croix / Otter Creek Rd)", "role": "district territory"}
     ]
   }
 ]

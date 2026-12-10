@@ -48,15 +48,21 @@ S0051,Saratoga Springs,Saratoga Springs,Saratoga,locality,meeting place,
 S0054-018,New York City,New York,New York,locality,place printed on or assigned to the item,
 S0054-018,"Rochester, New York",Rochester,Monroe,locality,place printed on or assigned to the item,
 S0056,"Rochester, New York",Rochester,Monroe,locality,place printed on or assigned to the item,
+S0060_001,"MANHASSET (SCHOOL DISTRICT 6)",Manhasset,Nassau,locality,area mapped,"Checked against IMG_3849.jpeg: folded map with red boundary outlining School District 6 across Manhasset and Plandome; machine label left location as Untitled Document."
+S0060_001,"PLANDOME (SCHOOL DISTRICT 6)",Plandome,Nassau,locality,area mapped,"Checked against IMG_3849.jpeg: printed inside the red-outlined School District 6 boundary east of Manhasset Bay."
+S0060_001,"KENSINGTON",Kensington,Nassau,locality,adjacent area shown on map,"Checked against IMG_3849.jpeg: printed west of Manhasset Bay outside the red School District 6 boundary."
+S0060_001,"ROSLYN",Roslyn,Nassau,locality,adjacent area shown on map,"Checked against IMG_3849.jpeg: printed at lower right outside the red School District 6 boundary (adjacent 'SCHOOL DISTRICT 8' stamped at lower left)."
 S0061,"Munsey Park, New York",Munsey Park,Nassau,locality,area mapped,
 S0062,"North Hempstead, New York",North Hempstead,Nassau,town,area mapped,
 S0063-001,"Manhasset, Nassau County, NY",Manhasset,Nassau,locality,area mapped,
+S0064_001,"County of Broome (Susquehanna Valley Home and Industrial School for Orphan and Indigent Children)",,Broome,county,county of institution,"Checked against IMG_3853.jpeg (NYSA Series B0554-82, Box 13, Folder 53): Sept. 28, 1921 Regents Rule 59 certification (no municipality named on sheet); machine label hallucinated Saugatuck, Michigan, Van Buren County."
 S0065,"Chenango County, NY",,Chenango,county,place printed on or assigned to the item,
 S0065-002,"Deposit, N.Y.",Deposit,Broome,locality,place of designation,"Checked against IMG_3855.jpeg: District Superintendent Kasson E. Beilby (First Supervisory District of Broome County) signed the designation at Deposit, N.Y."
 S0065-002,"Joint Union Free School District No. 4, Town of Colesville",Colesville,Broome,town,district territory,"Checked against IMG_3855.jpeg; machine label misread Broome County as Brome County, Quebec."
 S0065-002,"Joint Union Free School District No. 4, Town of Afton",Afton,Chenango,town,district territory,"Checked against IMG_3855.jpeg; machine OCR misread Afton as Apton."
 S0065-002,"Harpursville, N.Y. (June 1, 1915 meeting referenced)",Harpursville,Broome,locality,meeting place,"Joint UFSD No. 4 special meeting referenced in IMG_3855.jpeg (documented in S0065_003 and S0065_004)."
 S0065-0065,"School District No. 1, Town of Wellsville, Allegany County",Wellsville,Allegany,town,district territory,"Checked against IMG_3861.jpeg (NYSA Series B0554-82, Box 13, Folder 51); machine label misread Allegany County, N.Y. as Allegheny County, Pennsylvania."
+S0065-11,"district number one in the town of Wellsville (1 Wellsville, Allegany County)",Wellsville,Allegany,town,district territory,"Checked against IMG_3864.jpeg (NYSA Series B0554-82, Box 13, Folder 51): page 4 of Nov. 3 & Nov. 9, 1859 organizing minutes; machine label misread Folder 51 as Folder C1 and 1859 as Nov. 26, 1879."
 S0065-7,"Union Free School District No. 1, Town of Wellsville, Allegany County, N.Y.",Wellsville,Allegany,town,district territory,"Checked against IMG_3860.jpeg (NYSA Series B0554-82, Box 13, Folder 51); machine label misread Wellsville as Weisfield."
 S0065_003,"Harpursville, N.Y.",Harpursville,Broome,locality,meeting place,"Checked against IMG_3856.jpeg: June 1, 1915 special school meeting; machine label misread Harpursville as Harperville, W.V."
 S0065_003,"Town of Colesville (District No. 4)",Colesville,Broome,town,district territory,"Checked against IMG_3856.jpeg."
@@ -76,7 +82,15 @@ S0067-002,Albany County,,Albany,county,place printed on or assigned to the item,
 S0068-002,"Albany, New York",Albany,Albany,locality,place printed on or assigned to the item,
 S0068_1,Albany County,,Albany,county,place printed on or assigned to the item,
 S0068_3,"Union Free School, Colonie, Albany County",Colonie,Albany,town,district,
-S0071_1,Morroe County,,Monroe,county,place printed on or assigned to the item,Spelled Morroe on the label.
+S0068_004,"2-Colonie Union Free School, Albany County",Colonie,Albany,town,district territory,"Checked against IMG_3878.jpeg (NYSA Series B0554-82, Box 13, Folder 44; tab writes B0544-82): page 2 of trustee election minutes; machine label garbled folder tab as 'T. Chance Gunn Free School, Box 37 Folder 42'."
+S0069_001,"Union Free School District #7 of the town of Augusta (Towns of Augusta, Marshall and Sangerfield, Oneida County)",Augusta,Oneida,town,district territory,"Checked against IMG_3880.jpeg (NYSA Series B0554-82, Box 13, Folder 41): Oct. 1968 NYSED reply noting UFSD #7 organization papers were lost in the 1911 Capitol fire."
+S0069_001,"Oriskany Falls Union Free School / Oriskany Falls, New York 13425",Oriskany Falls,Oneida,locality,school community and correspondent address,"Checked against IMG_3880.jpeg: Regents action March 19, 1896; graded as High School 1913 (OCR misread as 'Many Falls' / 'Stoughton High School in 1893')."
+S0069_001,"Towns of Augusta, Marshall and Sangerfield, Oneida County (underlying Oct. 16, 1968 inquiry)",Marshall,Oneida,town,joint district territory,"Legible through translucent carbon reply on IMG_3880.jpeg in Lionel E. Krohn's Oct. 16, 1968 inquiry for UFSD #7."
+S0069_001,"Towns of Augusta, Marshall and Sangerfield, Oneida County (underlying Oct. 16, 1968 inquiry)",Sangerfield,Oneida,town,joint district territory,"Legible through translucent carbon reply on IMG_3880.jpeg in Lionel E. Krohn's Oct. 16, 1968 inquiry for UFSD #7."
+S0069_001,"Madison County (underlying Oct. 16, 1968 inquiry for UFSD #7)",,Madison,county,joint district county,"'Madison County' is legible through the translucent sheet on IMG_3880.jpeg; the preceding town name is obscured under 'Oriskany Falls,' so kept at county level."
+S0069_001,"Albany, New York 12224 (NY State Education Department)",Albany,Albany,locality,place of correspondence,"Checked against IMG_3880.jpeg: NYSED Division of Educational Finance letterhead."
+S0071_1,"Common School District No. 3, Town of Gates, County of Monroe (dissolution and annexation to UFSD No. 1, Towns of Gates and Chili)",Gates,Monroe,town,district territory,"Checked against IMG_3882.jpeg (NYSA Series B0554-82, Box 13, Folder 10): folder tab and cover spell Monroe cleanly; replaces machine OCR 'Morroe County'."
+S0071_1,"Union Free School District No. 1, Towns of Gates and Chili, County of Monroe",Chili,Monroe,town,district territory,"Checked against IMG_3882.jpeg (NYSA Series B0554-82, Box 13, Folder 10): annexing district in contested Gates Common School District No. 3 dissolution."
 S0071_2,"Gates and Chili, Monroe County",Chili,Monroe,town,district territory,
 S0071_2,"Gates and Chili, Monroe County",Gates,Monroe,town,district territory,
 s0026,"Glens Falls, N.Y.",Glens Falls,Warren,locality,place printed on or assigned to the item,

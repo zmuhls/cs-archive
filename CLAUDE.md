@@ -414,8 +414,8 @@ where each coordinate comes from. `dev/leaflet/archive-map.html` is the earlier 
 
 - Import the rest of the B0494 register entries (only the 61 scan-verified cases are records now; the other pages are indexed by county).
 - Add NYSTA membership rolls and the district notecards as place mentions, in batches that can be audited.
-- Confirm additional building sites beyond the first two `exact` pins (Lenox District No. 4 Schoolhouse and Clarkson Academy): Wheatland No. 10, Greene, Clarkson District 4, Guilderland District 7 (original 1879 lot), and 33 open questions in `atlas/data/leads.csv`.
-- Read remaining item pages against their photographs and fill the reviewed-transcript slot (13 items checked against photographs on 2026-12-09; 61 auto-flagged repetition items remain).
+- Confirm additional building sites beyond the 6 verified `exact` pins (Lenox District No. 4, Clarkson Academy, Sterling District No. 5 / No. 16, Rhinebeck 16 Oak St, Rhinebeck 6 Mulberry St, and Greene 10 N Canal St): Wheatland No. 10, Greene 1941 auditorium, Clarkson District 4, Guilderland District 7 (original 1879 lot), Rhinebeck MRA schoolhouses, and 36 open questions in `atlas/data/leads.csv`.
+- Read remaining item pages against their photographs and fill the reviewed-transcript slot (20 items checked against photographs on 2026-12-09; 59 unchecked-only auto-flagged repetition items remain).
 - South Kortright and the notecard collection pages hold two machine readings of every page; pick or merge.
 
 ---
@@ -433,6 +433,7 @@ where each coordinate comes from. `dev/leaflet/archive-map.html` is the earlier 
 - Rebuilt `_data/atlas.json` and `assets/atlas/geo.js`: 294 records, 282 places (2 exact, 4 approximate, 106 locality, 163 town, 7 unresolved), 62 county accounts (215 sources), 71 of 313 items linked to places, 74 flagged items, 33 open leads.
 - Polished masthead/timeline styling, enabled exact-site pins in map/places/home UI, and fixed `Series A4456` → `Series B0494` and legacy Minimal Mistakes classes on collection pages.
 - Removed hardcoded local Omeka password from `CLAUDE.md`.
+- Batch test run (`batch/2026-12-09-leads-and-scans`, `cs-archive-batch-verify`): added 4 NRHP + NYS SAM rooftop `exact` sites (`cayuga-sterling5-schoolhouse`, `dutchess-rhinebeck-oak16-schoolhouse`, `dutchess-rhinebeck-mulberry6-school`, `chenango-greene-canal10-school`), photo-verified 7 archival items (`S0060_001`, `S0064_001`, `S0065-11`, `S0068_004`, `S0069_001`, `S0070_1`, `S0071_1`), added 7 records (incl. `broome-susquehanna-valley-home-1921-b0554`, `oneida-oriskany-falls-ufsd7-1896-1968-b0554`, `rensselaer-pittstown9-1814-1982-minutes`) and updated `allegany-wellsville1-1859-1911-b0554`, updated 6 leads and added 3 archival follow-ups. Rebuilt `_data/atlas.json` (671 KB) and `assets/atlas/geo.js` (36 KB): **301 records**, **295 places** (`6 exact`, `4 approximate`, `112 locality`, `166 town`, `7 unresolved`), **76 of 313 items linked**, **79 flagged items** (20 photo-verified), **36 leads**.
 
 #### 2026-01-27 — District Consolidation Comprehensive Fix
 
