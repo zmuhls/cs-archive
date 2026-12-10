@@ -1,0 +1,152 @@
+account,as_written,place,county,level,role
+Albany,Albany city,Albany,Albany,locality,named in county account
+Albany,Green Island,Green Island,Albany,locality,named in county account
+Albany,Watervliet,Watervliet,Albany,locality,named in county account
+Allegany,Black Creek,Black Creek,Allegany,locality,named in county account
+Allegany,Cuba,Cuba,Allegany,town,named in county account
+Allegany,New Hudson,New Hudson,Allegany,town,named in county account
+Bronx,City Island,City Island,Bronx,locality,named in county account
+Bronx,Morrisania,Morrisania,Bronx,locality,named in county account
+Broome,Vestal,Vestal,Broome,town,named in county account
+Cattaraugus,Hinsdale,Hinsdale,Cattaraugus,town,named in county account
+Cattaraugus,Ischua,Ischua,Cattaraugus,town,named in county account
+Cayuga,Moravia,Moravia,Cayuga,town,named in county account
+Chautauqua,Mina,Mina,Chautauqua,town,named in county account
+Chautauqua,Ripley,Ripley,Chautauqua,town,named in county account
+Chautauqua,Sherman,Sherman,Chautauqua,town,named in county account
+Chemung,Ashland,Ashland,Chemung,town,named in county account
+Chemung,Elmira,Elmira,Chemung,locality,named in county account
+Chemung,Wellsburg,Wellsburg,Chemung,locality,named in county account
+Chenango,Brisben,Brisben,Chenango,locality,named in county account
+Chenango,Greene,Greene,Chenango,town,named in county account
+Chenango,Greene High School auditorium,chenango-greene-hs-auditorium,,unresolved,meeting place named in county account
+Chenango,Harbor,chenango-harbor-school,,unresolved,school named in county account
+Chenango,Smithville Flats,Smithville Flats,Chenango,locality,named in county account
+Clinton,Champlain,Champlain,Clinton,town,named in county account
+Clinton,Chazy,Chazy,Clinton,town,named in county account
+Columbia,Hudson,Hudson,Columbia,locality,named in county account
+Columbia,Kinderhook,Kinderhook,Columbia,town,named in county account
+Cortland,Cincinnatus,Cincinnatus,Cortland,town,named in county account
+Delaware,Colchester,Colchester,Delaware,town,named in county account
+Delaware,Corbett,Corbett,Delaware,locality,named in county account
+Delaware,Downsville,Downsville,Delaware,locality,named in county account
+Dutchess,Rhinebeck,Rhinebeck,Dutchess,town,named in county account
+Erie,Amherst,Amherst,Erie,town,named in county account
+Erie,Clarence,Clarence,Erie,town,named in county account
+Erie,Harris Hill,Harris Hill,Erie,locality,named in county account
+Essex,Minerva,Minerva,Essex,town,named in county account
+Essex,Olmstedville,Olmstedville,Essex,locality,named in county account
+Franklin,Franklin,Franklin,Franklin,town,named in county account
+Fulton,Broadalbin,Broadalbin,Fulton,town,named in county account
+Genesee,Batavia,Batavia,Genesee,locality,named in county account
+Genesee,Le Roy,Le Roy,Genesee,town,named in county account
+Greene,Greenville,Greenville,Greene,town,named in county account
+Greene,Greenville Village Hall,Greenville,Greene,locality,named in county account
+Hamilton,Indian Lake,Indian Lake,Hamilton,town,named in county account
+Herkimer,West Winfield,West Winfield,Herkimer,locality,named in county account
+Jefferson,Alexandria,Alexandria,Jefferson,town,named in county account
+Kings,Bushwick,Bushwick,Kings,locality,named in county account
+Kings,Flatbush,Flatbush,Kings,locality,named in county account
+Kings,Flatlands,Flatlands,Kings,locality,named in county account
+Kings,Williamsburg,Williamsburg,Kings,locality,named in county account
+Kings,the City of Brooklyn,Brooklyn,Kings,locality,named in county account
+Lewis,Harrisburg,Harrisburg,Lewis,town,named in county account
+Lewis,Lowville,Lowville,Lewis,town,named in county account
+Lewis,Windecker,Windecker,Lewis,locality,named in county account
+Livingston,Caledonia,Caledonia,Livingston,town,named in county account
+Madison,Bouckville,Bouckville,Madison,locality,named in county account
+Madison,Madison Center,Madison Center,Madison,locality,named in county account
+Madison,Madison village,Madison,Madison,locality,named in county account
+Monroe,Clarkson,Clarkson,Monroe,town,named in county account
+Monroe,District No. 10 (North Road),monroe-wheatland10-schoolhouse,,unresolved,schoolhouse named in county account
+Monroe,Garbutt,Garbutt,Monroe,locality,named in county account
+Monroe,Hamlin,Hamlin,Monroe,town,named in county account
+Monroe,Kendall,Kendall,Orleans,town,named in county account (district crossed the county line)
+Monroe,Scottsville,Scottsville,Monroe,locality,named in county account
+Monroe,Wheatland,Wheatland,Monroe,town,named in county account
+Montgomery,Fonda,Fonda,Montgomery,locality,named in county account
+Montgomery,Fultonville,Fultonville,Montgomery,locality,named in county account
+Montgomery,Mohawk,Mohawk,Montgomery,town,named in county account
+Nassau,Hempstead,Hempstead,Nassau,town,named in county account
+New York,Chelsea,Chelsea,New York,locality,named in county account
+New York,Upper West Side,Upper West Side,New York,locality,named in county account
+Niagara,Barker,Barker,Niagara,locality,named in county account
+Niagara,Hartland,Hartland,Niagara,town,named in county account
+Oneida,Marcy,Marcy,Oneida,town,named in county account
+Oneida,Whitesboro,Whitesboro,Oneida,locality,named in county account
+Onondaga,Baldwinsville,Baldwinsville,Onondaga,locality,named in county account
+Onondaga,Cold Springs,Cold Springs,Onondaga,locality,named in county account
+Onondaga,Lysander,Lysander,Onondaga,town,named in county account
+Ontario,Clifton Springs,Clifton Springs,Ontario,locality,named in county account
+Ontario,Geneva,Geneva,Ontario,town,named in county account
+Ontario,Phelps,Phelps,Ontario,town,named in county account
+Orange,Deerpark,Deerpark,Orange,town,named in county account
+Orange,Newburgh,Newburgh,Orange,locality,named in county account
+Orange,Port Jervis,Port Jervis,Orange,locality,named in county account
+Orleans,Gaines,Gaines,Orleans,town,named in county account
+Orleans,Gaines Basin,Gaines Basin,Orleans,locality,named in county account
+Oswego,Mexico,Mexico,Oswego,locality,named in county account
+Otsego,Exeter,Exeter,Otsego,town,named in county account
+Otsego,West Exeter,West Exeter,Otsego,locality,named in county account
+Putnam,Cold Spring,Cold Spring,Putnam,locality,named in county account
+Putnam,Garrison,Garrison,Putnam,locality,named in county account
+Putnam,Graymoor,Graymoor,Putnam,locality,named in county account
+Putnam,Philipstown,Philipstown,Putnam,town,named in county account
+Queens,Flushing,Flushing,Queens,locality,named in county account
+Rensselaer,Rensselaer,Rensselaer,Rensselaer,locality,named in county account
+Rensselaer,Schaghticoke,Schaghticoke,Rensselaer,locality,named in county account
+Richmond,Rossville,Rossville,Richmond,locality,named in county account
+Richmond,Tompkinsville,Tompkinsville,Richmond,locality,named in county account
+Rockland,Clarkstown,Clarkstown,Rockland,town,named in county account
+Rockland,Nyack,Nyack,Rockland,locality,named in county account
+Rockland,Rockland Lake,Rockland Lake,Rockland,locality,named in county account
+Rockland,Tappan,Tappan,Rockland,locality,named in county account
+Rockland,Valley Cottage,Valley Cottage,Rockland,locality,named in county account
+Saratoga,Ballston Spa,Ballston Spa,Saratoga,locality,named in county account
+Saratoga,Clifton Park,Clifton Park,Saratoga,town,named in county account
+Saratoga,Milton,Milton,Saratoga,town,named in county account
+Schenectady,Glenville,Glenville,Schenectady,town,named in county account
+Schenectady,Schenectady,Schenectady,Schenectady,locality,named in county account
+Schenectady,Scotia,Scotia,Schenectady,locality,named in county account
+Schoharie,Blenheim,Blenheim,Schoharie,town,named in county account
+Schoharie,Jefferson,Jefferson,Schoharie,town,named in county account
+Schoharie,Summit,Summit,Schoharie,town,named in county account
+Schuyler,Montour,Montour,Schuyler,town,named in county account
+Seneca,Fayette,Fayette,Seneca,town,named in county account
+Seneca,Waterloo,Waterloo,Seneca,locality,named in county account
+St. Lawrence,Potsdam,Potsdam,St. Lawrence,town,named in county account
+Steuben,Bath,Bath,Steuben,locality,named in county account
+Steuben,Bath,Bath,Steuben,town,named in county account
+Steuben,Troupsburg,Troupsburg,Steuben,town,named in county account
+Suffolk,Farmingville,Farmingville,Suffolk,locality,named in county account
+Suffolk,Holbrook,Holbrook,Suffolk,locality,named in county account
+Suffolk,Holtsville,Holtsville,Suffolk,locality,named in county account
+Suffolk,Lake Ronkonkoma,Lake Ronkonkoma,Suffolk,locality,named in county account
+Sullivan,Fremont,Fremont,Sullivan,town,named in county account
+Sullivan,Hankins,Hankins,Sullivan,locality,named in county account
+Sullivan,Jeffersonville,Jeffersonville,Sullivan,locality,named in county account
+Sullivan,Thompson,Thompson,Sullivan,town,named in county account
+Tioga,Spencer,Spencer,Tioga,town,named in county account
+Tioga,Tioga,Tioga,Tioga,town,named in county account
+Tompkins,Cayuga Heights,Cayuga Heights,Tompkins,locality,named in county account
+Tompkins,Dryden,Dryden,Tompkins,town,named in county account
+Tompkins,Ithaca,Ithaca,Tompkins,town,named in county account
+Ulster,Gardiner,Gardiner,Ulster,town,named in county account
+Ulster,New Hurley,New Hurley,Ulster,locality,named in county account
+Ulster,New Paltz,New Paltz,Ulster,town,named in county account
+Ulster,Plattekill,Plattekill,Ulster,town,named in county account
+Ulster,Rochester,Rochester,Ulster,town,named in county account
+Ulster,Shawangunk,Shawangunk,Ulster,town,named in county account
+Warren,Hague,Hague,Warren,town,named in county account
+Washington,Cambridge,Cambridge,Washington,locality,named in county account
+Washington,Kingsbury,Kingsbury,Washington,town,named in county account
+Washington,Putnam,Putnam,Washington,town,named in county account
+Wayne,Arcadia,Arcadia,Wayne,town,named in county account
+Wayne,Lyons,Lyons,Wayne,town,named in county account
+Wayne,Lyons village,Lyons,Wayne,locality,named in county account
+Wayne,Savannah,Savannah,Wayne,town,named in county account
+Westchester,North Castle,North Castle,Westchester,town,named in county account
+Westchester,Scarsdale,Scarsdale,Westchester,town,named in county account
+Wyoming,Genesee Falls,Genesee Falls,Wyoming,town,named in county account
+Wyoming,Pike,Pike,Wyoming,town,named in county account
+Yates,Potter,Potter,Yates,town,named in county account

@@ -1,0 +1,107 @@
+{% comment %}
+  The map, its timeline and the synchronized list. One component, three modes:
+    full     /map/            map, timeline, filters and list
+    compact  homepage         map and timeline, with a card that links to /map/
+    embed    /map/embed/      the same as compact, for use inside an iframe
+  Data: assets/atlas/atlas-data.js (records and places) and assets/atlas/geo.js.
+{% endcomment %}
+{% assign mode = include.mode | default: 'full' %}
+<div class="atlas atlas-{{ mode }}" id="atlas" data-mode="{{ mode }}" data-map-url="{{ '/map/' | relative_url }}">
+
+  <div class="atlas-map">
+    <div id="atlas-map" role="region" tabindex="0" aria-label="Map of New York State showing the places named in the archive. The same places are in the list."></div>
+    <p class="map-fail" id="map-fail" hidden>The map could not load. The list and filters still work.</p>
+    <div class="map-tools">
+      <button type="button" class="map-btn" id="fit">Whole state</button>
+      <details class="map-layers" id="map-layers">
+        <summary class="map-btn">Layers</summary>
+        <fieldset aria-label="Map layers">
+          <label><input type="checkbox" id="layer-places" checked> Places</label>
+          <label><input type="checkbox" id="layer-outlines" checked> District outlines</label>
+          <label><input type="checkbox" id="basemap" checked> Modern basemap</label>
+          <small id="tile-status" hidden>Street tiles unavailable. Archive layers still work.</small>
+        </fieldset>
+      </details>
+    </div>
+    <details class="legend" id="legend">
+      <summary>What the pins mean</summary>
+      <ul>
+        <li><i class="pin pin-locality" aria-hidden="true"></i>A city, village or hamlet a record names</li>
+        <li><i class="pin pin-town" aria-hidden="true"></i>A town a record names. The ring marks the town, not a boundary.</li>
+        <li><i class="pin pin-approx" aria-hidden="true"></i>The approximate site of a building</li>
+        <li><i class="pin pin-outline" aria-hidden="true"></i>A district outline traced from an old map</li>
+      </ul>
+      <p>Bigger pins have more records. No building in the archive has a verified site yet. Places that are named but cannot be pinned are in the Places list.</p>
+    </details>
+    <div class="map-card" id="map-card" hidden></div>
+  </div>
+
+  <section class="timeline" id="timeline" aria-label="Dates">
+    <div class="tl-head">
+      <label class="tl-era" for="era"><span>Period</span>
+        <select id="era"></select>
+      </label>
+      <p class="tl-readout" id="tl-readout" aria-live="polite"></p>
+      <button type="button" class="text-btn" id="tl-custom" aria-expanded="false" aria-controls="tl-form">Years</button>
+      <button type="button" class="text-btn" id="tl-reset" hidden>Reset<span class="long"> dates</span></button>
+    </div>
+    <form id="tl-form" class="tl-form" hidden>
+      <label>From <input id="year-from" type="number" inputmode="numeric" required></label>
+      <label>To <input id="year-to" type="number" inputmode="numeric" required></label>
+      <button type="submit" class="map-btn">Apply</button>
+      <p id="tl-error" role="alert" hidden>Enter a starting year no later than the ending year.</p>
+    </form>
+    <div class="tl-strip" id="tl-strip">
+      <div class="tl-bands" id="tl-bands" aria-hidden="true"></div>
+      <div class="tl-context" id="tl-context"></div>
+      <div class="tl-bars" id="tl-bars" aria-hidden="true"></div>
+      <div class="tl-window" id="tl-window" aria-hidden="true"></div>
+      <input type="range" id="tl-from" class="tl-range" aria-label="Earliest year" step="1">
+      <input type="range" id="tl-to" class="tl-range" aria-label="Latest year" step="1">
+      <div class="tl-axis" id="tl-axis" aria-hidden="true"></div>
+    </div>
+    <div class="tl-eras" id="tl-eras"></div>
+  </section>
+
+  <nav class="mobile-atlas-jumps" aria-label="Atlas views">
+    <a href="#atlas-map" data-jump="atlas-map">Map</a>
+    <a href="#timeline" data-jump="era">Timeline</a>
+    <a href="#panel" data-jump="q">Records and places</a>
+  </nav>
+
+  <section class="panel" id="panel" aria-label="Records and places">
+    <div class="panel-controls">
+      <div class="field field-search">
+        <label for="q">Search the map</label>
+        <input id="q" type="search" placeholder="Town, district or word" autocomplete="off">
+      </div>
+      <details class="filters" id="filters">
+        <summary>Filters<span id="filter-count"></span></summary>
+        <div class="filter-grid">
+          <div class="field"><label for="f-county">County</label><select id="f-county"></select></div>
+          <div class="field"><label for="f-type">Kind of event</label><select id="f-type"></select></div>
+          <div class="field"><label for="f-collection">Where the record comes from</label><select id="f-collection"></select></div>
+          <div class="field"><label for="f-precision">How closely it is placed</label><select id="f-precision"></select></div>
+        </div>
+      </details>
+    </div>
+    <div class="panel-bar">
+      <p id="count" role="status" aria-live="polite"></p>
+      <button type="button" class="text-btn" id="clear" hidden>Clear filters</button>
+    </div>
+    <div id="focus"></div>
+    <div class="tabs" id="tabs">
+      <button type="button" data-tab="records" aria-pressed="true">Records</button>
+      <button type="button" data-tab="places" aria-pressed="false">Places</button>
+    </div>
+    <div id="list"></div>
+  </section>
+
+  <p class="atlas-foot" id="atlas-foot"></p>
+
+  <noscript>
+    <p class="notice">The map needs JavaScript. Every place and record is also listed on the
+      <a href="{{ '/places/' | relative_url }}">places page</a> and the
+      <a href="{{ '/counties/' | relative_url }}">county accounts page</a>.</p>
+  </noscript>
+</div>

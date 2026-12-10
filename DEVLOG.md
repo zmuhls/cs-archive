@@ -377,3 +377,20 @@ key themes for the article:
 - Next: Audit remaining comprehensive files and generation scripts to standardize image URL patterns (use relative paths for repo images; `media.githubusercontent.com` for LFS-backed assets).
 
 - Fix: Closed unclosed triple-backtick code fences in comprehensive markdown files (`Amityville-Records_comprehensive.md`, `District-Consolidation-Data_100-116_comprehensive.md`) to ensure proper GitHub rendering.
+
+---
+
+## update 2026-12-04
+
+Branch `site/unified-atlas`. Not merged or deployed.
+
+- Map: one map at `/map/` replaces both the old map page and the separate handoff atlas. The same component (`_includes/atlas-app.html`, `assets/atlas/`) runs full-page, compact on the homepage and at `/map/embed/` for iframes. The date strip filters the pins and the list together; state is kept in the URL hash, and the handoff atlas's `#county=` and `#period=` links still work. The handoff copy under `research/common-school-handoff/atlas/` is frozen and forwards to `/map/` on the public site.
+- Data: new hand-edited tables in `atlas/data/` and a build script, `pipeline/scripts/build_atlas_index.py`, that resolves each place mention against Census 2024 and USGS GNIS gazetteers (`atlas/gazetteer/`) and writes `_data/atlas.json` and `assets/atlas/geo.js`. Current counts: 268 records; 260 places (0 exact sites, 3 approximate sites, 93 cities/villages/hamlets, 151 towns, 13 named but not placed); 62 county accounts; 71 of 313 items linked to places; 25 open questions.
+- Decision: a pin never claims more than the source supports. Town-level mentions are drawn as town points, building sites only where a coordinate and its source are recorded, and names that cannot be placed are listed with the reason instead of being dropped.
+- Site: removed the Minimal Mistakes remote theme in favor of local layouts and `assets/css/site.css`. New pages: `/places/`, `/counties/`, `/map/embed/`; rewritten home, about and search. Item pages lead with the photograph, description and places, and fold the machine text behind a labeled control. 64 items carry a flag (2 from a reading against the photograph, the rest from an automatic repetition check).
+- Fix: collection pages. `fix_unclosed_code_fences.py --drop-orphans` removed 102 stray closing fences (50 in district-consolidation-data, 52 in amityville-records) that were swallowing later pages into code blocks and stopping tables from rendering. `_layouts/single.html` now rewrites the transcripts' repository-relative image paths to GitHub URLs (`media.githubusercontent.com` for the LFS page images, the non-LFS table thumbnails from `raw.githubusercontent.com`) and lazy-loads them; before this every page image on those pages was broken.
+- Fix: item links on the teachers' association collection page. 288 links used the item ID as written (`/artifacts/S0024_1/`); Jekyll builds the page at the slugified name (`/artifacts/s0024-1/`) and GitHub Pages is case-sensitive, so they returned 404 on the public site. The page and `generate_nys_teachers_collection.py` now use the slugified form.
+- Fix: scan links on map records. The scan PDFs are LFS files that GitHub serves as downloads (the B0494 register is 64 MB), so `#page=N` never opened at the page. The build script now gives each of the 164 page-level records the single page image and the matching anchor on the collection page; the PDF stays as the full copy.
+- Removed from the build (files kept): `assets/maps/`, the earlier standalone map prototype.
+- Noted, not fixed: South Kortright and the notecard pages hold two machine readings of each page; `district-consolidation-by-county.md` cites series A4456 where the scans are B0494.
+- Next: review on real mobile Safari, then merge. Release 2 is the full B0494 import, NYSTA rolls and notecards as place mentions, and confirming building sites (see the Kanban in `CLAUDE.md`).

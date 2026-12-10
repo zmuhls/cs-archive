@@ -1,0 +1,35 @@
+---
+layout: default
+title: Places
+description: Every town, village, hamlet and building the archive's records name, with the source of each map pin and the reason where no pin can be placed.
+permalink: /places/
+---
+{% assign atlas = site.data.atlas %}
+<div class="page">
+  <header class="page-head">
+    <h1>Places</h1>
+    <p class="lede">{{ page.description }}</p>
+  </header>
+  <div class="notice">
+    <p><strong>How places are pinned.</strong> {% for p in atlas.precisions %}{% unless p.key == 'exact' %}<em>{{ p.label }}</em>: {{ p.help }} {% endunless %}{% endfor %}No building has a verified site yet.</p>
+    <p>See the same places on <a href="{{ '/map/' | relative_url }}">the map</a>, or read the <a href="{{ '/counties/' | relative_url }}">county accounts</a>.</p>
+  </div>
+  <ul class="index-nav" aria-label="Counties">
+    {% for c in atlas.counties %}{% if c.places > 0 %}<li><a href="#{{ c.slug }}">{{ c.name }}</a></li>{% endif %}{% endfor %}
+    <li><a href="#unplaced">Not tied to a county</a></li>
+  </ul>
+  {% for c in atlas.counties %}{% if c.places > 0 %}
+  <section class="county-block" id="{{ c.slug }}">
+    <h2>{{ c.name }} County</h2>
+    <p class="small"><a href="{{ '/map/' | relative_url }}#county={{ c.name | url_encode }}">Show on the map</a> &nbsp; <a href="{{ '/counties/' | relative_url }}#{{ c.slug }}">County account</a></p>
+    {% assign rows = atlas.places | where: "county", c.name %}
+    {% for p in rows %}{% include place-row.html place=p %}{% endfor %}
+  </section>
+  {% endif %}{% endfor %}
+  <section class="county-block" id="unplaced">
+    <h2>Not tied to a county</h2>
+    <p class="prose small">These names come from machine-read labels that do not match any New York place. They stay searchable until someone reads the scan.</p>
+    {% assign rows = atlas.places | where: "county", "" %}
+    {% for p in rows %}{% include place-row.html place=p %}{% endfor %}
+  </section>
+</div>

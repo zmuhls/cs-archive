@@ -1,103 +1,56 @@
 ---
 layout: home
 title: Common School Archive
-description: Digital Humanities Archive of New York State Education (1800s-1900s)
+description: Records of New York's school districts from the 1810s to the 1950s, mapped to the towns and villages they name.
+atlas: true
 ---
+<div class="page">
+  <header class="page-head">
+    <h1>How New York's school districts were made, merged and remembered</h1>
+    <p class="lede">District minutes, a state register of consolidations, teachers' association papers and local histories from the 1810s to the 1950s. Each record is tied to the town or village it names, as closely as the evidence allows.</p>
+  </header>
 
-Primary sources from New York State's common school system (1810s–1940s): from the proceedings of everyday school committees and their meeting minutes to district administrative data and notecard records of local schools by county across New York State.
+  <section aria-labelledby="home-map">
+    <h2 id="home-map" style="margin-top:0">Start with a place</h2>
+    <p class="prose">Choose a pin or a county. Drag the red handles on the date strip to narrow the years; the pins change with it.</p>
+    {% include atlas-app.html mode="compact" %}
+    <p style="margin-top:1rem"><a class="btn" href="{{ '/map/' | relative_url }}">Open the full map and list</a>
+      <a class="btn quiet" href="{{ '/timeline/' | relative_url }}">Read the timeline essay</a></p>
+  </section>
 
-## Explore the Collections
+  <section aria-labelledby="home-counts">
+    <h2 id="home-counts">What is here</h2>
+    {% assign c = site.data.atlas.counts %}
+    <div class="table-scroll"><table>
+      <thead><tr><th>In the archive</th><th>Count</th><th>What that means</th></tr></thead>
+      <tbody>
+        <tr><td><a href="{{ '/map/' | relative_url }}">Dated and undated records</a></td><td>{{ c.records }}</td><td>Events, ledger entries and collections, each with a source and a note on what was checked</td></tr>
+        <tr><td><a href="{{ '/places/' | relative_url }}">Places named</a></td><td>{{ c.places }}</td><td>{{ c.places_by_precision.town }} towns, {{ c.places_by_precision.locality }} villages and hamlets, {{ c.places_by_precision.approximate }} approximate building sites, {{ c.places_by_precision.unresolved }} named but not yet placed</td></tr>
+        <tr><td><a href="{{ '/counties/' | relative_url }}">County accounts</a></td><td>{{ c.accounts }}</td><td>A short sourced account for every county, {{ c.account_sources }} sources in all</td></tr>
+        <tr><td><a href="{{ '/browse/' | relative_url }}">Photographed items</a></td><td>{{ c.items }}</td><td>Pages and pamphlets with machine-read text; {{ c.items_flagged }} carry a warning about that text</td></tr>
+        <tr><td><a href="{{ '/collections/district-consolidation/' | relative_url }}">State register pages</a></td><td>{{ c.ledger_pages }}</td><td>An excerpt covering {{ c.ledger_counties }} counties, Broome through Onondaga, not the whole state</td></tr>
+      </tbody>
+    </table></div>
+  </section>
 
-<div class="collection-cards">
-  <a href="{{ '/collections/nys-teachers-association/' | relative_url }}" class="collection-card">
-    <div class="collection-card-thumb">
-      <img src="{{ '/derived/thumbs/IMG_0635.jpeg' | relative_url }}" alt="NYS Teachers' Association" loading="lazy">
-    </div>
-    <h3>NYS Teachers' Association</h3>
-    <p>Annual meeting proceedings, membership rolls, and advocacy materials (1845–1940s) documenting the professionalization of teaching across 16 meeting locations statewide.</p>
-  </a>
+  <section aria-labelledby="home-collections">
+    <h2 id="home-collections">Collections</h2>
+    <ul class="cards feature">
+      <li class="card"><a href="{{ '/collections/nys-teachers-association/' | relative_url }}">
+        <div class="thumb"><img src="{{ '/derived/thumbs/IMG_0635.jpeg' | relative_url }}" alt="" loading="lazy"></div>
+        <div class="body"><h3>Teachers' association papers</h3><p>Meeting proceedings, programs and advocacy from the New York State Teachers' Association, 1845 to the 1940s.</p></div></a></li>
+      <li class="card"><a href="{{ '/collections/local-district-governance/' | relative_url }}">
+        <div class="thumb"><img src="{{ '/derived/thumbs/IMG_3863.jpeg' | relative_url }}" alt="" loading="lazy"></div>
+        <div class="body"><h3>District minutes</h3><p>Handwritten minutes from a rural district in Delaware County in the 1810s and a Long Island board in the 1920s and 1930s.</p></div></a></li>
+      <li class="card"><a href="{{ '/collections/administrative-data/' | relative_url }}">
+        <div class="thumb"><img src="{{ '/derived/thumbs/IMG_3428.jpeg' | relative_url }}" alt="" loading="lazy"></div>
+        <div class="body"><h3>State registers and notecards</h3><p>The state's own running record of district consolidations, by county, and its notecard index of districts.</p></div></a></li>
+    </ul>
+  </section>
 
-  <a href="{{ '/collections/local-district-governance/' | relative_url }}" class="collection-card">
-    <div class="collection-card-thumb">
-      <img src="{{ '/derived/thumbs/IMG_3863.jpeg' | relative_url }}" alt="Local District Governance" loading="lazy">
-    </div>
-    <h3>Local District Governance</h3>
-    <p>Handwritten meeting minutes from rural one-room schools (1810s) through suburban consolidated districts (1930s). Board debates, committee reports, and votes.</p>
-  </a>
-
-  <a href="{{ '/collections/administrative-data/' | relative_url }}" class="collection-card">
-    <div class="collection-card-thumb">
-      <img src="{{ '/derived/thumbs/IMG_3428.jpeg' | relative_url }}" alt="District Administrative Data" loading="lazy">
-    </div>
-    <h3>Administrative Data</h3>
-    <p>Notecard indexes, typed registries, and county consolidation tables from 29 counties. Reference materials for spatial and quantitative analysis.</p>
-  </a>
+  <section class="prose" aria-labelledby="home-read">
+    <h2 id="home-read">How to read it</h2>
+    <p>A pin marks the town or village a record names. It does not mark a schoolhouse unless the legend says so, and it never marks a district boundary. Where a record names a building that cannot be located, the map says so and gives the reason.</p>
+    <p>Text on item pages was read by a machine. It is kept for searching and shown behind a control, apart from anything a person has checked. <a href="{{ '/about/' | relative_url }}">How the archive is made</a>.</p>
+  </section>
 </div>
-
-## Browse the Archive
-
-- [By Decade]({{ '/browse/by-decade/' | relative_url }}) - Documents from 1810s through 1940s
-- [By Document Type]({{ '/browse/by-type/' | relative_url }}) - Letters, reports, meeting minutes, maps, and more
-- [By County]({{ '/browse/by-county/' | relative_url }}) - Records organized by New York State county
-- [By Location]({{ '/browse/by-location/' | relative_url }}) - Documents by geographic location
-
-## Search
-
-Use the [search page]({{ '/search/' | relative_url }}) to find specific documents by keyword.
-
----
-
-## About This Archive
-
-Documents have been digitized from NYS Archives series (A4645, B0594, B0494) and other repositories, then processed using multimodal AI (Qwen VL Plus) for transcription, classification, and metadata extraction.
-
-[Learn more about the project]({{ '/about/' | relative_url }})
-
-<style>
-.collection-cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 1.5rem;
-  margin: 1.5rem 0;
-}
-
-.collection-card {
-  display: block;
-  padding: 1.5rem;
-  background: white;
-  border: 2px solid #333;
-  border-radius: 8px;
-  text-decoration: none;
-  color: inherit;
-  transition: all 0.2s;
-}
-
-.collection-card:hover {
-  background: #333;
-  color: white;
-}
-
-.collection-card-thumb {
-  aspect-ratio: 4/3;
-  overflow: hidden;
-  border-radius: 6px;
-  margin-bottom: 0.75rem;
-  background: #f0f0f0;
-}
-.collection-card-thumb img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-
-.collection-card h3 {
-  margin: 0 0 0.5rem 0;
-}
-
-.collection-card p {
-  margin: 0;
-  font-size: 0.9rem;
-  opacity: 0.8;
-}
-</style>

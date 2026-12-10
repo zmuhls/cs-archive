@@ -5,6 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
 <title>Common School Archive | New York State atlas</title>
+<script>
+// This offline atlas is a frozen snapshot from November 2026. On the public site it
+// forwards to the maintained map and keeps the county and period from the link.
+(function () {
+  if (!/\.github\.io$/.test(location.hostname)) return;
+  var path = location.pathname.replace(/research\/common-school-handoff\/atlas\/(index\.html)?$/, 'map/');
+  if (path === location.pathname) return;
+  // A path that starts with two slashes would be read as another host, so keep exactly one
+  // and forward only when the address stays on this site.
+  var target = new URL('/' + path.replace(/^\/+/, '') + location.hash, location.origin);
+  if (target.origin === location.origin) location.replace(target.href);
+})();
+</script>
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
 <link rel="stylesheet" href="atlas.css">
 <script defer src="vendor/leaflet/leaflet.js"></script>

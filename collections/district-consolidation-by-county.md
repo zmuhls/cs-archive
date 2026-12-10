@@ -4,6 +4,11 @@ title: District Consolidation Data by County
 description: County-organized consolidation tables from NYS Archives Series A4456
 permalink: /collections/district-consolidation-by-county/
 toc: true
+machine_text: true
+scan_url: "https://media.githubusercontent.com/media/zmuhls/cs-archive/main/raw/scans/NYS%20Archives/B0494/District-Consolidation-Data_100-116.pdf"
+checked_note: "Sixty-one entries from this register have been compared with the scan, and every page is indexed by county."
+checked_link: "/map/#collection=ledger"
+checked_link_text: "See the checked entries on the map"
 toc_label: "Counties"
 toc_icon: "map"
 ---
