@@ -29,16 +29,19 @@ permalink: /timeline/
       color: var(--ink-black);
       line-height: 1.7;
       font-size: 17px;
+      overflow-x: clip;
     }
 
     /* Header */
     .timeline-header {
-      background: linear-gradient(180deg, #19392b 0%, #24503d 100%);
+      background: linear-gradient(180deg, #1e4232 0%, #24503d 100%);
       color: var(--parchment);
-      padding: 4rem 2rem 5rem;
+      padding: 3rem 2rem 3.5rem;
       text-align: center;
       position: relative;
       overflow: hidden;
+      box-shadow: inset 0 1px 0 rgba(255, 249, 233, 0.14);
+      border-bottom: 2px solid rgba(195, 172, 114, 0.45);
     }
 
     .timeline-header::before {
@@ -58,17 +61,18 @@ permalink: /timeline/
       font-size: clamp(2rem, 5vw, 3.2rem);
       font-weight: 400;
       letter-spacing: 0.02em;
-      margin-bottom: 1rem;
+      margin-bottom: 0.75rem;
       position: relative;
       color: var(--parchment);
     }
 
     .timeline-header .subtitle {
-      font-size: 1.1rem;
-      opacity: 0.85;
+      font-family: var(--serif);
+      font-size: 1.125rem;
+      color: #e6dfc9;
       max-width: 700px;
-      margin: 0 auto 2rem;
-      font-weight: 300;
+      margin: 0 auto 1.5rem;
+      font-weight: 400;
     }
 
     .date-range {
@@ -103,6 +107,7 @@ permalink: /timeline/
     }
 
     .era-tab {
+      font-family: var(--sans);
       padding: 1rem 1.5rem;
       font-size: 0.9rem;
       font-weight: 600;
@@ -136,7 +141,7 @@ permalink: /timeline/
 
     .era-section {
       margin-bottom: 4rem;
-      scroll-margin-top: 80px;
+      scroll-margin-top: calc(var(--masthead-h) + 4.25rem);
     }
 
     .era-header {
@@ -160,6 +165,9 @@ permalink: /timeline/
     }
 
     .era-header p {
+      font-family: var(--serif);
+      font-size: 1.0625rem;
+      line-height: 1.65;
       max-width: 700px;
       margin: 1rem auto 0;
       color: var(--slate);
@@ -242,9 +250,11 @@ permalink: /timeline/
     }
 
     .event-description {
-      color: var(--slate);
-      font-size: 0.95rem;
-      line-height: 1.75;
+      font-family: var(--serif);
+      color: var(--ink-black);
+      font-size: 1.03rem;
+      line-height: 1.72;
+      overflow-wrap: break-word;
     }
 
     .event-description p {
@@ -256,10 +266,12 @@ permalink: /timeline/
     }
 
     .event-source {
+      font-family: var(--sans);
       margin-top: 0.75rem;
       font-size: 0.85rem;
       color: var(--sepia-light);
       font-style: italic;
+      overflow-wrap: break-word;
     }
 
     .event-source a {
@@ -280,10 +292,12 @@ permalink: /timeline/
     }
 
     .event-details.expanded {
-      max-height: 1000px;
+      max-height: 1600px;
     }
 
     .expand-btn {
+      font-family: var(--sans);
+      font-weight: 500;
       background: none;
       border: none;
       color: var(--colonial-blue);
@@ -293,7 +307,6 @@ permalink: /timeline/
       display: inline-flex;
       align-items: center;
       gap: 0.4rem;
-      font-family: inherit;
     }
 
     .expand-btn:hover {
@@ -310,11 +323,13 @@ permalink: /timeline/
 
     /* Key Figures Box */
     .key-figures {
+      font-family: var(--sans);
       background: var(--aged-paper);
       border-left: 4px solid var(--archive-gold);
       padding: 1rem 1.25rem;
       margin-top: 1rem;
       font-size: 0.9rem;
+      overflow-wrap: break-word;
     }
 
     .key-figures strong {
@@ -323,6 +338,7 @@ permalink: /timeline/
 
     /* Themes Legend */
     .timeline-legend {
+      font-family: var(--sans);
       display: flex;
       flex-wrap: wrap;
       gap: 1.5rem;
@@ -363,7 +379,7 @@ permalink: /timeline/
     /* Responsive */
     @media (max-width: 768px) {
       .timeline-header {
-        padding: 3rem 1.5rem 4rem;
+        padding: 2.25rem 1.25rem 2.75rem;
       }
 
       .timeline-container {
@@ -376,19 +392,19 @@ permalink: /timeline/
       }
 
       .timeline-track {
-        padding-left: 1.5rem;
+        padding-left: 1.25rem;
       }
 
       .timeline-event {
-        padding-left: 1.5rem;
+        padding-left: 1.25rem;
       }
 
       .timeline-event::before {
-        left: -1.5rem;
+        left: -1.25rem;
       }
 
       .timeline-event.major::before {
-        left: calc(-1.5rem - 2px);
+        left: calc(-1.25rem - 2px);
       }
     }
   </style>

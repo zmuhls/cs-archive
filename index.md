@@ -25,7 +25,7 @@ atlas: true
       <thead><tr><th>In the archive</th><th>Count</th><th>What that means</th></tr></thead>
       <tbody>
         <tr><td><a href="{{ '/map/' | relative_url }}">Dated and undated records</a></td><td>{{ c.records }}</td><td>Events, ledger entries and collections, each with a source and a note on what was checked</td></tr>
-        <tr><td><a href="{{ '/places/' | relative_url }}">Places named</a></td><td>{{ c.places }}</td><td>{{ c.places_by_precision.town }} towns, {{ c.places_by_precision.locality }} villages and hamlets, {{ c.places_by_precision.approximate }} approximate building sites, {{ c.places_by_precision.unresolved }} named but not yet placed</td></tr>
+        <tr><td><a href="{{ '/places/' | relative_url }}">Places named</a></td><td>{{ c.places }}</td><td>{{ c.places_by_precision.exact }} verified building {% if c.places_by_precision.exact == 1 %}site{% else %}sites{% endif %}, {{ c.places_by_precision.approximate }} approximate building {% if c.places_by_precision.approximate == 1 %}site{% else %}sites{% endif %}, {{ c.places_by_precision.locality }} villages and hamlets, {{ c.places_by_precision.town }} towns, {{ c.places_by_precision.unresolved }} named but not yet placed</td></tr>
         <tr><td><a href="{{ '/counties/' | relative_url }}">County accounts</a></td><td>{{ c.accounts }}</td><td>A short sourced account for every county, {{ c.account_sources }} sources in all</td></tr>
         <tr><td><a href="{{ '/browse/' | relative_url }}">Photographed items</a></td><td>{{ c.items }}</td><td>Pages and pamphlets with machine-read text; {{ c.items_flagged }} carry a warning about that text</td></tr>
         <tr><td><a href="{{ '/collections/district-consolidation/' | relative_url }}">State register pages</a></td><td>{{ c.ledger_pages }}</td><td>An excerpt covering {{ c.ledger_counties }} counties, Broome through Onondaga, not the whole state</td></tr>
@@ -50,7 +50,7 @@ atlas: true
 
   <section class="prose" aria-labelledby="home-read">
     <h2 id="home-read">How to read it</h2>
-    <p>A pin marks the town or village a record names. It does not mark a schoolhouse unless the legend says so, and it never marks a district boundary. Where a record names a building that cannot be located, the map says so and gives the reason.</p>
-    <p>Text on item pages was read by a machine. It is kept for searching and shown behind a control, apart from anything a person has checked. <a href="{{ '/about/' | relative_url }}">How the archive is made</a>.</p>
+    <p>A pin marks the town, village or building site a record names. Solid square pins mark verified schoolhouse lots; dashed squares mark approximate stand-ins or relocated reuse markers; circles mark towns or communities, never district boundaries. Where a record names a building that cannot be located, the map says so and gives the reason.</p>
+    <p>Text on item pages was read by a machine. It is kept for searching and shown behind a control, apart from anything a person has checked. Read <a href="{{ '/about/' | relative_url }}">how the archive is made</a>, the <a href="https://github.com/{{ site.repository }}/blob/main/research/common-school-handoff/REPORT.md">research report</a>, or the <a href="https://github.com/{{ site.repository }}/tree/main/research/common-school-handoff/exports">December 2026 location discovery exports</a>.</p>
   </section>
 </div>

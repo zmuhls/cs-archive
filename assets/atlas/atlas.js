@@ -236,7 +236,8 @@
       if (p.lat == null) return;
       var m;
       if (p.precision === 'approximate' || p.precision === 'exact') {
-        m = L.marker([p.lat, p.lon], { icon: L.divIcon({ className: 'site-pin', iconSize: [16, 16] }), keyboard: true, title: p.name });
+        var cls = p.precision === 'exact' ? 'site-pin is-exact' : 'site-pin';
+        m = L.marker([p.lat, p.lon], { icon: L.divIcon({ className: cls, iconSize: [16, 16] }), keyboard: true, title: p.name });
       } else {
         m = L.circleMarker([p.lat, p.lon], pinStyle(p, 0, false));
       }
@@ -271,11 +272,12 @@
       visible = visible && $('layer-places').checked;
       if (visible) {
         shown++;
+        if (!map.hasLayer(m)) m.addTo(map);
         if (m.setStyle) m.setStyle(pinStyle(p, count, id === state.place));
         else if (m.getElement()) m.getElement().classList.toggle('is-on', id === state.place);
+        if (m.setZIndexOffset) m.setZIndexOffset(id === state.place ? 1000 : p.precision === 'exact' ? 500 : 200);
         m.unbindTooltip();
         m.bindTooltip('<b>' + esc(p.name) + '</b><span>' + esc(label.precision[p.precision]) + (count ? ', ' + plural(count, 'record') : '') + '</span>', { className: 'place-tip', direction: 'top' });
-        if (!map.hasLayer(m)) m.addTo(map);
         if (id === state.place && m.bringToFront) m.bringToFront();
       } else if (map.hasLayer(m)) map.removeLayer(m);
     });
@@ -288,7 +290,7 @@
         if (firstPlaced) p = places[firstPlaced.id];
       }
       var target = p && p.lat == null && p.within_id ? places[p.within_id] : p;
-      if (target && target.lat != null) map.flyTo([target.lat, target.lon], Math.max(map.getZoom(), target.precision === 'town' ? 10 : 12), { duration: 0.6 });
+      if (target && target.lat != null) map.flyTo([target.lat, target.lon], Math.max(map.getZoom(), target.precision === 'town' ? 10 : target.precision === 'exact' ? 14 : 12), { duration: 0.6 });
       else if (state.county) countyLayer.eachLayer(function (l) { if (l.feature.properties.name === state.county) map.flyToBounds(l.getBounds(), { padding: [30, 30], duration: 0.6 }); });
     }
     return shown;
@@ -496,7 +498,7 @@
       if (p.within_id) html += '<p class="where">The map shows ' + placeButton(p.within_id) + ', where the record places it.</p>';
     } else {
       html += '<p class="where">' + esc(label.help[p.precision]) + '</p>';
-      if (p.note) html += '<p class="why-no-pin">' + esc(p.note) + '</p>';
+      if (p.note) html += '<p class="' + (p.precision === 'exact' ? 'site-note' : 'why-no-pin') + '">' + esc(p.note) + '</p>';
       html += '<p class="where">Pin from: ' + (p.coord_source_url ? '<a href="' + esc(p.coord_source_url) + '" target="_blank" rel="noopener">' + esc(p.coord_source) + '</a>' : esc(p.coord_source)) + ' (' + p.lat.toFixed(4) + ', ' + p.lon.toFixed(4) + ').</p>';
     }
     if (p.children.length) {
@@ -620,7 +622,7 @@
     fillSelect('f-county', 'All counties', D.counties.map(function (c) { return [c.name, c.name + ' (' + c.records + ')']; }));
     fillSelect('f-type', 'Any kind', D.types.map(function (t) { return [t.key, t.label]; }));
     fillSelect('f-collection', 'Any source', D.collections.map(function (c) { return [c.key, c.label]; }));
-    fillSelect('f-precision', 'Any', D.precisions.filter(function (p) { return p.key !== 'exact'; }).map(function (p) { return [p.key, p.label]; }).concat([['county', 'County only']]));
+    fillSelect('f-precision', 'Any', D.precisions.map(function (p) { return [p.key, p.label]; }).concat([['county', 'County only']]));
     $('f-county').addEventListener('change', function () { setState({ county: this.value, place: '' }, true); });
     $('f-type').addEventListener('change', function () { setState({ type: this.value }); });
     $('f-collection').addEventListener('change', function () { setState({ collection: this.value }); });

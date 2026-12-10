@@ -68,12 +68,15 @@ body.embed { margin: 0; }
 .legend li { display: grid; grid-template-columns: 1.4rem 1fr; gap: 0.4rem; align-items: start; margin: 0 0 0.4rem; }
 .legend p { margin: 0; padding: 0.1rem 0.65rem 0.6rem; color: var(--shadow); }
 .pin { display: block; width: 0.8rem; height: 0.8rem; margin: 0.2rem auto 0; }
+.pin-exact { background: var(--forest); border: 2px solid var(--brass); box-shadow: 0 0 0 1px var(--forest); }
 .pin-locality { border-radius: 50%; background: var(--forest); border: 1.5px solid var(--ivory); box-shadow: 0 0 0 1px var(--forest); }
 .pin-town { width: 1rem; height: 1rem; margin-top: 0.1rem; border-radius: 50%; background: rgba(85, 112, 68, 0.2); border: 2px solid var(--moss); }
 .pin-approx { background: var(--ivory); border: 2px dashed var(--flag); }
 .pin-outline { width: 1.1rem; height: 0.75rem; border: 2px dashed #9a7a1c; background: rgba(195, 172, 114, 0.25); }
 .site-pin { width: 16px; height: 16px; background: var(--ivory); border: 2px dashed var(--flag); box-shadow: 0 0 0 1px var(--ivory); }
+.site-pin.is-exact { background: var(--forest); border: 2.5px solid var(--brass); box-shadow: 0 0 0 1px var(--forest), 0 0 0 2.5px var(--ivory); }
 .site-pin.is-on { border-style: solid; background: var(--brass); }
+.site-pin.is-exact.is-on { background: var(--brass); border-color: var(--flag); box-shadow: 0 0 0 1.5px var(--ivory); }
 
 .map-card {
   position: absolute; z-index: 650; left: 0.6rem; right: 0.6rem; bottom: 0.6rem; max-width: 26rem;
@@ -235,6 +238,7 @@ body.embed { margin: 0; }
 .focus-top .to-map { display: none; margin-right: 0.75rem; }
 @media (max-width: 820px) { .focus-top .to-map { display: inline; } }
 .why-no-pin { padding: 0.5rem 0.65rem; background: #fbf1ea; border-left: 3px solid var(--flag); font-size: 0.875rem; }
+.site-note { padding: 0.5rem 0.65rem; background: var(--wash); border-left: 3px solid var(--brass); font-size: 0.875rem; }
 
 .place-group h3 { margin: 1.1rem 0 0.25rem; padding-bottom: 0.2rem; border-bottom: 1px solid var(--shadow); font: 600 0.9375rem var(--sans); color: var(--forest); }
 .place-line { display: flex; justify-content: space-between; gap: 0.75rem; padding: 0.3rem 0; border-bottom: 1px solid var(--rule); }

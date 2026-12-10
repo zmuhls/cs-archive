@@ -66,6 +66,7 @@ small, .small { font-size: 0.875rem; }
   min-height: var(--masthead-h);
   padding: 0 clamp(0.75rem, 3vw, 2rem);
   background: var(--forest); color: var(--ivory);
+  border-bottom: 1px solid rgba(195, 172, 114, 0.35);
 }
 .masthead .site-name {
   flex: none; font-family: var(--serif); font-size: 1.1875rem; font-weight: 600; letter-spacing: 0.005em;
@@ -73,23 +74,30 @@ small, .small { font-size: 0.875rem; }
 }
 .masthead nav { flex: 1; min-width: 0; overflow-x: auto; scrollbar-width: none; }
 .masthead nav::-webkit-scrollbar { display: none; }
-.masthead ul { display: flex; gap: 0.25rem; justify-content: flex-end; list-style: none; margin: 0; padding: 0; }
+.masthead ul { display: flex; gap: 0.25rem; width: max-content; min-width: 100%; justify-content: flex-end; list-style: none; margin: 0; padding: 0; }
 .masthead li { margin: 0; flex: none; }
 .masthead nav a {
   display: block; padding: 0.5rem 0.625rem;
   font: 500 0.9375rem/1.2 var(--sans); color: #e6dfc9; text-decoration: none;
-  border-bottom: 2px solid transparent;
+  border-bottom: 2px solid transparent; white-space: nowrap;
 }
 .masthead nav a:hover { color: #fff; }
 .masthead nav a[aria-current="page"] { color: #fff; border-bottom-color: var(--brass); }
+
+@media (max-width: 960px) {
+  .masthead { gap: 0.75rem; }
+  .masthead .site-name { font-size: 1.0625rem; }
+  .masthead ul { gap: 0.125rem; }
+  .masthead nav a { padding: 0.5rem 0.45rem; font-size: 0.875rem; }
+}
 
 /* On a phone the masthead scrolls away with the page and every link stays visible on two short rows. */
 @media (max-width: 720px) {
   :root { --masthead-h: 0rem; }
   .masthead { position: static; flex-direction: column; align-items: stretch; gap: 0; padding-top: 0.5rem; padding-bottom: 0.25rem; }
   .masthead nav { overflow: visible; }
-  .masthead ul { justify-content: flex-start; flex-wrap: wrap; gap: 0; }
-  .masthead nav a { padding: 0.375rem 0.625rem 0.375rem 0; margin-right: 0.5rem; }
+  .masthead ul { width: auto; min-width: 0; justify-content: flex-start; flex-wrap: wrap; gap: 0; }
+  .masthead nav a { padding: 0.375rem 0.625rem 0.375rem 0; margin-right: 0.5rem; font-size: 0.9375rem; }
 }
 
 /* ------------------------------------------------------------- pages */

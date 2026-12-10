@@ -126,7 +126,7 @@ def generate_markdown(grouped: Dict[str, List[Dict]]) -> str:
         "",
         "# District Consolidation Data by County",
         "",
-        "This collection organizes the District Consolidation tables from NYS Archives by county. Each entry links to the extracted markdown table and includes a thumbnail of the source document.",
+        "This collection organizes the District Consolidation tables from NYS Archives Series B0494 by county. Each entry links to the extracted markdown table and includes a thumbnail of the source document.",
         "",
         "---",
         "",
@@ -168,7 +168,7 @@ def generate_markdown(grouped: Dict[str, List[Dict]]) -> str:
     lines.extend([
         "## Notes",
         "",
-        "- **Source**: District-Consolidation-Data_100-116.pdf from NYS Archives",
+        "- **Source**: District-Consolidation-Data_100-116.pdf from NYS Archives (Series B0494)",
         "- **Extraction**: Tables extracted via multimodal AI (Qwen VL Plus)",
         "- **Regenerate**: Run `python scripts/generate_county_collection.py` to refresh",
         ""

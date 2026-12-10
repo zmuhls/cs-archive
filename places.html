@@ -11,7 +11,7 @@ permalink: /places/
     <p class="lede">{{ page.description }}</p>
   </header>
   <div class="notice">
-    <p><strong>How places are pinned.</strong> {% for p in atlas.precisions %}{% unless p.key == 'exact' %}<em>{{ p.label }}</em>: {{ p.help }} {% endunless %}{% endfor %}No building has a verified site yet.</p>
+    <p><strong>How places are pinned.</strong>{% for p in atlas.precisions %} <em>{{ p.label }}</em>: {{ p.help }}{% endfor %}</p>
     <p>See the same places on <a href="{{ '/map/' | relative_url }}">the map</a>, or read the <a href="{{ '/counties/' | relative_url }}">county accounts</a>.</p>
   </div>
   <ul class="index-nav" aria-label="Counties">

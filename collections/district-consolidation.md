@@ -1,18 +1,20 @@
 ---
-layout: browse
+layout: single
 title: District Consolidation Records
 description: School district consolidation data from 29 New York counties
 permalink: /collections/district-consolidation/
-filter_by: county
 ---
 
-This collection contains school district consolidation tables from NYS Archives Series A4456. The records document the reorganization of rural school districts across New York State, organized by county.
+This collection contains school district consolidation tables from NYS Archives Series B0494. The records document the reorganization of rural school districts across New York State, organized by county.
 
-[View comprehensive collection reference](https://github.com/zmuhls/cs-archive/blob/main/output/collections/district-consolidation-by-county.md){: .btn .btn--info .btn--small}
+<p class="collection-actions">
+  <a class="btn" href="{{ '/collections/district-consolidation-by-county/' | relative_url }}">Browse tables by county</a>
+  <a class="btn quiet" href="{{ '/map/' | relative_url }}#collection=ledger">See checked entries on the map</a>
+</p>
 
 ## Overview
 
-- **Source:** NYS Archives Series A4456
+- **Source:** NYS Archives Series B0494
 - **Coverage:** 29 New York counties
 - **Document Type:** Tabular records and administrative data
 - **Pages:** 116 total
@@ -36,12 +38,19 @@ Select a county below to view its consolidation records, or use the [county brow
 {% for group in county_artifacts %}
 <div class="county-item">
   <strong>{{ group.name }}</strong>
-  <span class="count">{{ group.items.size }} items</span>
+  <span class="count">{{ group.items.size }} {% if group.items.size == 1 %}item{% else %}items{% endif %}</span>
 </div>
 {% endfor %}
 </div>
 
 <style>
+.collection-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0 1.5rem;
+}
+
 .county-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
@@ -51,16 +60,18 @@ Select a county below to view its consolidation records, or use the [county brow
 
 .county-item {
   padding: 0.75rem;
-  background: #f8f8f8;
-  border: 1px solid #e1e1e1;
-  border-radius: 4px;
+  background: var(--ivory);
+  border: 1px solid var(--rule);
+  border-radius: 3px;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  font: 0.9375rem/1.3 var(--sans);
 }
 
 .county-item .count {
-  font-size: 0.8rem;
-  color: #666;
+  font-size: 0.8125rem;
+  color: var(--shadow);
+  font-variant-numeric: tabular-nums;
 }
 </style>
