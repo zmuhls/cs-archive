@@ -1,13 +1,16 @@
 item,as_written,place,county,level,role,note
-AG005,Albany (publisher),Albany,Albany,locality,place of publication,
-AG005,Utica (event),Utica,Oneida,locality,place of the event named on the item,
+AG005,"Potsdam (Northern District, Oct. 6–7, 1927)",Potsdam,St. Lawrence,locality,meeting place,"Checked against IMG_0654.jpeg: 1927 NYSTA District Officers and Meetings booklet (machine label misidentified item as an 1855 Utica/Albany pamphlet)."
+AG005,"Syracuse (Central District, Oct. 27–28, 1927)",Syracuse,Onondaga,locality,meeting place,"Checked against IMG_0654.jpeg: 1927 NYSTA District Officers and Meetings booklet."
+AG005,"Troy (Eastern District, Oct. 27–28, 1927)",Troy,Rensselaer,locality,meeting place,"Checked against IMG_0654.jpeg: 1927 NYSTA District Officers and Meetings booklet."
+AG005,"Rochester (Central Western District, Nov. 3–4, 1927)",Rochester,Monroe,locality,meeting place,"Checked against IMG_0654.jpeg: 1927 NYSTA District Officers and Meetings booklet."
 AG010,"Troy, New York (printed on title)",Troy,Rensselaer,locality,place of publication,
 CG0002,"Thousand Islands, N.Y.",jefferson-thousand-islands,,unresolved,meeting place,
 CG0004,"Saratoga, New York",Saratoga Springs,Saratoga,locality,meeting place,
 CG0007,New York City,New York,New York,locality,place printed on or assigned to the item,
 CG0008,Brooklyn,Brooklyn,Kings,locality,place printed on or assigned to the item,
 CG0010,New York City,New York,New York,locality,place printed on or assigned to the item,
-CG0011,City of Johannesburg,unplaced-johannesburg,,unresolved,place printed on or assigned to the item,
+CG0011,"Union Free School District #14 (Draper School), Town of Rotterdam, Schenectady County, N.Y.",Rotterdam,Schenectady,town,area mapped,"Checked against IMG_3847.jpeg (NYSA Series A3247-87); machine label misread the blueprint as City of Johannesburg."
+CG0011,City of Schenectady,Schenectady,Schenectady,locality,adjacent city shown on map,"Printed on the blueprint (IMG_3847.jpeg) adjoining Union Free School District #14."
 CG0012,"Wellesville, New York",Wellsville,Allegany,locality,place printed on or assigned to the item,Spelled Wellesville on the label.
 S0001,New York City,New York,New York,locality,place printed on or assigned to the item,
 S0020,Saratoga Springs,Saratoga Springs,Saratoga,locality,meeting place,
@@ -33,7 +36,8 @@ S0044,"Buffalo, New York",Buffalo,Erie,locality,place printed on or assigned to 
 S0044-010,"Cliff Haven, New York",Cliff Haven,Clinton,locality,meeting place,
 S0044_004,"Saratoga, New York",Saratoga Springs,Saratoga,locality,meeting place,
 S0044_3,"Buffalo, New York",Buffalo,Erie,locality,place printed on or assigned to the item,
-S0046-18,"Fort William Henry Hotel, Fort Edward, N.Y.",warren-fort-william-henry-hotel,,unresolved,meeting place,
+S0046-18,"Fort William Henry Hotel, Lake George, N.Y.",Lake George,Warren,locality,meeting place,"Checked against IMG_0726.jpeg: 38th Annual Meeting of NYSTA, July 5–7, 1883."
+S0046-18,"Fort Edward, N.Y.",Fort Edward,Washington,locality,place of publication,"Checked against IMG_0726.jpeg: printed by Advertiser Steam Job Printing House, Fort Edward, 1883."
 S0046-19,"Baldwin Street, Elmira, N.Y.",Elmira,Chemung,locality,meeting place,The label names Baldwin Street; the building is not placed.
 S0047-002,Elizabethtown,Elizabethtown,Essex,locality,meeting place,
 S0048,Elizabethtown,Elizabethtown,Essex,locality,meeting place,
@@ -48,17 +52,24 @@ S0061,"Munsey Park, New York",Munsey Park,Nassau,locality,area mapped,
 S0062,"North Hempstead, New York",North Hempstead,Nassau,town,area mapped,
 S0063-001,"Manhasset, Nassau County, NY",Manhasset,Nassau,locality,area mapped,
 S0065,"Chenango County, NY",,Chenango,county,place printed on or assigned to the item,
-S0065-002,"Brome County, Quebec",unplaced-brome-county,,unresolved,place printed on or assigned to the item,
-S0065-0065,"Allegheny County, Pennsylvania",unplaced-allegheny-label,,unresolved,place printed on or assigned to the item,
-S0065-7,"Allegany County, Weisfield",,Allegany,county,place printed on or assigned to the item,"""Weisfield"" on the label has not been identified."
-S0065_003,"Harperville, W.V.",unplaced-harperville,,unresolved,place printed on or assigned to the item,
-S0065_004,Coulerville and Atton School District,unplaced-coulerville-atton,,unresolved,place printed on or assigned to the item,
+S0065-002,"Deposit, N.Y.",Deposit,Broome,locality,place of designation,"Checked against IMG_3855.jpeg: District Superintendent Kasson E. Beilby (First Supervisory District of Broome County) signed the designation at Deposit, N.Y."
+S0065-002,"Joint Union Free School District No. 4, Town of Colesville",Colesville,Broome,town,district territory,"Checked against IMG_3855.jpeg; machine label misread Broome County as Brome County, Quebec."
+S0065-002,"Joint Union Free School District No. 4, Town of Afton",Afton,Chenango,town,district territory,"Checked against IMG_3855.jpeg; machine OCR misread Afton as Apton."
+S0065-002,"Harpursville, N.Y. (June 1, 1915 meeting referenced)",Harpursville,Broome,locality,meeting place,"Joint UFSD No. 4 special meeting referenced in IMG_3855.jpeg (documented in S0065_003 and S0065_004)."
+S0065-0065,"School District No. 1, Town of Wellsville, Allegany County",Wellsville,Allegany,town,district territory,"Checked against IMG_3861.jpeg (NYSA Series B0554-82, Box 13, Folder 51); machine label misread Allegany County, N.Y. as Allegheny County, Pennsylvania."
+S0065-7,"Union Free School District No. 1, Town of Wellsville, Allegany County, N.Y.",Wellsville,Allegany,town,district territory,"Checked against IMG_3860.jpeg (NYSA Series B0554-82, Box 13, Folder 51); machine label misread Wellsville as Weisfield."
+S0065_003,"Harpursville, N.Y.",Harpursville,Broome,locality,meeting place,"Checked against IMG_3856.jpeg: June 1, 1915 special school meeting; machine label misread Harpursville as Harperville, W.V."
+S0065_003,"Town of Colesville (District No. 4)",Colesville,Broome,town,district territory,"Checked against IMG_3856.jpeg."
+S0065_003,"Town of Afton (District No. 4)",Afton,Chenango,town,district territory,"Checked against IMG_3856.jpeg; machine OCR misread Afton as Artone."
+S0065_004,"Harpursville, N.Y. (June 1, 1915 meeting, p. 2)",Harpursville,Broome,locality,meeting place,"Checked against IMG_3857.jpeg: page 2 of the June 1, 1915 Board of Education election minutes."
+S0065_004,"Joint District No. 4, Town of Colesville",Colesville,Broome,town,district territory,"Checked against IMG_3857.jpeg; machine label misread Colesville and Afton as Coulerville and Atton."
+S0065_004,"Joint District No. 4, Town of Afton",Afton,Chenango,town,district territory,"Checked against IMG_3857.jpeg; machine label misread Colesville and Afton as Coulerville and Atton."
 S0065_06,"Allegany County, New York",,Allegany,county,place printed on or assigned to the item,
 S0065_14,"Allegany County, New York",,Allegany,county,place printed on or assigned to the item,
-S0065_9,"Allegheny County, Pennsylvania",unplaced-allegheny-label,,unresolved,place printed on or assigned to the item,
+S0065_9,"School District No. 1, Town of Wellsville, County of Allegany",Wellsville,Allegany,town,district territory,"Checked against IMG_3862.jpeg (NYSA Series B0554-82, Box 13, Folder 51); machine label misread Allegany County, N.Y. as Allegheny County, Pennsylvania."
 S0066-002,"Albany, New York",Albany,Albany,locality,place printed on or assigned to the item,
-S0066-04,"Allegany County, Maryland",unplaced-allegheny-label,,unresolved,place printed on or assigned to the item,
-S0066_001,Hagerty County,unplaced-hagerty-county,,unresolved,place printed on or assigned to the item,
+S0066-04,"School District #1, Town of Scio, County of Allegany",Scio,Allegany,town,district territory,"Checked against IMG_3871.jpeg (NYSA Series B0554-82, Box 13, Folder 50); machine label misread Allegany County, N.Y. as Allegany County, Maryland."
+S0066_001,"District No. 1, Town of Scio, Allegany County",Scio,Allegany,town,district territory,"Checked against IMG_3868.jpeg (NYSA Series B0554-82, Box 13, Folder 50); machine label misread Allegany County as Hagerty County."
 S0066_3,"Allegany County, New York",,Allegany,county,place printed on or assigned to the item,
 S0067,"Albany, New York",Albany,Albany,locality,place printed on or assigned to the item,
 S0067-002,Albany County,,Albany,county,place printed on or assigned to the item,
@@ -72,4 +83,4 @@ s0026,"Glens Falls, N.Y.",Glens Falls,Warren,locality,place printed on or assign
 s0032-003,"Albany, New York",Albany,Albany,locality,place printed on or assigned to the item,
 s0056-002,"Rochester, New York",Rochester,Monroe,locality,place printed on or assigned to the item,
 s0065-10,"Allegany County, New York",,Allegany,county,place printed on or assigned to the item,
-s0066-5,"Allegheny County, Box 13, Folder 50",unplaced-allegheny-label,,unresolved,place printed on or assigned to the item,
+s0066-5,"School District #1, Town of Scio, Allegany County",Scio,Allegany,town,district territory,"Checked against IMG_3872.jpeg (NYSA Series B0554-82, Box 13, Folder 50); machine label misread Allegany County as Allegheny County and District #1 as #2."

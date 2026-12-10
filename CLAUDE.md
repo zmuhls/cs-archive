@@ -293,7 +293,7 @@ OMEKA runs in Docker with MySQL backend:
 cd /tmp && docker-compose -f docker-compose.yml up -d
 
 # Access OMEKA at http://localhost:8001
-# Admin login: admin / omeka123456
+# Admin login: configured during local Docker setup (store credentials in local .env, never in git)
 
 # Stop services
 docker-compose down
@@ -374,8 +374,8 @@ Geographic data extracted to `output/locations/` for spatial visualization:
 
 The site map no longer reads these files. Its sources are the tables in `atlas/data/` (see
 `atlas/README.md`), which carry every place a record names, the level it can be pinned at
-(approximate site, city/village/hamlet, town, or named but not placed) and where each coordinate
-comes from. `dev/leaflet/archive-map.html` is the earlier prototype.
+(verified exact site, approximate site, city/village/hamlet, town, or named but not placed) and
+where each coordinate comes from. `dev/leaflet/archive-map.html` is the earlier prototype.
 
 ---
 
@@ -384,13 +384,7 @@ comes from. `dev/leaflet/archive-map.html` is the earlier prototype.
 ### In Progress
 <!-- Move items here when actively working on them -->
 
-#### Unified map and site shell, release 1 (branch `site/unified-atlas`, not yet merged)
-
-- One map at `/map/` replaces the old map page and the separate handoff atlas; same component on the homepage and at `/map/embed/`.
-- Place and record index in `atlas/data/`, built by `pipeline/scripts/build_atlas_index.py`: 268 records, 260 places (3 approximate sites, 93 cities/villages/hamlets, 151 towns, 13 named but not placed).
-- Own layouts and stylesheet in place of the Minimal Mistakes remote theme.
-- Item pages lead with the photograph, description and places; machine text is folded and flagged.
-- Awaiting review on real mobile Safari before merge.
+- Pre-deployment QA and GitHub Pages push for the unified atlas, December 2026 archival reconciliation, and site styling refresh on `main`.
 
 ### Backlog
 
@@ -414,20 +408,31 @@ comes from. `dev/leaflet/archive-map.html` is the earlier prototype.
 
 - Evaluate and deprecate/merge the legacy `docs/` Jekyll copy in favor of root build (Actions-driven). [Partially done: marked legacy, added README/notice]
 - Commit `_artifacts/` directory to git (currently untracked, causing 404s on live site).
-- Fix collection page image URLs to use `media.githubusercontent.com` instead of `raw.githubusercontent.com`. [Done on branch `site/unified-atlas`: `_layouts/single.html` rewrites the paths at build time]
+- Fix collection page image URLs to use `media.githubusercontent.com` instead of `raw.githubusercontent.com`. [Done: `_layouts/single.html` rewrites the paths at build time]
 
 #### Map and records, release 2
 
 - Import the rest of the B0494 register entries (only the 61 scan-verified cases are records now; the other pages are indexed by county).
 - Add NYSTA membership rolls and the district notecards as place mentions, in batches that can be audited.
-- Confirm building sites so the first `exact` pins can be placed (Wheatland No. 10, Greene, Clarkson District 4). Open questions are in `atlas/data/leads.csv`.
-- Read item pages against their photographs and fill the reviewed-transcript slot, starting with the 64 flagged items.
+- Confirm additional building sites beyond the first two `exact` pins (Lenox District No. 4 Schoolhouse and Clarkson Academy): Wheatland No. 10, Greene, Clarkson District 4, Guilderland District 7 (original 1879 lot), and 33 open questions in `atlas/data/leads.csv`.
+- Read remaining item pages against their photographs and fill the reviewed-transcript slot (13 items checked against photographs on 2026-12-09; 61 auto-flagged repetition items remain).
 - South Kortright and the notecard collection pages hold two machine readings of every page; pick or merge.
-- `collections/district-consolidation-by-county.md` cites series A4456 in its description; the scans are B0494. Confirm and correct.
 
 ---
 
 ### Done
+
+#### 2026-12-09 — Archival Reconciliation, Verified Exact Sites & Site Refresh
+
+- Merged PR #2 (unified atlas, place index, custom site shell) and PR #3 (historical school inventory and Monroe/Warren location research export) locally on `main`.
+- Synced `origin/main` commit `855986f` (`Williams v. Larkin`, 1846) into `atlas/data/county-accounts.json` and enriched Monroe and Warren accounts with verified Dec. 6–7 primary findings (Wheatland School Papers vol. 22 pp. 342–345, 409–413, 415–417; Hillview Library reuse marker, Caldwell, Hague, Stony Creek #4, Upper Warrensburgh).
+- Folded all 17 PR #3 Monroe and Warren location leads into `atlas/data/records-2026-12.json` and added `war-diamond-library` (approximate reuse marker) to `atlas/data/places.csv`.
+- Added the archive's first two verified `exact` building sites (`madison-lenox4-schoolhouse`, NRIS #96000135; `monroe-clarkson-academy-site`, Town of Clarkson survey & NYS Historic Marker #508) plus `albany-guilderland7-schoolhouse` (unresolved 1879 original site kept distinct from its 1905 relocation to 131 Maple Ave).
+- Resolved all 7 OCR-garbled unplaced labels via direct photographic inspection (`CG0011`, `S0046-18`, `S0065-002`/`S0065_003`/`S0065_004`, `S0065-7`/`S0065-0065`/`S0065_9`, `S0066_001`/`S0066-04`/`s0066-5`), added 3 verified archival records and the 1883 Lake George + four 1927 NYSTA zone meetings (`AG005`), and updated `item-flags.csv` for `AG001` and `AG005`.
+- Folded 4 earlier `Master.xlsx` geolocation candidates, 3 NYSA Series A3247-87 Nassau map leads, and the Guilderland #7 relocation lead into `atlas/data/leads.csv`.
+- Rebuilt `_data/atlas.json` and `assets/atlas/geo.js`: 294 records, 282 places (2 exact, 4 approximate, 106 locality, 163 town, 7 unresolved), 62 county accounts (215 sources), 71 of 313 items linked to places, 74 flagged items, 33 open leads.
+- Polished masthead/timeline styling, enabled exact-site pins in map/places/home UI, and fixed `Series A4456` → `Series B0494` and legacy Minimal Mistakes classes on collection pages.
+- Removed hardcoded local Omeka password from `CLAUDE.md`.
 
 #### 2026-01-27 — District Consolidation Comprehensive Fix
 

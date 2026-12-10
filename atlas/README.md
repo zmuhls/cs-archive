@@ -21,8 +21,8 @@ wherever the place is named.
 
 | Level | Meaning | Where the coordinate comes from |
 | --- | --- | --- |
-| `exact` | A building or lot whose site has been confirmed. None yet. | A survey, deed or map reading recorded in `places.csv` |
-| `approximate` | A building placed near its likely site, not confirmed. | A coordinate and source recorded in `places.csv` |
+| `exact` | A building or lot confirmed unmoved on its original site (currently 2: Lenox District No. 4 Schoolhouse and Clarkson Academy). | A National Register listing, architectural survey, deed or verified marker recorded in `places.csv` |
+| `approximate` | A modern stand-in (road intersection proxy or relocated reuse marker such as Hillview Library), not a confirmed original lot. | A coordinate and source recorded in `places.csv` |
 | `locality` | A city, village, hamlet or neighborhood a record names. | USGS Geographic Names Information System, or a Census place or city |
 | `town` | A town a record names. The point marks the town, not a district boundary. | Census 2024 gazetteer, internal point of the town |
 | `unresolved` | A name that cannot be pinned, with the reason. Listed and searchable, never drawn. | None |
@@ -35,7 +35,7 @@ and the county a register files a district under is not evidence of where its bo
 
 | File | One row is | Key columns |
 | --- | --- | --- |
-| `places.csv` | A place that the gazetteers cannot supply: an approximate site, or a name that cannot be pinned | `id, name, county, precision, lat, lon, within, coord_source, coord_source_url, note` |
+| `places.csv` | A place that the gazetteers cannot supply: a verified `exact` building site, an `approximate` proxy or reuse marker, or an `unresolved` name | `id, name, county, precision, lat, lon, within, coord_source, coord_source_url, note` |
 | `mentions.csv` | A place named by a record | `record_id, as_written, place, county, level, role` |
 | `mentions-accounts.csv` | A place named in a county account | `account, as_written, place, county, level, role` |
 | `item-places.csv` | A place named on an archive item | `item, as_written, place, county, level, role, note` |
@@ -43,7 +43,7 @@ and the county a register files a district under is not evidence of where its bo
 | `record-types.csv` | The kinds of event a record documents, where the default is wrong | `record_id, types, note` |
 | `item-flags.csv` | A known problem with an item page | `item, flag, note` |
 | `leads.csv` | An open question about a place, with where to look | `id, place, county, level, kind, question, source_label, source_url` |
-| `records-2026-12.json` | Records added from the December 2026 research on Monroe and Chenango counties | |
+| `records-2026-12.json` | Records added from December 2026 research and photo reconciliation (Monroe, Warren, Chenango, Madison, Albany, Broome, and Allegany counties) | |
 | `context.json` | Records carried over from the November 2026 handoff atlas | |
 | `county-accounts.json` | The written account for each county, with its numbered sources | |
 | `B0494_county_page_index.csv` | Which counties each page of the B0494 register covers | |
@@ -82,8 +82,17 @@ date keeps both and is drawn hatched on the date strip.
 
 - Coordinates for towns and localities come from the federal gazetteers in `atlas/gazetteer/`. Each
   place records the entry it used.
+- Two building sites carry `exact` precision after verification against official National Register /
+  municipal survey records: Lenox District No. 4 Schoolhouse in Clockville / Town of Lincoln (NRIS
+  `#96000135`) and the 1853 brick Clarkson Academy (Town of Clarkson survey & NYS Historic Marker
+  `#508`). Four `approximate` sites mark either road-junction proxies (Kinderhook District 6,
+  Davenport District 14, Gregorytown District 4) or a relocated reuse site (Hillview Library in
+  Diamond Point, moved c. 1899–1903, not the original schoolhouse parcel).
 - The sixty-one B0494 entries were compared with the scan before this dataset was built.
-- Item descriptions, titles, kinds and decades were assigned by a model from the photograph and
-  have not been checked. Item text is machine-read. Flags in `item-flags.csv` come from a reading
-  against the photograph; flags marked "found automatically" come from a repetition check.
+- Item descriptions, titles, kinds and decades were originally assigned by a model from the
+  photograph and most have not yet been checked. As of December 9, 2026, 13 items (`AG001`, `AG005`,
+  `CG0011`, `S0046-18`, `S0065-002`, `S0065_003`, `S0065_004`, `S0065-7`, `S0065-0065`, `S0065_9`,
+  `S0066_001`, `S0066-04`, and `s0066-5`) have been verified directly against their archival
+  photographs, resolving all 7 OCR-garbled unplaced labels and recording verified notes in
+  `item-flags.csv`. Flags marked "found automatically" come from a repetition check.
 - A link to a scan held by another repository is a pointer, not permission to republish it.

@@ -1,7 +1,7 @@
 year,as_written,place,county,level,note,items,certainty
-1855,Utica,Utica,Oneida,locality,"Address before the association. The item label gives August 2, 1855; an earlier machine-built map dated the same photograph 1927, and the machine text attached to the item is a 1927 list.",AG005,uncertain
 1881,Saratoga,Saratoga Springs,Saratoga,locality,Annual meeting,CG0004 S0044_004,
 1882,Yonkers,Yonkers,Westchester,locality,Annual meeting,CG0004,
+1883,"Fort William Henry Hotel, Lake George",Lake George,Warren,locality,"38th Annual Meeting, July 5–7, 1883, held in the parlors of the Fort William Henry Hotel at Lake George (proceedings printed at Fort Edward, N.Y.). Verified against IMG_0726.jpeg.",S0046-18,
 1884,"Baldwin Street, Elmira",Elmira,Chemung,locality,Annual meeting. The item names Baldwin Street; the building is not placed.,S0046-19,
 1887,Elizabethtown,Elizabethtown,Essex,locality,Annual meeting,S0047-002 S0048,
 1888,Watkins,Watkins Glen,Schuyler,locality,Annual meeting. The village was then called Watkins.,S0048-10,
@@ -20,3 +20,7 @@ year,as_written,place,county,level,note,items,certainty
 1905,Syracuse,Syracuse,Onondaga,locality,Annual meeting,S0054 S0045,
 1906,Syracuse,Syracuse,Onondaga,locality,Annual meeting,S0054 S0045,
 1911,New York City,New York,New York,locality,Annual meeting,S0021-003 S0021_002 S0023,
+1927,Potsdam,Potsdam,St. Lawrence,locality,"Northern District zone meeting (Franklin and St. Lawrence counties), October 6–7, 1927. Verified against IMG_0654.jpeg.",AG005,
+1927,Syracuse,Syracuse,Onondaga,locality,"Central District zone meeting, October 27–28, 1927. Verified against IMG_0654.jpeg.",AG005,
+1927,Troy,Troy,Rensselaer,locality,"Eastern District zone meeting, October 27–28, 1927. Verified against IMG_0654.jpeg.",AG005,
+1927,Rochester,Rochester,Monroe,locality,"Central Western District zone meeting, November 3–4, 1927. Verified against IMG_0654.jpeg.",AG005,

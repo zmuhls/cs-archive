@@ -57,11 +57,15 @@ Livingston,Caledonia,Caledonia,Livingston,town,named in county account
 Madison,Bouckville,Bouckville,Madison,locality,named in county account
 Madison,Madison Center,Madison Center,Madison,locality,named in county account
 Madison,Madison village,Madison,Madison,locality,named in county account
+Monroe,Belcoda,Belcoda,Monroe,locality,named in county account
+Monroe,Chili,Chili,Monroe,town,named in county account
 Monroe,Clarkson,Clarkson,Monroe,town,named in county account
+Monroe,Clarkson Academy,monroe-clarkson-academy-site,,site,verified school building named in county account
 Monroe,District No. 10 (North Road),monroe-wheatland10-schoolhouse,,unresolved,schoolhouse named in county account
 Monroe,Garbutt,Garbutt,Monroe,locality,named in county account
 Monroe,Hamlin,Hamlin,Monroe,town,named in county account
 Monroe,Kendall,Kendall,Orleans,town,named in county account (district crossed the county line)
+Monroe,Le Roy,Le Roy,Genesee,town,named in county account (joint district crossed the county line)
 Monroe,Scottsville,Scottsville,Monroe,locality,named in county account
 Monroe,Wheatland,Wheatland,Monroe,town,named in county account
 Montgomery,Fonda,Fonda,Montgomery,locality,named in county account
@@ -137,7 +141,13 @@ Ulster,New Paltz,New Paltz,Ulster,town,named in county account
 Ulster,Plattekill,Plattekill,Ulster,town,named in county account
 Ulster,Rochester,Rochester,Ulster,town,named in county account
 Ulster,Shawangunk,Shawangunk,Ulster,town,named in county account
+Warren,Caldwell (now Lake George),Lake George,Warren,town,named in county account
+Warren,Diamond Point,Diamond Point,Warren,locality,named in county account
+Warren,Graphite,Graphite,Warren,locality,named in county account
 Warren,Hague,Hague,Warren,town,named in county account
+Warren,Hillview Library (Diamond Point),war-diamond-library,,site,relocated schoolhouse reuse site named in county account
+Warren,Stony Creek,Stony Creek,Warren,town,named in county account
+Warren,Upper Warrensburgh,Warrensburg,Warren,locality,named in county account
 Washington,Cambridge,Cambridge,Washington,locality,named in county account
 Washington,Kingsbury,Kingsbury,Washington,town,named in county account
 Washington,Putnam,Putnam,Washington,town,named in county account

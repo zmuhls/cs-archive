@@ -10,15 +10,16 @@
     "event_end": 1844,
     "event_label": "1843 or 1844: the same history gives both",
     "certainty": "disputed",
-    "summary": "George E. Slocum’s history dates the division of District No. 10 (North Road) to 1843 on pages 102–103. On page 55 he places it two years after the 1842 Scottsville school, which implies 1844. Both passages agree that the western part went to the Garbutt district and the eastern part to Scottsville District No. 1. The 1844 state digest says that where trustees did not consent, a district stayed unchanged until three months after written notice. An order made late in 1843 could therefore have taken effect in 1844, but no order, consent or notice for No. 10 has been found.",
+    "summary": "George E. Slocum’s history dates the division of District No. 10 (North Road) to 1843 on pages 102–103. On page 55 he places it two years after the 1842 Scottsville school, which implies 1844. Both passages agree that the western part went to the Garbutt district and the eastern part to Scottsville District No. 1. The 1844 state digest says that where trustees did not consent, a district stayed unchanged until three months after written notice. An order made late in 1843 could therefore have taken effect in 1844, and Williams v. Larkin (1846) shows two transfers ordered together could take effect at different times, but no order, consent or notice for No. 10 has been found.",
     "source_url": "https://www.libraryweb.org/~digitized/books/Wheatland_Monroe_County_NY_a_Brief_Sketch.pdf#page=103",
     "source_locator": "Slocum, Wheatland: A Brief Sketch of Its History, pp. 102–103",
     "extra_sources": [
       {"url": "https://www.libraryweb.org/~digitized/books/Wheatland_Monroe_County_NY_a_Brief_Sketch.pdf#page=56", "label": "Slocum, p. 55: the relative chronology that implies 1844"},
       {"url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Books_from_the_Library_of_Congress_%28IA_digestofcommonsc00rand%29.pdf#page=100", "label": "Randall, Digest of the Common School System (1844), PDF pp. 98–101: consent and notice rule"},
-      {"url": "https://www.libraryweb.org/~digitized/Wheatland/Records/Wheatland_records_vol._22_school_papers_1835-1844.pdf#page=289", "label": "Wheatland School Papers, vol. 22: 1843 and 1844 sections, not yet searched for the order"}
+      {"url": "https://hallapproved.com/ny/cases/supreme-court/1846/5620293/", "label": "Williams v. Larkin (N.Y. Sup. Ct. 1846), 3 Denio 114, 116: comparable transfer-timing case"},
+      {"url": "https://www.libraryweb.org/~digitized/Wheatland/Records/Wheatland_records_vol._22_school_papers_1835-1844.pdf#page=289", "label": "Wheatland School Papers, vol. 22: 1843 and 1844 sections (division order still unlocated)"}
     ],
-    "review": "Both dates come from one later local history. The contemporary order has not been located.",
+    "review": "Both dates come from one later local history. The contemporary division order has not been located.",
     "places": [
       {"place": "Wheatland", "county": "Monroe", "level": "town", "as_written": "Wheatland District No. 10 (North Road)", "role": "district territory"},
       {"place": "Garbutt", "county": "Monroe", "level": "locality", "as_written": "the Garbutt district", "role": "district that received the western part"},
@@ -98,7 +99,7 @@
     "record_start": 1834,
     "record_end": 1884,
     "record_label": "Volumes span 1834–1884",
-    "summary": "The Rochester Public Library hosts the Wheatland Historical Association’s town records. School Papers vol. 22 has an 1843 section (PDF pp. 290–356) and an 1844 section (pp. 358–419). Look there for the recorded order, trustee consent or proof of service for District No. 10. The supervisors’ book for 1834–1860 and the 1842–1843 town audits are parallel checks. The District No. 1 attendance register for 1850–1854 is a later operating record and cannot date the split.",
+    "summary": "The Rochester Public Library hosts the Wheatland Historical Association’s town records. School Papers vol. 22 has an 1843 section (PDF pp. 290–356) and an 1844 section (pp. 358–419): pp. 342–345, 409–413, and 415–417 have been read for joint District 10, the Dec. 1844 Skinner transfer, and joint District 9, while the District No. 10 division order, trustee consent or proof of service remains to be located. The supervisors’ book for 1834–1860 and the 1842–1843 town audits are parallel checks. The District No. 1 attendance register for 1850–1854 is a later operating record and cannot date the split.",
     "source_url": "https://roccitylibrary.org/digital-collections/wheatland-historical-association-digital-collections/",
     "source_locator": "Wheatland Historical Association Digital Collections, official records",
     "extra_sources": [
@@ -106,9 +107,213 @@
       {"url": "https://www.libraryweb.org/~digitized/Wheatland/Records/Wheatland_records_vol._4_town_audits.pdf#page=1", "label": "Town Audits, vol. 4: 1842 accounts and February 1843 audit"},
       {"url": "https://www.libraryweb.org/~digitized/Wheatland/Records/Wheatland_records_vol._24_school_papers_1860-1884.pdf", "label": "School Papers, vol. 24 (1860–1884)"}
     ],
-    "review": "Catalog checked. The volumes have not been read page by page.",
+    "review": "Catalog checked; vol. 22 pp. 342–345, 409–413, and 415–417 read, remaining pages still open.",
     "places": [
       {"place": "Wheatland", "county": "Monroe", "level": "town", "as_written": "Wheatland", "role": "town whose records these are"}
+    ]
+  },
+  {
+    "id": "monroe-wheatland10-1843-report",
+    "title": "Wheatland and Chili District No. 10 trustees’ report locates schoolhouse in Wheatland",
+    "kind": "Trustees’ report",
+    "types": ["local", "schoolhouse"],
+    "collection": "outside",
+    "county": "Monroe",
+    "event_start": 1843,
+    "event_end": 1843,
+    "event_label": "January 1, 1843 (report dated); February 21, 1843 (clerk filing endorsement)",
+    "summary": "Wheatland School Papers vol. 22 (PDF pp. 342–345) preserve the joint Wheatland and Chili District No. 10 trustees’ report dated January 1, 1843 and endorsed as filed February 21, 1843. The trustees report 17 children taught—13 from Wheatland and 4 from Chili—and locate the schoolhouse in Wheatland (on North Road according to Slocum). The report proves District No. 10 crossed into Chili, but it does not date the district’s later division or establish the schoolhouse parcel.",
+    "source_url": "https://www.libraryweb.org/~digitized/Wheatland/Records/Wheatland_records_vol._22_school_papers_1835-1844.pdf#page=342",
+    "source_locator": "Wheatland School Papers, vol. 22, PDF pp. 342–345 (report, signature and filing endorsement)",
+    "extra_sources": [
+      {"url": "https://www.libraryweb.org/~digitized/books/Wheatland_Monroe_County_NY_a_Brief_Sketch.pdf#page=56", "label": "Slocum, Wheatland: A Brief Sketch of Its History, p. 55 (North Road reference)"}
+    ],
+    "review": "Contemporary manuscript report read on digitized volume pages; parcel location and division date remain open.",
+    "places": [
+      {"place": "Wheatland", "county": "Monroe", "level": "town", "as_written": "Wheatland", "role": "joint district territory and town of schoolhouse"},
+      {"place": "Chili", "county": "Monroe", "level": "town", "as_written": "Chili", "role": "joint district territory"},
+      {"place": "monroe-wheatland10-schoolhouse", "level": "unresolved", "as_written": "Wheatland and Chili District 10 schoolhouse", "role": "schoolhouse"}
+    ]
+  },
+  {
+    "id": "monroe-wheatland9-1844-report",
+    "title": "Wheatland and Le Roy District No. 9 trustees’ report",
+    "kind": "Trustees’ report",
+    "types": ["local", "schoolhouse"],
+    "collection": "outside",
+    "county": "Monroe",
+    "also_counties": ["Genesee"],
+    "event_start": 1844,
+    "event_end": 1844,
+    "event_label": "January 1, 1844",
+    "summary": "Trustees of joint District No. 9 of Wheatland (Monroe County) and Le Roy (Genesee County) filed a report dated January 1, 1844 placing the district schoolhouse on the Wheatland side. The parcel is unknown; names and lot references in the report can be checked against Wheatland and Le Roy tax rolls without assuming continuity with a later District 9 building.",
+    "source_url": "https://www.libraryweb.org/~digitized/Wheatland/Records/Wheatland_records_vol._22_school_papers_1835-1844.pdf#page=415",
+    "source_locator": "Wheatland School Papers, vol. 22, PDF pp. 415–417 (report, signature and cover)",
+    "extra_sources": [
+      {"url": "https://roccitylibrary.org/digital-collections/wheatland-historical-association-digital-collections/", "label": "Wheatland Historical Association Digital Collections"}
+    ],
+    "review": "Contemporary manuscript report read on digitized volume pages; schoolhouse parcel not established.",
+    "places": [
+      {"place": "Wheatland", "county": "Monroe", "level": "town", "as_written": "Wheatland (schoolhouse side)", "role": "joint district territory and town of schoolhouse"},
+      {"place": "Le Roy", "county": "Genesee", "level": "town", "as_written": "Le Roy", "role": "joint district territory"}
+    ]
+  },
+  {
+    "id": "monroe-wheatland-skinner-1844-transfer",
+    "title": "Almond Skinner farm transferred between Wheatland Districts 5 and 7",
+    "kind": "District boundary alteration",
+    "types": ["order", "organization"],
+    "stages": [
+      {"date": "1844-12-16", "type": "organization", "label": "Districts 5 and 7 consents"},
+      {"date": "1844-12-23", "type": "order", "label": "town superintendent alteration order signed"}
+    ],
+    "collection": "outside",
+    "county": "Monroe",
+    "event_start": 1844,
+    "event_end": 1844,
+    "event_label": "December 16, 1844 (consents); December 23, 1844 (alteration order)",
+    "summary": "Wheatland School Papers vol. 22 (PDF pp. 409–413) preserve two consents from Districts 5 and 7 dated December 16, 1844 and the town superintendent’s signed alteration order dated December 23, 1844 making the Almond Skinner farm’s east line the new common boundary of Districts 5 and 7. This is a parcel transfer rather than a schoolhouse site, and a separate same-town illustration of distinct consent and order dates that does not date the District No. 10 split.",
+    "source_url": "https://www.libraryweb.org/~digitized/Wheatland/Records/Wheatland_records_vol._22_school_papers_1835-1844.pdf#page=409",
+    "source_locator": "Wheatland School Papers, vol. 22, PDF pp. 409–413 (two consents and signed order)",
+    "extra_sources": [
+      {"url": "https://roccitylibrary.org/digital-collections/wheatland-historical-association-digital-collections/", "label": "Wheatland Historical Association Digital Collections"}
+    ],
+    "review": "Contemporary consents and signed order read; Skinner farm parcel not yet mapped from 1843–45 tax rolls or deeds.",
+    "places": [
+      {"place": "Wheatland", "county": "Monroe", "level": "town", "as_written": "Wheatland Districts 5 and 7 (Almond Skinner farm)", "role": "town of boundary alteration"}
+    ]
+  },
+  {
+    "id": "monroe-belcoda-1811-schoolhouse",
+    "title": "Belcoda log schoolhouse used for Baptist worship",
+    "kind": "Schoolhouse",
+    "types": ["schoolhouse"],
+    "collection": "outside",
+    "county": "Monroe",
+    "event_start": 1811,
+    "event_end": 1811,
+    "event_label": "1811",
+    "summary": "George E. Slocum’s history places an early log schoolhouse in the Belcoda hamlet (near McGinnis, Harmon and Belcoda roads) where a Baptist congregation worshipped in 1811. Neither the Wheatland Rural Cemetery site nor its 1917 plaque locates the log schoolhouse; District 7 records, road surveys and deeds are needed.",
+    "source_url": "https://www.libraryweb.org/~digitized/books/Wheatland_Monroe_County_NY_a_Brief_Sketch.pdf#page=63",
+    "source_locator": "Slocum, Wheatland: A Brief Sketch of Its History, printed p. 62 (Belcoda)",
+    "extra_sources": [
+      {"url": "https://www.wheatlandruralcemetery.org/", "label": "Wheatland Rural Cemetery (nearby landmark; does not locate log schoolhouse)"}
+    ],
+    "review": "Later local history; pinned at hamlet level only until deeds or road surveys locate the parcel.",
+    "places": [
+      {"place": "Belcoda", "county": "Monroe", "level": "locality", "as_written": "Belcoda log schoolhouse", "role": "hamlet named"},
+      {"place": "Wheatland", "county": "Monroe", "level": "town", "as_written": "Wheatland", "role": "town"}
+    ]
+  },
+  {
+    "id": "monroe-garbutt-1813-schoolhouse",
+    "title": "Garbutt crossroads schoolhouse reported built in 1813",
+    "kind": "Schoolhouse construction",
+    "types": ["schoolhouse"],
+    "collection": "outside",
+    "county": "Monroe",
+    "event_start": 1813,
+    "event_end": 1813,
+    "event_label": "1813",
+    "summary": "A retrospective local history reprinted in 2020 dates a Garbutt crossroads schoolhouse to 1813 at the southwest corner of Union Street and Scottsville–Mumford Road. Because only a single retrospective account names that corner, it remains pinned at hamlet level pending a deed or period map and is kept separate from the Garbutt cemetery-hill building.",
+    "source_url": "https://mhflsentinel.com/wp-content/uploads/2020/06/2020.06.18.indd-pages-1-16-final-color.pdf#page=16",
+    "source_locator": "Mendon-Honeoye Falls-Lima Sentinel, June 18, 2020, p. 16, quoting local history",
+    "extra_sources": [
+      {"url": "https://www.townofwheatland.org/town-history", "label": "Town of Wheatland history overview"}
+    ],
+    "review": "Single retrospective account; check a deed or period map before assigning building-site coordinates.",
+    "places": [
+      {"place": "Garbutt", "county": "Monroe", "level": "locality", "as_written": "Garbutt crossroads schoolhouse (SW corner Union St and Scottsville–Mumford Rd)", "role": "hamlet named"},
+      {"place": "Wheatland", "county": "Monroe", "level": "town", "as_written": "Wheatland", "role": "town"}
+    ]
+  },
+  {
+    "id": "monroe-garbutt-cemetery-schoolhouse",
+    "title": "Garbuttsville cemetery-hill church reused as a schoolhouse",
+    "kind": "Schoolhouse reuse",
+    "types": ["schoolhouse", "reuse"],
+    "collection": "outside",
+    "county": "Monroe",
+    "event_start": null,
+    "event_end": 1856,
+    "event_label": "Before ca. 1856",
+    "certainty": "approximate",
+    "summary": "Slocum reports that a church on the hill at the Garbutt cemetery was later used as a schoolhouse and demolished around 1856. An 1877 church account likewise calls its Garbuttsville worship site a schoolhouse; whether both refer to the same building remains open pending inspection of the 1822–31 society minutes at Cornell.",
+    "source_url": "https://www.libraryweb.org/~digitized/books/Wheatland_Monroe_County_NY_a_Brief_Sketch.pdf#page=64",
+    "source_locator": "Slocum, First Presbyterian Church of Wheatland, printed p. 63",
+    "extra_sources": [
+      {"url": "https://aspace3-test.library.cornell.edu/repositories/2/resources/4938", "label": "Cornell University Library, First Presbyterian Church of Wheatland records finding aid"}
+    ],
+    "review": "Later local history; building parcel and identity relative to the 1813 crossroads school remain open.",
+    "places": [
+      {"place": "Garbutt", "county": "Monroe", "level": "locality", "as_written": "Garbuttsville cemetery-hill church / schoolhouse", "role": "hamlet named"},
+      {"place": "Wheatland", "county": "Monroe", "level": "town", "as_written": "Wheatland", "role": "town"}
+    ]
+  },
+  {
+    "id": "monroe-scottsville-rochester-st",
+    "title": "Scottsville Rochester Street schoolhouse hosts Presbyterian society formation",
+    "kind": "Schoolhouse",
+    "types": ["schoolhouse"],
+    "collection": "outside",
+    "county": "Monroe",
+    "event_start": 1820,
+    "event_end": 1822,
+    "event_label": "1820–1822",
+    "summary": "Slocum places an early Scottsville schoolhouse on the west side of Rochester Street, south of Alexander Hannah’s residence, where the First Presbyterian society was formed in 1822. It is distinct from both the later Scottsville Academy and the District 1 brick schoolhouse; the 1841 Stevens survey and Cornell reel 1 remain to be checked before fixing a parcel.",
+    "source_url": "https://www.libraryweb.org/~digitized/books/Wheatland_Monroe_County_NY_a_Brief_Sketch.pdf#page=64",
+    "source_locator": "Slocum, First Presbyterian Church of Wheatland, printed p. 63",
+    "extra_sources": [
+      {"url": "https://scottsvillelibrary.org/about-scottsville-library/", "label": "Scottsville Free Library historical note"}
+    ],
+    "review": "Later local history; street description only, not a surveyed lot coordinate.",
+    "places": [
+      {"place": "Scottsville", "county": "Monroe", "level": "locality", "as_written": "Scottsville Rochester Street schoolhouse", "role": "village named"},
+      {"place": "Wheatland", "county": "Monroe", "level": "town", "as_written": "Wheatland", "role": "town"}
+    ]
+  },
+  {
+    "id": "monroe-scottsville-academy-1824",
+    "title": "Scottsville Academy built on Caledonia Avenue",
+    "kind": "School construction",
+    "types": ["schoolhouse"],
+    "collection": "outside",
+    "county": "Monroe",
+    "event_start": 1824,
+    "event_end": 1824,
+    "event_label": "1824",
+    "summary": "Slocum records the construction of the Scottsville Academy on Caledonia Avenue in 1824 and places meetings there afterward. It is separate from the earlier Rochester Street schoolhouse; a later tour caption provides an additional locator but not a verified parcel coordinate.",
+    "source_url": "https://www.libraryweb.org/~digitized/books/Wheatland_Monroe_County_NY_a_Brief_Sketch.pdf#page=64",
+    "source_locator": "Slocum, First Presbyterian Church of Wheatland, printed p. 63",
+    "extra_sources": [
+      {"url": "https://www.libraryweb.org/~digitized/Wheatland/Slocum/Wheatland_Monroe_County_NY_Skivington_1940_vol_3.pdf#page=109", "label": "Skivington, Wheatland, vol. 3 (1940), PDF p. 109"}
+    ],
+    "review": "Later local history; pinned at village level only.",
+    "places": [
+      {"place": "Scottsville", "county": "Monroe", "level": "locality", "as_written": "Scottsville Academy, Caledonia Avenue", "role": "village named"},
+      {"place": "Wheatland", "county": "Monroe", "level": "town", "as_written": "Wheatland", "role": "town"}
+    ]
+  },
+  {
+    "id": "monroe-scottsville-third-st-brick",
+    "title": "Scottsville District No. 1 brick schoolhouse on East Third Street",
+    "kind": "Schoolhouse",
+    "types": ["schoolhouse"],
+    "collection": "outside",
+    "county": "Monroe",
+    "event_start": 1841,
+    "event_end": 1844,
+    "event_label": "1841 (purchase recalled); later expanded after District 10 split",
+    "summary": "Beckwith recalls the 1841 purchase of the District No. 1 brick schoolhouse site on East Third Street (historical street label) from Paul Austin and its subsequent expansion after the District 10 split. It is distinct from both the split-off North Road District No. 10 schoolhouse and the later 1869 Brown’s Avenue building; the 1841 grantor index and School Papers vol. 22 should be checked before assigning a lot coordinate.",
+    "source_url": "https://www.libraryweb.org/~digitized/books/Wheatland_Monroe_County_NY_a_Brief_Sketch.pdf#page=103",
+    "source_locator": "Beckwith in Slocum, Wheatland: A Brief Sketch of Its History, printed pp. 102–103",
+    "extra_sources": [
+      {"url": "https://roccitylibrary.org/digital-collections/wheatland-historical-association-digital-collections/", "label": "Wheatland Historical Association Digital Collections"}
+    ],
+    "review": "Retrospective local account; pinned at village level only until deed and vol. 22 checks confirm the lot.",
+    "places": [
+      {"place": "Scottsville", "county": "Monroe", "level": "locality", "as_written": "East Third Street, Scottsville (District 1 brick schoolhouse)", "role": "village named"},
+      {"place": "Wheatland", "county": "Monroe", "level": "town", "as_written": "Wheatland", "role": "town"}
     ]
   },
   {
@@ -144,12 +349,13 @@
     "event_start": 1852,
     "event_end": 1853,
     "event_label": "1852 (fire); 1853 (brick building)",
-    "summary": "The town’s architectural survey dates the surviving brick academy building to 1853, after the earlier academy burned in 1852. The academy was a separate institution from the town’s common-school districts.",
+    "summary": "The town’s architectural survey and NYS historic marker #508 verify the surviving ca. 1853 Greek Revival brick academy building standing on its original Clarkson Corners lot (8343 W. Ridge Rd, restored 2003–2013), rebuilt after the earlier academy burned in 1852. The academy was a separate institution from common-school District No. 4 shown on the 1887 Beers map.",
     "source_url": "https://clarksonny.org/wp-content/uploads/2024/06/Town-of-Clarkson-Survey.pdf",
-    "source_locator": "Clarkson historic-resource survey, The Clarkson Academy, attachment 1",
-    "review": "Modern architectural survey. Not a common-school district record.",
+    "source_locator": "Clarkson historic-resource survey, The Clarkson Academy, attachment 1; NYS Historic Marker #508",
+    "review": "Verified unmoved 1853 brick building on its original lot via town architectural survey and historic marker. Distinct from common-school District No. 4.",
     "places": [
-      {"place": "Clarkson", "county": "Monroe", "level": "locality", "as_written": "The Clarkson Academy", "role": "school building"}
+      {"place": "monroe-clarkson-academy-site", "level": "site", "as_written": "The Clarkson Academy (8343 W. Ridge Rd, Clarkson Corners)", "role": "verified school building site"},
+      {"place": "Clarkson", "county": "Monroe", "level": "locality", "as_written": "Clarkson Corners", "role": "hamlet"}
     ]
   },
   {
@@ -191,6 +397,307 @@
       {"place": "Hamlin", "county": "Monroe", "level": "town", "as_written": "Kendall and Hamlin District 8", "role": "district territory"},
       {"place": "Kendall", "county": "Orleans", "level": "town", "as_written": "Kendall and Hamlin District 8", "role": "district territory"},
       {"place": "Clarkson", "county": "Monroe", "level": "town", "as_written": "formerly Clarkson (or Union) and Kendall District 12", "role": "earlier district territory"}
+    ]
+  },
+  {
+    "id": "warren-diamond-point-hillview-library",
+    "title": "Diamond Point schoolhouse relocated and reused as Hillview Library",
+    "kind": "Schoolhouse reuse",
+    "types": ["schoolhouse", "reuse"],
+    "collection": "outside",
+    "county": "Warren",
+    "event_start": 1899,
+    "event_end": 1903,
+    "event_label": "ca. 1899 (library use began); 1903 (stone addition)",
+    "certainty": "approximate",
+    "summary": "A William G. Pomeroy Foundation historic marker at 3717 Lake Shore Drive in Diamond Point (Town of Lake George, formerly Caldwell) marks the Hillview Library, a moved former schoolhouse converted to library use around 1899 with a stone addition in 1903. The marker coordinates locate the present reuse site only; they do not locate the original schoolhouse parcel and must not be equated with the 1946 Caldwell District 3 survey.",
+    "source_url": "https://www.wgpfoundation.org/historic-markers/hillview-library/",
+    "source_locator": "William G. Pomeroy Foundation historic marker entry (3717 Lake Shore Drive, Diamond Point)",
+    "extra_sources": [
+      {"url": "https://www.lakegeorgeexaminer.com/hillview-free-library-is-a-community-gem-in-diamond-point/", "label": "Lake George Examiner feature on Hillview Free Library"}
+    ],
+    "review": "Marker coordinates verified for the present reuse site only; original schoolhouse parcel unverified.",
+    "places": [
+      {"place": "war-diamond-library", "level": "site", "as_written": "Hillview Library, 3717 Lake Shore Drive, Diamond Point", "role": "relocated schoolhouse reuse site"},
+      {"place": "Diamond Point", "county": "Warren", "level": "locality", "as_written": "Diamond Point", "role": "hamlet"},
+      {"place": "Lake George", "county": "Warren", "level": "town", "as_written": "Caldwell (now Lake George)", "role": "town"}
+    ]
+  },
+  {
+    "id": "warren-caldwell3-1946-survey",
+    "title": "Warren County indexes survey for Caldwell District No. 3 at Diamond Point",
+    "kind": "District survey",
+    "types": ["record", "schoolhouse"],
+    "collection": "outside",
+    "county": "Warren",
+    "event_start": 1946,
+    "event_end": 1946,
+    "event_label": "September 9, 1946",
+    "summary": "Warren County’s filed-survey index lists a survey for Caldwell District No. 3 at Diamond Point dated September 9, 1946 (RSC Folder 242, map 1477). A 1942 county guide describes a two-room Diamond Point school. The survey footprint and deed have not yet been inspected, and District 3 must not be projected back onto the 1876 Beers atlas or merged with the Hillview Library reuse site.",
+    "source_url": "https://www.warrencountyny.gov/records/fs_r_z",
+    "source_locator": "Warren County Records Center, Filed Surveys R–Z (RSC Folder 242, map 1477)",
+    "extra_sources": [
+      {"url": "https://genealogytrails.com/ny/warren/history_guide.html", "label": "1942 Warren County history guide: two-room Diamond Point school"}
+    ],
+    "review": "County index checked; original survey map and deed not yet inspected.",
+    "places": [
+      {"place": "Diamond Point", "county": "Warren", "level": "locality", "as_written": "Diamond Point (Caldwell District 3)", "role": "hamlet named"},
+      {"place": "Lake George", "county": "Warren", "level": "town", "as_written": "Caldwell (now Lake George)", "role": "town"}
+    ]
+  },
+  {
+    "id": "warren-caldwell-bloody-pond-1876",
+    "title": "1876 Beers atlas maps a Caldwell District No. 4 school north of Bloody Pond",
+    "kind": "Historical map",
+    "types": ["record", "schoolhouse"],
+    "collection": "outside",
+    "county": "Warren",
+    "event_start": 1876,
+    "event_end": 1876,
+    "event_label": "1876 (date of the printed atlas)",
+    "summary": "The 1876 F. W. Beers atlas plate for the Town of Caldwell (now Lake George), page 66, marks a school on the road north of Bloody Pond near H. Graves within the area labeled District 4. Kept at town level until the plate is georeferenced against the pond and road junction and corroborated with district records.",
+    "source_url": "https://www.warrencountyny.gov/records/maps/1876atlas/caldwell",
+    "source_locator": "F. W. Beers, County Atlas of Warren, New York (1876), p. 66 (Caldwell, south portion)",
+    "extra_sources": [
+      {"url": "https://www.warrencountyny.gov/records/SchoolDistrictRecords", "label": "Warren County Records Center, School District Records"}
+    ],
+    "review": "Digitized 1876 atlas plate inspected; modern parcel not assigned without another record.",
+    "places": [
+      {"place": "Lake George", "county": "Warren", "level": "town", "as_written": "Caldwell District 4 (school north of Bloody Pond)", "role": "town mapped (formerly Caldwell)"}
+    ]
+  },
+  {
+    "id": "warren-hague-graphite4-1876",
+    "title": "1876 Beers atlas and local history record Hague District No. 4 (Graphite)",
+    "kind": "Historical map",
+    "types": ["record", "schoolhouse"],
+    "collection": "outside",
+    "county": "Warren",
+    "event_start": 1876,
+    "event_end": 1914,
+    "event_label": "1876 (Beers atlas); 1914 (historical-society mention)",
+    "summary": "The 1876 Beers atlas plate for Hague (p. 40) labels a school in interior District 4 south of the road west from Hague Post Office, and the Hague Historical Society identifies Graphite as District 4 (with a 1914 mention). The atlas symbol and later account are independent sources and do not by themselves establish continuity of the same building or exact lot.",
+    "source_url": "https://www.warrencountyny.gov/records/maps/1876atlas/hague",
+    "source_locator": "F. W. Beers, County Atlas of Warren, New York (1876), p. 40 (Hague)",
+    "extra_sources": [
+      {"url": "https://haguehistorical.com/hague-schools-1850-1926", "label": "Hague Historical Society, Hague Schools 1850–1926"}
+    ],
+    "review": "Digitized atlas plate and historical-society compilation checked; building parcel and continuity unverified.",
+    "places": [
+      {"place": "Graphite", "county": "Warren", "level": "locality", "as_written": "Graphite District 4", "role": "hamlet named"},
+      {"place": "Hague", "county": "Warren", "level": "town", "as_written": "Hague District 4", "role": "town"}
+    ]
+  },
+  {
+    "id": "warren-hague-split-rock2",
+    "title": "Former pupil recalls Hague District No. 2 school near Split Rock hill",
+    "kind": "Schoolhouse",
+    "types": ["schoolhouse"],
+    "collection": "outside",
+    "county": "Warren",
+    "event_start": null,
+    "event_end": null,
+    "event_label": "Date not established",
+    "summary": "A memoir excerpt attributed to Dorothy W. Goodfellow, compiled by the Hague Historical Society, describes the Split Rock District No. 2 school and a reported foundation near the foot of Split Rock hill. Memoir directions do not establish an exact building coordinate or equate the site with a specific atlas symbol without a district deed or county GIS parcel match.",
+    "source_url": "https://haguehistorical.com/hague-schools-1850-1926",
+    "source_locator": "Hague Historical Society, District 2 quotation attributed to Dorothy W. Goodfellow",
+    "extra_sources": [
+      {"url": "https://www.warrencountyny.gov/records/maps/1876atlas/hague", "label": "F. W. Beers, 1876 Atlas of Warren County, Hague plate"}
+    ],
+    "review": "Later memoir excerpt; pinned at town level only until a deed locates the parcel.",
+    "places": [
+      {"place": "Hague", "county": "Warren", "level": "town", "as_written": "Split Rock District 2, Hague", "role": "town"}
+    ]
+  },
+  {
+    "id": "warren-hague-village1-1850",
+    "title": "Hague Village District No. 1 schoolhouse (1850 building)",
+    "kind": "Schoolhouse",
+    "types": ["schoolhouse"],
+    "collection": "outside",
+    "county": "Warren",
+    "event_start": 1850,
+    "event_end": 1850,
+    "event_label": "1850",
+    "summary": "The Hague Historical Society places the 1850 Hague Village District No. 1 schoolhouse across from the former Union church, near the present Fire Department. Later moves and the 1909 District 1 bid notice and construction are separate events; the 1876–1901 school commissioners’ account book (town microfilm roll 116, frame 203) provides a primary follow-up check.",
+    "source_url": "https://haguehistorical.com/hague-schools-1850-1926",
+    "source_locator": "Hague Historical Society, Village school (before 1909 bid notice)",
+    "extra_sources": [
+      {"url": "https://hagueny.gov/assets/pdf_files/filmlibrary.pdf#page=1", "label": "Town of Hague microfilm index: school commissioners’ account book, 1876–1901 (film 116 frame 203)"}
+    ],
+    "review": "Local historical compilation; pinned at hamlet level only until parcel records are checked.",
+    "places": [
+      {"place": "Hague", "county": "Warren", "level": "locality", "as_written": "Hague Village District 1 (1850 building)", "role": "hamlet named"},
+      {"place": "Hague", "county": "Warren", "level": "town", "as_written": "Hague", "role": "town"}
+    ]
+  },
+  {
+    "id": "warren-stony-creek4-museum",
+    "title": "Stony Creek District No. 4 Schoolhouse preserved at Dean Homestead museum complex",
+    "kind": "Schoolhouse reuse",
+    "types": ["schoolhouse", "reuse"],
+    "collection": "outside",
+    "county": "Warren",
+    "event_start": null,
+    "event_end": null,
+    "event_label": "Operating dates not established; current museum site",
+    "summary": "The Stony Creek Historical Association identifies a surviving Stony Creek District No. 4 Schoolhouse at the Dean Homestead museum complex (4 Murray Road, Stony Creek). While the museum complex address is documented, the separate schoolhouse footprint and original parcel require site-level verification before assigning building coordinates.",
+    "source_url": "https://www.stonycreekhistorical.org/",
+    "source_locator": "Stony Creek Historical Association, District #4 Schoolhouse",
+    "extra_sources": [
+      {"url": "https://www.warrencountyny.gov/historian/research", "label": "Warren County Historian research resources"}
+    ],
+    "review": "Museum complex address documented; original schoolhouse parcel and relocation status unverified.",
+    "places": [
+      {"place": "Stony Creek", "county": "Warren", "level": "locality", "as_written": "Stony Creek District 4 Schoolhouse Museum (4 Murray Road)", "role": "community named"},
+      {"place": "Stony Creek", "county": "Warren", "level": "town", "as_written": "Stony Creek", "role": "town"}
+    ]
+  },
+  {
+    "id": "warren-warrensburgh-early-schoolhouse",
+    "title": "Upper Warrensburgh early schoolhouse reported in National Register nomination",
+    "kind": "Schoolhouse",
+    "types": ["schoolhouse"],
+    "collection": "outside",
+    "county": "Warren",
+    "event_start": 1800,
+    "event_end": 1800,
+    "event_label": "ca. 1800",
+    "certainty": "approximate",
+    "summary": "The National Register historic district nomination for Warrensburg reports an early schoolhouse (c. 1800) in the Hudson and upper Main Street area of Upper Warrensburgh that was also used for religious meetings. Because the nomination describes a general area rather than an intersection or parcel, it remains pinned at locality level pending tax and deed checks.",
+    "source_url": "https://npgallery.nps.gov/GetAsset/dbd6d735-2c05-47c4-89f5-00df97fd798c#page=11",
+    "source_locator": "National Register of Historic Places nomination, historical narrative, PDF p. 11",
+    "extra_sources": [
+      {"url": "https://www.warrencountyny.gov/records/maps/1876atlas/village-of-warrensburg", "label": "F. W. Beers, 1876 Atlas of Warren County, Village of Warrensburg"}
+    ],
+    "review": "Historic district nomination narrative; area description only, not a surveyed lot.",
+    "places": [
+      {"place": "Warrensburg", "county": "Warren", "level": "locality", "as_written": "Upper Warrensburgh (Hudson and upper Main Street area)", "role": "community named"},
+      {"place": "Warrensburg", "county": "Warren", "level": "town", "as_written": "Warrensburgh", "role": "town"}
+    ]
+  },
+  {
+    "id": "madison-lenox4-1854-schoolhouse",
+    "title": "Lenox District No. 4 builds Greek Revival schoolhouse at Clockville",
+    "kind": "Schoolhouse construction",
+    "types": ["schoolhouse", "reuse"],
+    "collection": "outside",
+    "county": "Madison",
+    "event_start": 1854,
+    "event_end": 1854,
+    "event_label": "1854 (built); February 23, 1996 (listed on National Register)",
+    "summary": "Built in 1854 by Miles Russell as the District No. 4 one-room schoolhouse for the Town of Lenox (now in the hamlet of Clockville, Town of Lincoln), this intact Greek Revival building still stands on its original lot at Timmerman Road and Old County Road and serves as the Lincoln Town Hall. Listed on the National Register of Historic Places (NRIS #96000135) on February 23, 1996. It is distinct from the August 10, 1920 B0494 register entry (PDF p. 91) for Lenox Districts 6 and 9.",
+    "source_url": "https://npgallery.nps.gov/AssetDetail/NRIS/96000135",
+    "source_locator": "National Register of Historic Places, NRIS #96000135 (Lenox District No. 4 Schoolhouse)",
+    "review": "Verified unmoved 1854 schoolhouse standing on its original site via National Register of Historic Places listing.",
+    "places": [
+      {"place": "madison-lenox4-schoolhouse", "level": "site", "as_written": "Lenox District No. 4 Schoolhouse (Timmerman Rd at Old County Rd, Clockville)", "role": "verified schoolhouse site"},
+      {"place": "Clockville", "county": "Madison", "level": "locality", "as_written": "Clockville", "role": "hamlet"},
+      {"place": "Lincoln", "county": "Madison", "level": "town", "as_written": "Town of Lincoln (formerly Town of Lenox)", "role": "current town"},
+      {"place": "Lenox", "county": "Madison", "level": "town", "as_written": "Lenox District No. 4", "role": "historic town of district"}
+    ]
+  },
+  {
+    "id": "albany-guilderland7-1879-schoolhouse",
+    "title": "Guilderland District No. 7 schoolhouse built at Knowersville (Altamont) and moved in 1905",
+    "kind": "School relocation",
+    "types": ["schoolhouse", "reuse"],
+    "collection": "outside",
+    "county": "Albany",
+    "event_start": 1879,
+    "event_end": 1905,
+    "event_label": "1879 (built on School St / Lincoln Ave); 1905 (moved to 131 Maple Ave)",
+    "summary": "Village of Altamont history documents that the Guilderland District No. 7 Common School Building in Knowersville (now Altamont) was built in 1879 on School Street / Lincoln Avenue and moved to 131 Maple Avenue in 1905. Legacy school-inventory notes pair 131 Maple Avenue with the 1879 construction date; this record keeps the original 1879 lot unresolved at village level so the 1905 relocation address is not mistaken for the original schoolhouse site.",
+    "source_url": "https://www.altamontvillageny.gov/altamont-high-school",
+    "source_locator": "Village of Altamont, Altamont High School / District 7 history",
+    "review": "Municipal history checked; original 1879 School St / Lincoln Ave lot not yet mapped from deeds or Sanborn plates and kept separate from the 1905 relocation address at 131 Maple Ave.",
+    "places": [
+      {"place": "Altamont", "county": "Albany", "level": "locality", "as_written": "Knowersville / Altamont", "role": "village"},
+      {"place": "Guilderland", "county": "Albany", "level": "town", "as_written": "Guilderland District No. 7", "role": "town"},
+      {"place": "albany-guilderland7-schoolhouse", "level": "unresolved", "as_written": "District 7 Common School Building (original 1879 site, moved 1905)", "role": "original schoolhouse site"}
+    ]
+  },
+  {
+    "id": "broome-colesville-afton4-1915-ufsd",
+    "title": "Colesville and Afton Joint District No. 4 votes at Harpursville to form a union free school",
+    "kind": "Union free school formation",
+    "types": ["vote", "designation"],
+    "stages": [
+      {"date": "1915-06-01", "type": "vote", "label": "special meeting at Harpursville"},
+      {"date": "1915-06-08", "type": "designation", "label": "received by NYSED (designation by Dist. Supt. Kasson E. Beilby at Deposit)"}
+    ],
+    "collection": "archive",
+    "county": "Broome",
+    "also_counties": ["Chenango"],
+    "event_start": 1915,
+    "event_end": 1915,
+    "event_label": "June 1, 1915 (special meeting); June 8, 1915 (received by NYSED)",
+    "summary": "Three photographed archival sheets in this collection (S0065-002, S0065_003, S0065_004) document the conversion of Joint Common School District No. 4 of the Towns of Colesville (Broome County) and Afton (Chenango County) into Joint Union Free School District No. 4. Electors met at Harpursville on June 1, 1915, adopted the resolution by informal ballot, and elected a five-member Board of Education; District Superintendent Kasson E. Beilby issued the formal designation from Deposit, N.Y., and NYSED received the papers on June 8, 1915. Machine labels previously scattered these three sheets under ‘Brome County, Quebec’, ‘Harperville, W.V.’, and ‘Coulerville and Atton’.",
+    "source_path": "/artifacts/s0065-002/",
+    "source_locator": "Archive items S0065-002, S0065_003, and S0065_004 (IMG_3855–IMG_3857)",
+    "extra_sources": [
+      {"site_path": "/artifacts/s0065-003/", "label": "Item S0065_003: June 1, 1915 special meeting minutes (Harpursville)"},
+      {"site_path": "/artifacts/s0065-004/", "label": "Item S0065_004: June 1, 1915 Board of Education election minutes and poll list"}
+    ],
+    "review": "Verified directly against the archival photographs (IMG_3855.jpeg, IMG_3856.jpeg, IMG_3857.jpeg).",
+    "places": [
+      {"place": "Harpursville", "county": "Broome", "level": "locality", "as_written": "Harpursville, N.Y.", "role": "meeting place"},
+      {"place": "Colesville", "county": "Broome", "level": "town", "as_written": "Town of Colesville", "role": "joint district territory"},
+      {"place": "Afton", "county": "Chenango", "level": "town", "as_written": "Town of Afton", "role": "joint district territory"},
+      {"place": "Deposit", "county": "Broome", "level": "locality", "as_written": "Deposit, N.Y.", "role": "place of superintendent designation"}
+    ]
+  },
+  {
+    "id": "allegany-wellsville1-1859-1911-b0554",
+    "title": "Wellsville District No. 1 union free papers (1859) reconstructed after the 1911 Capitol fire",
+    "kind": "Post-fire reconstruction file",
+    "types": ["vote", "record"],
+    "stages": [
+      {"date": "1859-10-12", "type": "vote", "label": "inhabitants’ call for union free school vote"},
+      {"date": "1859-10-20", "type": "vote", "label": "trustees’ notice for November 3, 1859 schoolhouse meeting"},
+      {"date": "1911-04-27", "type": "record", "label": "1904 certified copy refiled with NYSED after the Capitol fire"}
+    ],
+    "collection": "archive",
+    "county": "Allegany",
+    "event_start": 1859,
+    "event_end": 1911,
+    "event_label": "October 12 & 20, 1859 (call and notice); November 15, 1861 (affidavit); February 23, 1904 (certified copy); April 27, 1911 (NYSED post-fire receipt)",
+    "summary": "Three photographed sheets from NYSA Series B0554-82, Box 13, Folder 51 (‘1 Wellsville, Allegany County’) provide direct physical evidence of post-fire reconstruction after the March 29, 1911 Capitol fire. S0065-7 is State Superintendent Charles R. Skinner’s February 23, 1904 certified copy of Wellsville UFSD No. 1 organization papers stamped ‘NEW YORK STATE EDUCATION DEPARTMENT REC’D APR 27 1911’—29 days after the fire. S0065-0065 and S0065_9 preserve the attached October 12, 1859 inhabitants’ call, October 20, 1859 trustees’ notice for a November 3, 1859 schoolhouse vote under Laws of 1853, ch. 433, and trustee Welcome H. Coats’s posting affidavit sworn November 15, 1861. The papers do not establish the schoolhouse lot.",
+    "source_path": "/artifacts/s0065-7/",
+    "source_locator": "NYSA Series B0554-82, Box 13, Folder 51; archive items S0065-7, S0065-0065, and S0065_9 (IMG_3860–IMG_3862)",
+    "extra_sources": [
+      {"site_path": "/artifacts/s0065-0065/", "label": "Item S0065-0065: October 12, 1859 inhabitants’ call (Wellsville District No. 1)"},
+      {"site_path": "/artifacts/s0065-9/", "label": "Item S0065_9: October 20, 1859 trustees’ notice and November 15, 1861 posting affidavit"}
+    ],
+    "review": "Verified directly against the archival photographs (IMG_3860.jpeg, IMG_3861.jpeg, IMG_3862.jpeg).",
+    "places": [
+      {"place": "Wellsville", "county": "Allegany", "level": "town", "as_written": "School District No. 1, Town of Wellsville, Allegany County", "role": "district territory"}
+    ]
+  },
+  {
+    "id": "allegany-scio1-1908-ufsd",
+    "title": "Scio District No. 1 voters establish a union free school (refiled 1911)",
+    "kind": "Union free school formation",
+    "types": ["vote", "record"],
+    "stages": [
+      {"date": "1908-03-26", "type": "vote", "label": "special meeting at schoolhouse (50 yes)"},
+      {"date": "1911", "type": "record", "label": "NYSED post-fire receipt stamp"}
+    ],
+    "collection": "archive",
+    "county": "Allegany",
+    "event_start": 1908,
+    "event_end": 1911,
+    "event_label": "March 26, 1908 (organizing vote, 50 yes); 1911 (NYSED post-fire receipt stamp)",
+    "summary": "Three photographed sheets from NYSA Series B0554-82, Box 13, Folder 50 (‘1 Scio, Allegany County’) document the March 26, 1908 special meeting at the District No. 1 schoolhouse in the Town of Scio, where voters established Union Free School District No. 1 by a clear vote of 50 yes (S0066_001, sworn April 20, 1908 and bearing a 1911 NYSED post-fire stamp), together with the trustees’ notification order (S0066-04) and public meeting notice (s0066-5). Machine labels previously scattered these sheets under ‘Hagerty County’, ‘Allegany County, Maryland’, and ‘Allegheny County’. The schoolhouse lot is not specified.",
+    "source_path": "/artifacts/s0066-001/",
+    "source_locator": "NYSA Series B0554-82, Box 13, Folder 50; archive items S0066_001, S0066-04, and s0066-5 (IMG_3868, IMG_3871–IMG_3872)",
+    "extra_sources": [
+      {"site_path": "/artifacts/s0066-04/", "label": "Item S0066-04: trustees’ order authorizing notice of March 26, 1908 Scio vote"},
+      {"site_path": "/artifacts/s0066-5/", "label": "Item s0066-5: public notice of March 26, 1908 Scio special schoolhouse meeting"}
+    ],
+    "review": "Verified directly against the archival photographs (IMG_3868.jpeg, IMG_3871.jpeg, IMG_3872.jpeg).",
+    "places": [
+      {"place": "Scio", "county": "Allegany", "level": "town", "as_written": "District No. 1, Town of Scio, Allegany County", "role": "district territory"}
     ]
   },
   {
@@ -257,7 +764,7 @@
     "review": "Yearbook page read. District 13’s location is not given.",
     "places": [
       {"place": "Smithville Flats", "county": "Chenango", "level": "locality", "as_written": "Smithville Flats", "role": "school with teachers assigned"},
-      {"place": "Brisben", "county": "Chenango", "level": "locality", "as_written": "Brisben", "role": "school with teachers assigned"}
+      {"place": "Brisben", "county": "Chenango", "level": "locality", "as_written": "Brisben", "role": "school with a teacher assigned"}
     ]
   }
 ]
