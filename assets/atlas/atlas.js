@@ -631,7 +631,6 @@
     $('q').addEventListener('input', function () { var value = this.value; clearTimeout(timer); timer = setTimeout(function () { setState({ q: value.trim() }); }, 160); });
     $('clear').addEventListener('click', function () { setState(Object.assign({}, blank), true); });
     $('tabs').addEventListener('click', function (e) { var b = e.target.closest('[data-tab]'); if (b) setState({ tab: b.dataset.tab }); });
-    if (window.matchMedia('(min-width: 821px)').matches) $('filters').open = true;
 
     $('panel').addEventListener('click', function (e) {
       var el = e.target.closest('[data-place],[data-county],[data-toggle],[data-close],[data-cite],[data-top]');
@@ -687,8 +686,6 @@
       countyLayer.setStyle(countyStyle);
     });
     $('map-card').addEventListener('click', function (e) { if (e.target.closest('[data-close]')) setState({ place: '', county: '', record: '' }); });
-    var box = $('atlas-map').getBoundingClientRect();
-    if (FULL && box.width >= 640 && box.height >= 460) $('legend').open = true;
     function showRecord() { var el = state.record && FULL ? $('rec-' + state.record) : null; if (el) el.scrollIntoView({ block: 'nearest' }); }
     window.addEventListener('hashchange', function () { state = readHash(); render(); showRecord(); });
     window.addEventListener('popstate', function () { state = readHash(); render(); showRecord(); });
