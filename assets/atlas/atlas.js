@@ -492,7 +492,7 @@
 
   function placeFocus(p) {
     var html = '<div class="focus-top"><span>' + esc(p.kind) + (p.county ? ' in ' + countyButton(p.county) : '') + '</span><span><button type="button" class="linkish to-map" data-top="1">Back to the map</button> <button type="button" class="linkish" data-close="place">Close</button></span></div>';
-    html += '<h2>' + esc(p.name) + '</h2>';
+    html += '<h2 tabindex="-1">' + esc(p.name) + '</h2>';
     if (p.precision === 'unresolved') {
       html += '<p class="why-no-pin"><strong>Why there is no pin.</strong> ' + esc(p.note) + '</p>';
       if (p.within_id) html += '<p class="where">The map shows ' + placeButton(p.within_id) + ', where the record places it.</p>';
@@ -518,7 +518,7 @@
   function countyFocus(name) {
     var account = D.accounts[name], row = D.counties.filter(function (c) { return c.name === name; })[0];
     var html = '<div class="focus-top"><span>' + plural(row.records, 'record') + ', ' + plural(row.places, 'place') + ' named</span><span><button type="button" class="linkish to-map" data-top="1">Back to the map</button> <button type="button" class="linkish" data-close="county">Close</button></span></div>';
-    html += '<h2>' + esc(name) + ' County</h2>';
+    html += '<h2 tabindex="-1">' + esc(name) + ' County</h2>';
     if (account) {
       var paras = account.paragraphs.map(function (text) {
         return '<p>' + esc(text).replace(/\[(\d+)\]/g, '<button type="button" class="cite" data-cite="$1" aria-label="Source $1">[$1]</button>') + '</p>';
@@ -604,11 +604,14 @@
     if (change.record && !keepFilters) change = Object.assign({}, blank, change);
     setState(change, true);
     if (!FULL) return;
-    var target = change.record ? $('rec-' + change.record) : $('focus').firstChild ? $('focus') : $('panel');
-    if (!target) return;
+    var record = change.record && $('rec-' + change.record);
+    var detail = $('focus').querySelector('h2');
+    var target = record || (detail ? $('focus') : $('results-heading'));
+    var control = record ? record.querySelector('.rec-toggle') : detail || target;
+    control.focus({ preventScroll: true });
     var stacked = window.matchMedia('(max-width: 820px)').matches;
-    if (stacked) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    else if (change.record) target.scrollIntoView({ block: 'nearest' });
+    if (stacked) target.scrollIntoView({ block: 'start' });
+    else if (record) target.scrollIntoView({ block: 'nearest' });
     else $('panel').scrollTop = 0;
   }
 
@@ -638,7 +641,10 @@
       if (el.dataset.top) { window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
       if (el.dataset.place) choose({ place: el.dataset.place, record: '' });
       else if (el.dataset.county) choose({ county: el.dataset.county, place: '', record: '' });
-      else if (el.dataset.close) setState(el.dataset.close === 'place' ? { place: '' } : { county: '' }, true);
+      else if (el.dataset.close) {
+        setState(el.dataset.close === 'place' ? { place: '' } : { county: '' }, true);
+        $('results-heading').focus();
+      }
       else if (el.dataset.cite) {
         var item = $('cite-' + el.dataset.cite);
         if (item) { item.closest('details').open = true; item.scrollIntoView({ block: 'nearest' }); item.classList.add('flash'); setTimeout(function () { item.classList.remove('flash'); }, 1600); }

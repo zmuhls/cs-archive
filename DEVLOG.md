@@ -419,3 +419,4 @@ Branch `main` (PR #2 unified atlas and PR #3 Monroe/Warren export merged locally
 - Give the archive a clearer type hierarchy and lighter surfaces; keep the existing pin shapes, control IDs, timeline filters and evidence data.
 - Keep the legend and secondary filters closed until requested so neither covers the map or pushes the results out of view.
 - Verify Jekyll, iPhone-width WebKit and desktop Chromium before opening the PR. Follow up on a physical phone after deployment.
+- Follow-up: the phone Results shortcut lands at the heading, before filters and counts. Opening a place or county moves keyboard focus to its details; closing returns focus to Results.
