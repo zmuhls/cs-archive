@@ -11,13 +11,16 @@
   {% if mode == 'full' %}
   <header class="atlas-heading">
     <div>
-      <p class="atlas-kicker">New York school districts</p>
-      <h1>Explore the archive</h1>
+      <h1>Archive map</h1>
+      <a class="atlas-view-link" id="atlas-view" href="{{ '/map/' | relative_url }}?nomap=1">List view</a>
     </div>
-    <div class="field field-search">
+    <form class="field field-search" id="atlas-search" role="search" aria-label="Archive map">
       <label for="q">Search records and places</label>
-      <input id="q" type="search" placeholder="Town, district or keyword" autocomplete="off">
-    </div>
+      <div class="atlas-search-row">
+        <input id="q" type="search" placeholder="Town, school or keyword" autocomplete="off" enterkeyhint="search">
+        <button type="submit" class="map-btn">Search</button>
+      </div>
+    </form>
     <nav class="mobile-atlas-jumps" aria-label="Atlas views">
       <a href="#atlas-map" data-jump="atlas-map">Map</a>
       <a href="#timeline" data-jump="era">Dates</a>
@@ -30,7 +33,7 @@
     <div id="atlas-map" role="region" tabindex="0" aria-label="Map of New York State showing the places named in the archive. The same places are in the list."></div>
     <p class="map-fail" id="map-fail" hidden>The map could not load. The list and filters still work.</p>
     <div class="map-tools">
-      <button type="button" class="map-btn" id="fit">Whole state</button>
+      <button type="button" class="map-btn" id="fit">Reset view</button>
       <details class="map-layers" id="map-layers">
         <summary class="map-btn">Layers</summary>
         <fieldset aria-label="Map layers">
@@ -41,17 +44,6 @@
         </fieldset>
       </details>
     </div>
-    <details class="legend" id="legend">
-      <summary>What the pins mean</summary>
-      <ul>
-        <li><i class="pin pin-exact" aria-hidden="true"></i>Verified site of a historic school building</li>
-        <li><i class="pin pin-approx" aria-hidden="true"></i>The approximate site of a building or modern stand-in</li>
-        <li><i class="pin pin-locality" aria-hidden="true"></i>A city, village or hamlet a record names</li>
-        <li><i class="pin pin-town" aria-hidden="true"></i>A town a record names. The ring marks the town, not a boundary.</li>
-        <li><i class="pin pin-outline" aria-hidden="true"></i>A district outline traced from an old map</li>
-      </ul>
-      <p>Verified building sites use solid square pins; approximate stand-ins use dashed squares. Bigger circles have more records. Places that are named but cannot be pinned are in the Places list.</p>
-    </details>
     <div class="map-card" id="map-card" hidden></div>
   </div>
 
@@ -61,7 +53,7 @@
         <select id="era"></select>
       </label>
       <p class="tl-readout" id="tl-readout" aria-live="polite"></p>
-      <button type="button" class="text-btn" id="tl-custom" aria-expanded="false" aria-controls="tl-form">Years</button>
+      <button type="button" class="text-btn" id="tl-custom" aria-expanded="false" aria-controls="tl-form">Date range</button>
       <button type="button" class="text-btn" id="tl-reset" hidden>Reset<span class="long"> dates</span></button>
     </div>
     <form id="tl-form" class="tl-form" hidden>
@@ -72,7 +64,7 @@
     </form>
     <div class="tl-strip" id="tl-strip">
       <div class="tl-bands" id="tl-bands" aria-hidden="true"></div>
-      <div class="tl-context" id="tl-context"></div>
+      <div class="tl-context" id="tl-context" aria-hidden="true"></div>
       <div class="tl-bars" id="tl-bars" aria-hidden="true"></div>
       <div class="tl-window" id="tl-window" aria-hidden="true"></div>
       <input type="range" id="tl-from" class="tl-range" aria-label="Earliest year" step="1">
@@ -80,18 +72,37 @@
       <div class="tl-axis" id="tl-axis" aria-hidden="true"></div>
     </div>
     <div class="tl-eras" id="tl-eras"></div>
+    <details class="legend tl-events">
+      <summary>Statewide events</summary>
+      <form id="tl-events-form" class="tl-events-form">
+        <label for="tl-event">Event</label>
+        <select id="tl-event" required></select>
+        <button type="submit" class="map-btn">Open</button>
+      </form>
+    </details>
+    <details class="legend" id="legend">
+      <summary>Legend</summary>
+      <ul>
+        <li><i class="pin pin-exact" aria-hidden="true"></i>Verified building site</li>
+        <li><i class="pin pin-approx" aria-hidden="true"></i>Approximate site</li>
+        <li><i class="pin pin-locality" aria-hidden="true"></i>City, village or hamlet</li>
+        <li><i class="pin pin-town" aria-hidden="true"></i>Town, not its boundary</li>
+        <li><i class="pin pin-outline" aria-hidden="true"></i>Historical district outline</li>
+      </ul>
+      <p>Unmapped places appear in the Places list.</p>
+    </details>
   </section>
 
   <section class="panel" id="panel" aria-labelledby="results-heading">
     <h2 id="results-heading" tabindex="-1">Results</h2>
     <div class="panel-controls">
       <details class="filters" id="filters">
-        <summary>Filter records<span id="filter-count"></span></summary>
+        <summary>Filters<span id="filter-count"></span></summary>
         <div class="filter-grid">
           <div class="field"><label for="f-county">County</label><select id="f-county"></select></div>
-          <div class="field"><label for="f-type">Kind of event</label><select id="f-type"></select></div>
-          <div class="field"><label for="f-collection">Where the record comes from</label><select id="f-collection"></select></div>
-          <div class="field"><label for="f-precision">How closely it is placed</label><select id="f-precision"></select></div>
+          <div class="field"><label for="f-type">Event type</label><select id="f-type"></select></div>
+          <div class="field"><label for="f-collection">Source</label><select id="f-collection"></select></div>
+          <div class="field"><label for="f-precision">Location precision</label><select id="f-precision"></select></div>
         </div>
       </details>
     </div>
