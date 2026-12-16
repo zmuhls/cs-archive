@@ -14,7 +14,7 @@
   if (path === location.pathname) return;
   // A path that starts with two slashes would be read as another host, so keep exactly one
   // and forward only when the address stays on this site.
-  var target = new URL('/' + path.replace(/^\/+/, '') + location.hash, location.origin);
+  var target = new URL('/' + path.replace(/^\/+/, '') + location.search + location.hash, location.origin);
   if (target.origin === location.origin) location.replace(target.href);
 })();
 </script>

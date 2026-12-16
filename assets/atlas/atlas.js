@@ -16,6 +16,7 @@
 
   var MODE = root.dataset.mode || 'full';
   var FULL = MODE === 'full';
+  var LIST_ONLY = FULL && new URLSearchParams(location.search).get('nomap') === '1';
   var MAP_URL = root.dataset.mapUrl || '';
   var Y0 = 1800, Y1 = 1960;
   var $ = function (id) { return document.getElementById(id); };
@@ -181,8 +182,7 @@
   }
 
   function initMap() {
-    // ?nomap=1 skips the map on purpose, to check that the list works without it.
-    if (!window.L || !window.CSA_GEO || /[?&]nomap=1/.test(location.search)) throw new Error('map library missing or switched off');
+    if (!window.L || !window.CSA_GEO) throw new Error('map library missing');
     var small = window.matchMedia('(max-width: 820px)').matches;
     map = L.map('atlas-map', { zoomSnap: 0.25, minZoom: 4, maxZoom: 16, scrollWheelZoom: FULL && !small, attributionControl: true });
     function reflow() { if (map) map.invalidateSize({ pan: false, debounceMoveend: true }); }
@@ -323,12 +323,14 @@
     for (var t = Y0; t <= Y1; t += 20) axis += '<span' + ((t - Y0) % 40 ? ' class="minor"' : '') + ' style="left:' + pct(t + (t === Y1 ? 1 : 0)) + '%">' + t + '</span>';
     $('tl-axis').innerHTML = axis;
 
-    var marks = '';
-    D.records.forEach(function (r) {
-      if (r.types.indexOf('state') < 0 || !r.dated) return;
-      marks += '<button type="button" class="tl-mark" data-record="' + r.id + '" style="left:' + pct(r.event_start + 0.5) + '%" title="' + esc(r.event_start + ': ' + r.title + ' (statewide)') + '" aria-label="' + esc('Statewide, ' + r.event_start + ': ' + r.title) + '"></button>';
-    });
-    $('tl-context').innerHTML = marks;
+    var events = D.records.filter(function (r) { return r.dated && r.types.indexOf('state') >= 0; })
+      .sort(function (a, b) { return a.event_start - b.event_start; });
+    $('tl-context').innerHTML = events.map(function (r) {
+      return '<span class="tl-mark" data-record="' + esc(r.id) + '" style="left:' + pct(r.event_start + 0.5) + '%"></span>';
+    }).join('');
+    $('tl-event').innerHTML = '<option value="">Choose an event</option>' + events.map(function (r) {
+      return '<option value="' + esc(r.id) + '">' + esc(r.event_start + ': ' + r.title) + '</option>';
+    }).join('');
 
     [$('tl-from'), $('tl-to')].forEach(function (input) { input.min = Y0; input.max = Y1; });
     $('tl-from').value = Y0; $('tl-to').value = Y1;
@@ -367,9 +369,10 @@
     $('tl-eras').addEventListener('click', function (e) { var b = e.target.closest('[data-era]'); if (b) pickEra(b.dataset.era); });
     $('era').addEventListener('change', function () { pickEra(this.value); });
     $('tl-reset').addEventListener('click', function () { pickEra(''); });
-    $('tl-context').addEventListener('click', function (e) {
-      var b = e.target.closest('[data-record]');
-      if (b) choose({ record: b.dataset.record, place: '', county: '', tab: 'records' });
+    $('tl-events-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var id = $('tl-event').value;
+      if (id && records[id]) choose({ record: id, place: '', county: '', tab: 'records' });
     });
   }
 
@@ -410,7 +413,7 @@
     else if (state.from != null) readout = '<b class="keep">' + (state.from === state.to ? state.from : state.from + '–' + state.to) + '</b><span class="long"> ' + plural(total, 'record') + '</span>';
     else readout = '<b>All dates</b> ' + (total - undatedCount) + ' dated<span class="long"> ' + (total - undatedCount === 1 ? 'record' : 'records') + '</span>, ' + undatedCount + ' undated';
     $('tl-readout').innerHTML = readout;
-    Array.prototype.forEach.call($('tl-context').children, function (mark) { mark.setAttribute('aria-pressed', String(mark.dataset.record === state.record)); });
+    Array.prototype.forEach.call($('tl-context').children, function (mark) { mark.classList.toggle('is-active', mark.dataset.record === state.record); });
   }
 
   // ---------------------------------------------------------------- list
@@ -432,9 +435,12 @@
 
   function detailHtml(r) {
     var html = '<p class="summary">' + esc(r.summary) + '</p><dl>';
-    html += '<dt>Kind of record</dt><dd>' + esc(r.kind) + '. ' + r.types.map(function (t) { return '<span class="tag">' + esc(label.type[t]) + '</span>'; }).join(' ') + '</dd>';
+    html += '<dt>Source</dt><dd>' + esc(r.source_locator) + '. ' + sourceLink(r);
+    if (r.extra_sources) html += '<ul>' + r.extra_sources.map(function (s) { return '<li>' + (s.url ? '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.label) + '</a>' : esc(s.label)) + '</li>'; }).join('') + '</ul>';
+    html += '</dd>';
+    html += '<dt>Record type</dt><dd>' + esc(r.kind) + '. ' + r.types.map(function (t) { return '<span class="tag">' + esc(label.type[t]) + '</span>'; }).join(' ') + '</dd>';
     if (r.stages && r.stages.length) {
-      html += '<dt>Steps the source dates</dt><dd><ul>' + r.stages.map(function (s) { return '<li>' + esc(longDate(s.date)) + ': ' + esc(label.type[s.type]) + ' <span class="where">(source says “' + esc(s.label) + '”)</span></li>'; }).join('') + '</ul></dd>';
+      html += '<dt>Event dates</dt><dd><ul>' + r.stages.map(function (s) { return '<li>' + esc(longDate(s.date)) + ': ' + esc(label.type[s.type]) + ' <span class="where">(source says “' + esc(s.label) + '”)</span></li>'; }).join('') + '</ul></dd>';
     }
     if (r.places.length) {
       html += '<dt>Places named</dt><dd><ul>' + r.places.map(function (l) {
@@ -444,17 +450,14 @@
       }).join('') + '</ul></dd>';
     }
     if (r.place_note) html += '<dt>About the place</dt><dd>' + esc(r.place_note) + '</dd>';
-    html += '<dt>Source</dt><dd>' + esc(r.source_locator) + '. ' + sourceLink(r);
-    if (r.extra_sources) html += '<ul>' + r.extra_sources.map(function (s) { return '<li>' + (s.url ? '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.label) + '</a>' : esc(s.label)) + '</li>'; }).join('') + '</ul>';
-    html += '</dd>';
     if (r.pages) {
       html += '<dt>Scan pages</dt><dd><ul class="pages">' + r.pages.map(function (pg) {
         return '<li><a' + (pg.dup ? ' class="dup" title="Retake of page ' + pg.dup + '"' : '') + ' href="' + esc(D.scan_base + '#page=' + pg.n) + '" target="_blank" rel="noopener">' + pg.n + '</a></li>';
       }).join('') + '</ul></dd>';
     }
     if (r.items && r.items.length) html += '<dt>Items in the archive</dt><dd><ul>' + r.items.map(function (i) { return '<li>' + itemLink(i) + '</li>'; }).join('') + '</ul></dd>';
-    html += '<dt>What was checked</dt><dd>' + esc(r.review) + '</dd>';
-    if (r.record_label) html += '<dt>Date of the record itself</dt><dd>' + esc(r.record_label) + '</dd>';
+    html += '<dt>Verification</dt><dd>' + esc(r.review) + '</dd>';
+    if (r.record_label) html += '<dt>Record date</dt><dd>' + esc(r.record_label) + '</dd>';
     return html + '</dl>';
   }
 
@@ -491,16 +494,15 @@
   // --------------------------------------------------------------- focus
 
   function placeFocus(p) {
-    var html = '<div class="focus-top"><span>' + esc(p.kind) + (p.county ? ' in ' + countyButton(p.county) : '') + '</span><span><button type="button" class="linkish to-map" data-top="1">Back to the map</button> <button type="button" class="linkish" data-close="place">Close</button></span></div>';
-    html += '<h2>' + esc(p.name) + '</h2>';
+    var html = '<div class="focus-top"><span>' + esc(label.precision[p.precision]) + (p.county ? ' · ' + countyButton(p.county) : '') + '</span><button type="button" class="linkish" data-close="place" aria-label="Close place details">Close</button></div>';
+    html += '<h2 tabindex="-1">' + esc(p.name) + '</h2>';
+    var evidence = p.note ? '<p>' + esc(p.note) + '</p>' : '';
     if (p.precision === 'unresolved') {
-      html += '<p class="why-no-pin"><strong>Why there is no pin.</strong> ' + esc(p.note) + '</p>';
-      if (p.within_id) html += '<p class="where">The map shows ' + placeButton(p.within_id) + ', where the record places it.</p>';
-    } else {
-      html += '<p class="where">' + esc(label.help[p.precision]) + '</p>';
-      if (p.note) html += '<p class="' + (p.precision === 'exact' ? 'site-note' : 'why-no-pin') + '">' + esc(p.note) + '</p>';
-      html += '<p class="where">Pin from: ' + (p.coord_source_url ? '<a href="' + esc(p.coord_source_url) + '" target="_blank" rel="noopener">' + esc(p.coord_source) + '</a>' : esc(p.coord_source)) + ' (' + p.lat.toFixed(4) + ', ' + p.lon.toFixed(4) + ').</p>';
+      if (p.within_id) evidence += '<p>Mapped under ' + placeButton(p.within_id) + '.</p>';
+    } else if (p.coord_source) {
+      evidence += '<p class="where">Location source: ' + (p.coord_source_url ? '<a href="' + esc(p.coord_source_url) + '" target="_blank" rel="noopener">' + esc(p.coord_source) + '</a>' : esc(p.coord_source)) + ' (' + p.lat.toFixed(4) + ', ' + p.lon.toFixed(4) + ').</p>';
     }
+    if (evidence) html += '<details class="place-evidence"><summary>Sources &amp; notes</summary>' + evidence + '</details>';
     if (p.children.length) {
       html += '<h3>Named here but not placed</h3><ul>' + p.children.map(function (id) { return '<li>' + placeButton(id) + '. ' + esc(places[id].note) + '</li>'; }).join('') + '</ul>';
     }
@@ -517,8 +519,9 @@
 
   function countyFocus(name) {
     var account = D.accounts[name], row = D.counties.filter(function (c) { return c.name === name; })[0];
-    var html = '<div class="focus-top"><span>' + plural(row.records, 'record') + ', ' + plural(row.places, 'place') + ' named</span><span><button type="button" class="linkish to-map" data-top="1">Back to the map</button> <button type="button" class="linkish" data-close="county">Close</button></span></div>';
-    html += '<h2>' + esc(name) + ' County</h2>';
+    var mapControl = LIST_ONLY ? '<a class="linkish to-map-view" href="' + esc(MAP_URL + hashFor(state)) + '">Map view</a>' : '<button type="button" class="linkish to-map" data-top="1">Back to the map</button>';
+    var html = '<div class="focus-top"><span>' + plural(row.records, 'record') + ', ' + plural(row.places, 'place') + ' named</span><span>' + mapControl + ' <button type="button" class="linkish" data-close="county">Close</button></span></div>';
+    html += '<h2 tabindex="-1">' + esc(name) + ' County</h2>';
     if (account) {
       var paras = account.paragraphs.map(function (text) {
         return '<p>' + esc(text).replace(/\[(\d+)\]/g, '<button type="button" class="cite" data-cite="$1" aria-label="Source $1">[$1]</button>') + '</p>';
@@ -587,6 +590,7 @@
     var active = [state.county, state.type, state.collection, state.precision].filter(Boolean).length;
     $('filter-count').textContent = active ? active + ' on' : '';
     $('clear').hidden = !(active || state.q || state.undated || state.from != null || state.place || state.record);
+    $('atlas-view').href = MAP_URL + (LIST_ONLY ? '' : '?nomap=1') + hashFor(state);
     $('q').value = state.q;
     $('f-county').value = state.county; $('f-type').value = state.type;
     $('f-collection').value = state.collection; $('f-precision').value = state.precision;
@@ -604,11 +608,14 @@
     if (change.record && !keepFilters) change = Object.assign({}, blank, change);
     setState(change, true);
     if (!FULL) return;
-    var target = change.record ? $('rec-' + change.record) : $('focus').firstChild ? $('focus') : $('panel');
-    if (!target) return;
+    var record = change.record && $('rec-' + change.record);
+    var detail = $('focus').querySelector('h2');
+    var target = record || (detail ? $('focus') : $('results-heading'));
+    var control = record ? record.querySelector('.rec-toggle') : detail || target;
+    control.focus({ preventScroll: true });
     var stacked = window.matchMedia('(max-width: 820px)').matches;
-    if (stacked) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    else if (change.record) target.scrollIntoView({ block: 'nearest' });
+    if (stacked) target.scrollIntoView({ block: 'start' });
+    else if (record) target.scrollIntoView({ block: 'nearest' });
     else $('panel').scrollTop = 0;
   }
 
@@ -629,9 +636,15 @@
     $('f-precision').addEventListener('change', function () { setState({ precision: this.value }); });
     var timer;
     $('q').addEventListener('input', function () { var value = this.value; clearTimeout(timer); timer = setTimeout(function () { setState({ q: value.trim() }); }, 160); });
+    $('atlas-search').addEventListener('submit', function (e) {
+      e.preventDefault();
+      clearTimeout(timer);
+      setState({ q: $('q').value.trim(), place: '', record: '' }, true);
+      $('results-heading').focus();
+      if (window.matchMedia('(max-width: 820px)').matches) $('results-heading').scrollIntoView({ block: 'start' });
+    });
     $('clear').addEventListener('click', function () { setState(Object.assign({}, blank), true); });
     $('tabs').addEventListener('click', function (e) { var b = e.target.closest('[data-tab]'); if (b) setState({ tab: b.dataset.tab }); });
-    if (window.matchMedia('(min-width: 821px)').matches) $('filters').open = true;
 
     $('panel').addEventListener('click', function (e) {
       var el = e.target.closest('[data-place],[data-county],[data-toggle],[data-close],[data-cite],[data-top]');
@@ -639,7 +652,10 @@
       if (el.dataset.top) { window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
       if (el.dataset.place) choose({ place: el.dataset.place, record: '' });
       else if (el.dataset.county) choose({ county: el.dataset.county, place: '', record: '' });
-      else if (el.dataset.close) setState(el.dataset.close === 'place' ? { place: '' } : { county: '' }, true);
+      else if (el.dataset.close) {
+        setState(el.dataset.close === 'place' ? { place: '' } : { county: '' }, true);
+        $('results-heading').focus();
+      }
       else if (el.dataset.cite) {
         var item = $('cite-' + el.dataset.cite);
         if (item) { item.closest('details').open = true; item.scrollIntoView({ block: 'nearest' }); item.classList.add('flash'); setTimeout(function () { item.classList.remove('flash'); }, 1600); }
@@ -655,7 +671,12 @@
     state = readHash();
     initTimeline();
     if (FULL) initControls();
-    try { initMap(); } catch (err) {
+    if (LIST_ONLY) {
+      root.classList.add('atlas-list-only');
+      $('atlas-view').textContent = 'Map view';
+      root.querySelector('[data-jump="atlas-map"]').hidden = true;
+    }
+    try { if (!LIST_ONLY) initMap(); } catch (err) {
       map = null;
       $('map-fail').hidden = false;
       if (window.console) console.warn('Map unavailable:', err);
@@ -687,8 +708,6 @@
       countyLayer.setStyle(countyStyle);
     });
     $('map-card').addEventListener('click', function (e) { if (e.target.closest('[data-close]')) setState({ place: '', county: '', record: '' }); });
-    var box = $('atlas-map').getBoundingClientRect();
-    if (FULL && box.width >= 640 && box.height >= 460) $('legend').open = true;
     function showRecord() { var el = state.record && FULL ? $('rec-' + state.record) : null; if (el) el.scrollIntoView({ block: 'nearest' }); }
     window.addEventListener('hashchange', function () { state = readHash(); render(); showRecord(); });
     window.addEventListener('popstate', function () { state = readHash(); render(); showRecord(); });

@@ -5,21 +5,23 @@
 :root {
   --forest: #19392b;
   --forest-2: #24503d;
-  --paper: #f4eddd;
-  --ivory: #fff9e9;
-  --wash: #ebe2cc;
+  --paper: #f7f5ee;
+  --ivory: #fffdf7;
+  --wash: #ebe7dc;
   --ink: #172e23;
   --shadow: #6b6149;
-  --rule: #c9bea7;
-  --link: #203e63;
+  --rule: #c8c3b5;
+  --link: #244b68;
   --moss: #557044;
   --brass: #c3ac72;
   --flag: #8a3b2a;
   --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
   --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
   --measure: 68ch;
+  --radius: 0.65rem;
+  --focus: #8b4e16;
   --masthead-h: 3.5rem;
-  color-scheme: light;
+  color-scheme: only light;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -39,7 +41,7 @@ img { max-width: 100%; height: auto; }
 a { color: var(--link); text-underline-offset: 0.16em; text-decoration-thickness: 0.06em; }
 a:hover { text-decoration-thickness: 0.12em; }
 
-:focus-visible { outline: 3px solid var(--brass); outline-offset: 2px; border-radius: 2px; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 2px; }
 
 h1, h2, h3, h4 { font-family: var(--serif); font-weight: 600; line-height: 1.2; color: var(--forest); text-wrap: balance; }
 h1 { font-size: clamp(1.75rem, 1.2rem + 2.2vw, 2.5rem); margin: 0 0 0.5rem; letter-spacing: -0.01em; }
@@ -81,6 +83,7 @@ small, .small { font-size: 0.875rem; }
   font: 500 0.9375rem/1.2 var(--sans); color: #e6dfc9; text-decoration: none;
   border-bottom: 2px solid transparent; white-space: nowrap;
 }
+.masthead :focus-visible { outline-color: var(--brass); outline-offset: -2px; }
 .masthead nav a:hover { color: #fff; }
 .masthead nav a[aria-current="page"] { color: #fff; border-bottom-color: var(--brass); }
 
@@ -91,19 +94,30 @@ small, .small { font-size: 0.875rem; }
   .masthead nav a { padding: 0.5rem 0.45rem; font-size: 0.875rem; }
 }
 
-/* On a phone the masthead scrolls away with the page and every link stays visible on two short rows. */
+.site-nav-phone { display: none; }
+
+/* Keep the masthead to one row on a phone. The native disclosure keeps every link reachable. */
 @media (max-width: 720px) {
   :root { --masthead-h: 0rem; }
-  .masthead { position: static; flex-direction: column; align-items: stretch; gap: 0; padding-top: 0.5rem; padding-bottom: 0.25rem; }
-  .masthead nav { overflow: visible; }
-  .masthead ul { width: auto; min-width: 0; justify-content: flex-start; flex-wrap: wrap; gap: 0; }
-  .masthead nav a { padding: 0.375rem 0.625rem 0.375rem 0; margin-right: 0.5rem; font-size: 0.9375rem; }
+  .masthead { position: static; justify-content: space-between; gap: 0.5rem; min-height: 3.5rem; padding-inline: 0.85rem; }
+  .masthead .site-nav-wide { display: none; }
+  .site-nav-phone { display: block; }
+  .site-nav-phone summary { cursor: pointer; padding: 0.7rem 0.65rem; font: 600 0.875rem/1.2 var(--sans); }
+  .masthead:has(.site-nav-phone[open]) { padding-bottom: 0.5rem; flex-wrap: wrap; }
+  .site-nav-phone[open] { flex: 1 0 100%; }
+  .site-nav-phone[open] summary { padding-inline-start: 0; }
+  .site-nav-phone nav { overflow: visible; }
+  .site-nav-phone ul { width: auto; min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.2rem; }
+  .site-nav-phone nav a { display: flex; align-items: center; min-height: 2.75rem; padding: 0.3rem 0.45rem; font-size: 0.875rem; }
 }
 
 /* ------------------------------------------------------------- pages */
 
 .page { max-width: 72rem; margin: 0 auto; padding: clamp(1.25rem, 3vw, 2.75rem) clamp(1rem, 4vw, 2.5rem) 4rem; }
 .page-head { margin-bottom: 1.75rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--rule); }
+.archive-kicker { margin: 0 0 0.65rem; color: var(--shadow); font: 650 0.75rem/1.4 var(--sans); letter-spacing: 0.1em; text-transform: uppercase; }
+.home-intro { border-bottom: 0; margin-bottom: clamp(1.5rem, 4vw, 3rem); }
+.home-intro h1 { max-width: 20ch; font-size: clamp(2rem, 1.1rem + 3.7vw, 4.25rem); line-height: 1.02; margin-bottom: 1rem; }
 .page-head .lede { max-width: var(--measure); margin: 0; font-size: 1.1875rem; line-height: 1.5; color: #2c4437; }
 .prose { max-width: var(--measure); }
 .prose > :first-child { margin-top: 0; }
@@ -178,17 +192,17 @@ details.fold > .fold-body { padding: 1rem; overflow-x: auto; }
 @media (max-width: 720px) { .prose table { display: block; width: max-content; max-width: 100%; overflow-x: auto; } }
 
 /* cards */
-.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1.25rem; margin: 0 0 2rem; padding: 0; list-style: none; }
-.card { display: flex; flex-direction: column; background: var(--ivory); border: 1px solid var(--rule); }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: 1.25rem; margin: 0 0 2rem; padding: 0; list-style: none; }
+.card { display: flex; flex-direction: column; min-width: 0; background: var(--ivory); border: 1px solid var(--rule); border-radius: var(--radius); }
 .card a { display: flex; flex-direction: column; height: 100%; color: inherit; text-decoration: none; }
 .card a:hover h3 { text-decoration: underline; }
-.card .thumb { aspect-ratio: 4 / 3; background: var(--wash); overflow: hidden; }
+.card .thumb { border-radius: var(--radius) var(--radius) 0 0; aspect-ratio: 4 / 3; background: var(--wash); overflow: hidden; }
 .card .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.card .body { padding: 0.75rem 0.875rem 0.875rem; }
+.card .body { padding: 1rem; overflow-wrap: anywhere; }
 .card h3 { margin: 0 0 0.35rem; font-size: 1rem; line-height: 1.3; }
 .card p { margin: 0; font: 0.8125rem/1.45 var(--sans); color: #3d4f43; }
 .card .meta { margin-top: 0.4rem; font: 0.75rem/1.4 var(--sans); color: var(--shadow); }
-.cards.feature { grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); }
+.cards.feature { grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
 .cards.feature .card h3 { font-size: 1.1875rem; }
 .cards.feature .card p { font-size: 0.9375rem; }
 

@@ -5,16 +5,17 @@ description: Records of New York's school districts from the 1810s to the 1950s,
 atlas: true
 ---
 <div class="page">
-  <header class="page-head">
+  <header class="page-head home-intro">
+    <p class="archive-kicker">New York State · 1810s–1950s</p>
     <h1>How New York's school districts were made, merged and remembered</h1>
     <p class="lede">District minutes, a state register of consolidations, teachers' association papers and local histories from the 1810s to the 1950s. Each record is tied to the town or village it names, as closely as the evidence allows.</p>
   </header>
 
   <section aria-labelledby="home-map">
     <h2 id="home-map" style="margin-top:0">Start with a place</h2>
-    <p class="prose">Choose a pin or a county. Drag the red handles on the date strip to narrow the years; the pins change with it.</p>
+    <p class="prose">Choose a pin or county to see what the archive holds. Select a period or enter a range of years to narrow the map.</p>
     {% include atlas-app.html mode="compact" %}
-    <p style="margin-top:1rem"><a class="btn" href="{{ '/map/' | relative_url }}">Open the full map and list</a>
+    <p style="margin-top:1rem"><a class="btn" href="{{ '/map/' | relative_url }}">Open map and records</a>
       <a class="btn quiet" href="{{ '/timeline/' | relative_url }}">Read the timeline essay</a></p>
   </section>
 

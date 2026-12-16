@@ -384,7 +384,7 @@ where each coordinate comes from. `dev/leaflet/archive-map.html` is the earlier 
 ### In Progress
 <!-- Move items here when actively working on them -->
 
-- Pre-deployment QA and GitHub Pages push for the unified atlas, December 2026 archival reconciliation, and site styling refresh on `main`.
+- Reconcile the remaining historical inventory against the deployed atlas. Verify the revised map and timeline on a physical phone after the visual refresh deploys.
 
 ### Backlog
 
@@ -421,6 +421,8 @@ where each coordinate comes from. `dev/leaflet/archive-map.html` is the earlier 
 ---
 
 ### Done
+
+- Dec. 12: implemented a shared visual refresh and search-first map layout. Jekyll build and desktop/mobile browser checks passed; publication is a separate step.
 
 #### 2026-12-09 — Archival Reconciliation, Verified Exact Sites & Site Refresh
 
