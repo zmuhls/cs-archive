@@ -412,15 +412,24 @@ where each coordinate comes from. `dev/leaflet/archive-map.html` is the earlier 
 
 #### Map and records, release 2
 
-- Import the rest of the B0494 register entries (only the 61 scan-verified cases are records now; the other pages are indexed by county).
+- Import the rest of the B0494 register entries (only the 61 scan-verified cases plus targeted county entries are records now; the other pages are indexed by county).
 - Add NYSTA membership rolls and the district notecards as place mentions, in batches that can be audited.
-- Confirm additional building sites beyond the 6 verified `exact` pins (Lenox District No. 4, Clarkson Academy, Sterling District No. 5 / No. 16, Rhinebeck 16 Oak St, Rhinebeck 6 Mulberry St, and Greene 10 N Canal St): Wheatland No. 10, Greene 1941 auditorium, Clarkson District 4, Guilderland District 7 (original 1879 lot), Rhinebeck MRA schoolhouses, and 36 open questions in `atlas/data/leads.csv`.
-- Read remaining item pages against their photographs and fill the reviewed-transcript slot (20 items checked against photographs on 2026-12-09; 59 unchecked-only auto-flagged repetition items remain).
+- Confirm additional building sites beyond the 7 verified `exact` pins (Lenox District No. 4, Clarkson Academy, Sterling District No. 5 / No. 16, Rhinebeck 16 Oak St, Rhinebeck 6 Mulberry St, Rhinebeck Stone Church 6987 Route 9, and Greene 10 N Canal St): Wheatland No. 10, Greene 1941 auditorium, Clarkson District 4, Guilderland District 7 (original 1879 lot), Rhinebeck Hook & Ellerslie schoolhouses (`approximate`), Colonie Roessleville School (Stop 28), Jericho School House, and 37 open questions in `atlas/data/leads.csv`.
+- Read remaining item pages against their photographs and fill the reviewed-transcript slot (27 items checked against photographs through 2026-12-17; 57 unchecked-only auto-flagged repetition items remain).
 - South Kortright and the notecard collection pages hold two machine readings of every page; pick or merge.
 
 ---
 
 ### Done
+
+#### 2026-12-17 — Rhinebeck MRA, Colonie UFSD No. 2, Gates District No. 3 & Bethlehem/Jericho Batch
+
+- Verified **Stone Church / St. Peter's Lutheran Schoolhouse** (`6987 Route 9`, `dutchess-rhinebeck-stone-church-schoolhouse`, NRIS `#75001182` `Original Site` checked + SHPO `90NR00328` + `DUTC047448`) as the archive's 7th `exact` site; added **Hook Schoolhouse** (`543 River Rd`) and **Ellerslie / Morton Schoolhouse** (`383 Morton Rd`) as `approximate` only (`#79001571` left `ORIGINAL SITE`/`MOVED` blank), keeping their construction-date conflicts and narrowing `dutchess-rhinebeck-mra-schoolhouses` in `leads.csv`.
+- Photo-verified 7 archival items (`S0067`, `S0067-002`, `S0068_1`, `S0068-002`, `S0068_3`, `S0068_005`, `S0071_2`), adding 10 rows to `item-flags.csv` and updating `item-places.csv`:
+  - Resolved `albany-colonie2-1930-minutes` across `S0068_1`–`S0068_005` (Colonie District No. 2 / Roessleville School, Stop 28 Schenectady Rd; Feb.–Apr. 1930, 306–202 UFSD vote Mar. 21, 1930; plus 1948–49 South Colonie CSD No. 1 Master Plan corroboration) and narrowed to `albany-colonie2-roessleville-site`.
+  - Corrected `S0067-002` (Dec. 31, 1923 Bethlehem UFSD No. 10 designation by `E. E. Richmond`, not 1932 / Richardson) and `S0067` (Mar. 10, 1947 nine-district meeting verification certificate at Jericho School House across Bethlehem, Coeymans, and New Scotland), adding `albany-jericho-schoolhouse` (`unresolved`) and `albany-jericho-1947-centralization`.
+  - Verified `S0071_2` (15-item objectors' exhibit index, April 28, 1950 meeting & 1927–1948 exhibits) and reconciled Gates District No. 3 with B0494 PDF pp. 95–96 (`1946-03-18` UFSD No. 1; `1950-04-01` order / `1950-07-01` effective) and NYSED 1958 Master Plan p. 411 (`1955-11-17` designation / `1955-12-08` vote for Gates–Chili CSD No. 1).
+- Updated `Albany`, `Dutchess`, and `Monroe` in `county-accounts.json` and `mentions-accounts.csv`. Rebuilt `_data/atlas.json` (725 KB) and `assets/atlas/geo.js` (36 KB) with zero problems: **312 records**, **308 places** (`7 exact`, `6 approximate`, `118 locality`, `169 town`, `8 unresolved`), **62 county accounts** (225 sources), **77 of 313 items linked**, **84 flagged items** (27 photo-verified across 33 rows), **37 leads**.
 
 #### 2026-12-09 — Archival Reconciliation, Verified Exact Sites & Site Refresh
 

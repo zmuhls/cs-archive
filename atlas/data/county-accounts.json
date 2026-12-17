@@ -2,7 +2,8 @@
  "Albany": {
   "paragraphs": [
    "Albany County’s records show how city schools, rural districts and teacher training coexisted. In Albany city, a county history describes the 1838 construction of eight school buildings, yet says their capacity and the earlier buildings together fell well short of the school-age population. An 1844 law provided for an elected city Board of Education. A contemporary geographical history reported that county schools taught about 14,600 children in 1845 and that district libraries held about 29,000 volumes. The state’s first normal school, established in Albany in 1844, trained teachers for common schools.",
-   "North of the city, Green Island was originally Watervliet District 23. On November 17, 1854, its residents voted to form a union free school district and elected a board."
+   "North of the city, Green Island was originally Watervliet District 23. On November 17, 1854, its residents voted to form a union free school district and elected a board.",
+   "Twentieth-century NYSA Series B0554-82 papers document rural and suburban district reorganizations across Colonie, Bethlehem, Coeymans, and New Scotland. In Colonie Common School District No. 2 (Roessleville School, Stop 28 Schenectady Road, distinct from Maywood School at 1979 Central Ave), 28 voters petitioned on February 11, 1930, Clerk O. D. Kairnes issued notice on February 21, and a March 21, 1930 special meeting adopted union free school status 306–202 (minutes sworn April 1; petition stamped received by NYSED April 9). [7] The 1958 state Master Plan records UF 2 Colonie entering Colonie Central School District No. 1 (South Colonie) on a December 20, 1948 designation and February 5, 1949 vote (1,083 for, 680 against, 2 blank or void), operating in 1949–50. [5] [6] South of Albany, an archival copy dated December 31, 1923 records District Superintendent E. E. Richmond designating Bethlehem Common School District No. 10 as Union Free School District No. 10, and a March 1947 sworn certificate documents a March 10, 1947 meeting at Jericho School House of voters from nine districts across Bethlehem, Coeymans, and New Scotland. [7]"
   ],
   "sources": [
    {
@@ -24,6 +25,21 @@
     "locator": "Green Island, printed p. 431, November 17, 1854 meeting",
     "title": "Parker, Landmarks of Albany County (1897), Green Island",
     "url": "https://ldsgenealogy.com/NY/books/Landmarks-of-Albany-County-New-York-part-44.htm"
+   },
+   {
+    "locator": "printed p. 23 / PDF p. 25, Colonie CSD No. 1 (South Colonie)",
+    "title": "NYSED Master Plan for School District Reorganization, 1958",
+    "url": "https://www.p12.nysed.gov/mgtserv/sch_dist_org/docs/Master_Plan_For_School_District_Reorganization_Volume1.pdf#page=25"
+   },
+   {
+    "locator": "Six predecessor areas including Roessleville",
+    "title": "South Colonie Central School District: District History",
+    "url": "https://www.southcolonieschools.org/43903_2"
+   },
+   {
+    "locator": "Series B0554 finding aid (Box 13 Folder 44, Colonie UFSD #2; Bethlehem #10 and Jericho 9-district records)",
+    "title": "New York State Archives Series B0554 finding aid",
+    "url": "https://iarchives.nysed.gov/xtf/view?docId=ead/findingaids/B0554.xml"
    }
   ]
  },
@@ -317,7 +333,8 @@
  },
  "Dutchess": {
   "paragraphs": [
-   "Rhinebeck's district organization and its school buildings followed different timelines. The state ledger records the boundaries for Rhinebeck’s central district on June 11, 1941, a district meeting on June 27, and formal designation on September 15. [1] The 1958 state plan reports 764 votes for and 231 against, and says the district began operating in 1941–42; it is a later state compilation, not the signed election return. [2] A village-commissioned historic assessment describes the 1939 fire that destroyed the older wing of the Mulberry Street school, and reports that after a new school opened in 1952 the Mulberry Street building continued to serve lower elementary grades. [3] Separately, the Rhinebeck Historical Society identifies a series of schoolhouse photographs as taken in July 1941 and says the one-room schools had closed by the end of the 1950s. [4] Those accounts do not prove any particular school's exact closing date, the 1941 meeting venue, or a connection between a pictured building and a numbered legal district."
+   "Rhinebeck's district organization and its school buildings followed different timelines. The state ledger records the boundaries for Rhinebeck’s central district on June 11, 1941, a district meeting on June 27, and formal designation on September 15. [1] The 1958 state plan reports 764 votes for and 231 against, and says the district began operating in 1941–42; it is a later state compilation, not the signed election return. [2] A village-commissioned historic assessment describes the 1939 fire that destroyed the older wing of the Mulberry Street school, and reports that after a new school opened in 1952 the Mulberry Street building continued to serve lower elementary grades. [3] Separately, the Rhinebeck Historical Society identifies a series of schoolhouse photographs as taken in July 1941 and says the one-room schools had closed by the end of the 1950s. [4] Those accounts do not prove any particular school's exact closing date, the 1941 meeting venue, or a connection between a pictured building and a numbered legal district.",
+   "National Register and SHPO records separate verified unmoved Rhinebeck schoolhouse sites from candidates that still lack original-site confirmation. Outside the village, NRIS #75001182 explicitly checks Original Site (not moved) for the ca. 1833 Stone Church / St. Peter’s Lutheran Schoolhouse at 6987 Route 9 (later reused as a museum by 1975), joining the verified village buildings at 16 Oak Street and 6 Mulberry Street. [5] By contrast, the Sixteen Mile Historic District form (NRIS #79001571) left both ORIGINAL SITE and MOVED blank for Hook Schoolhouse (543 River Rd, dated ca. 1877 in the 1987 Rhinebeck MRA vs. 1887 in NRIS #79001571 and SHPO USN 02716.000868, remodeled into apartments ca. 1975) and Ellerslie / Morton Schoolhouse (383 Morton Rd, ca. 1860 replacement after an earlier building burned vs. an 1840s local tradition), so both remain at approximate rooftop coordinates pending deeds or inventory forms. [6] [7]"
   ],
   "sources": [
    {
@@ -339,6 +356,21 @@
     "locator": "one-room schoolhouse photographs and captions",
     "title": "Rhinebeck Historical Society, From the Archives, May 2026",
     "url": "https://starrlibrary.org/from-the-archives-may-2026/"
+   },
+   {
+    "locator": "p. 2 (Original Site checked), Stone Church Schoolhouse",
+    "title": "National Register of Historic Places, NRIS #75001182",
+    "url": "https://npgallery.nps.gov/AssetDetail/NRIS/75001182"
+   },
+   {
+    "locator": "pp. 2, 30, 37 (027-16-0012 Hook; 027-16-0050 Ellerslie)",
+    "title": "National Register of Historic Places, Sixteen Mile HD (NRIS #79001571)",
+    "url": "https://npgallery.nps.gov/AssetDetail/NRIS/79001571"
+   },
+   {
+    "locator": "pp. 9, 13, 46, Hook and Ellerslie schoolhouses",
+    "title": "National Register of Historic Places, Rhinebeck MRA (1987)",
+    "url": "https://npgallery.nps.gov/AssetDetail/1b0940e1-be51-40c7-b776-4b9f75658104"
    }
   ]
  },
@@ -646,7 +678,8 @@
    "Wheatland District No. 10 (North Road): George E. Slocum’s later history gives two dates for the division. His account on pages 102–103 expressly dates it to 1843; on page 55 he places it two years after the 1842 construction of the Scottsville school, implying 1844. The accounts agree that the western portion went to the Garbutt district and the eastern portion to Scottsville District No. 1. Slocum reports that the east portion included the old schoolhouse and that its bricks were reused in the 1844 Scottsville addition. The addition is a separate event from the legal division. Neither account establishes a surveyed boundary or a precise schoolhouse location. [4] [5]",
    "Why the dates may differ: the contemporary state digest explains that if trustees did not consent to an alteration, the existing districts continued unchanged until three months after written notice was served. The law directed the town clerk to record the superintendent’s proceedings. A late-1843 order could therefore have taken effect in 1844, but no order, consent or notice for No. 10 has been verified. Both dates remain in view without assigning either to a specific legal step. [6] In Williams v. Larkin (1846), a different case, the court held that one transfer took effect immediately with trustee consent and noted that two transfers ordered together could take effect at different times. Check consent or notice separately for the Garbutt and Scottsville transfers. [11]",
    "Primary findings in Wheatland School Papers, vol. 22: PDF pp. 342–345 establish that District No. 10 was a joint Wheatland and Chili district (17 children taught, 13 from Wheatland and 4 from Chili) with its schoolhouse in Wheatland, per the trustees’ report dated January 1, 1843 and endorsed as filed February 21, 1843; the report does not give the split date or parcel. PDF pp. 415–417 document joint Wheatland and Le Roy District No. 9 (trustees’ report dated January 1, 1844, schoolhouse on the Wheatland side, parcel unknown). PDF pp. 409–413 preserve a separate boundary alteration—the Almond Skinner farm transfer from District 5 to District 7—with district consents dated December 16, 1844 and the town superintendent’s signed order dated December 23, 1844; this same-town case illustrates distinct consent and order dates without dating the No. 10 split. [7]",
-   "Remaining local records and earlier Wheatland schoolhouse leads: compare Garbutt and Scottsville trustees’ reports in vol. 22 (1843 section, PDF pp. 290–356; 1844 section, pp. 358–419), the 1834–1860 supervisors’ book, and the 1842–1843 town audits; the District No. 1 attendance register for 1850–1854 is a later operating record, not proof of the split date. [7] [8] [9] Earlier Wheatland schoolhouses documented in Slocum and local histories—Belcoda’s 1811 log schoolhouse, Garbutt’s 1813 crossroads and cemetery-hill buildings, Scottsville’s Rochester Street schoolhouse, the 1824 Scottsville Academy, and the District 1 brick schoolhouse on East Third Street—remain at locality level pending deeds or period maps. [4] [5] [12] A separate later case is Scottsville’s contested 1868 annexation of District No. 2 and the 1869 Brown’s Avenue building (check Wheatland School Papers, vol. 24). [5] [10]"
+   "Remaining local records and earlier Wheatland schoolhouse leads: compare Garbutt and Scottsville trustees’ reports in vol. 22 (1843 section, PDF pp. 290–356; 1844 section, pp. 358–419), the 1834–1860 supervisors’ book, and the 1842–1843 town audits; the District No. 1 attendance register for 1850–1854 is a later operating record, not proof of the split date. [7] [8] [9] Earlier Wheatland schoolhouses documented in Slocum and local histories—Belcoda’s 1811 log schoolhouse, Garbutt’s 1813 crossroads and cemetery-hill buildings, Scottsville’s Rochester Street schoolhouse, the 1824 Scottsville Academy, and the District 1 brick schoolhouse on East Third Street—remain at locality level pending deeds or period maps. [4] [5] [12] A separate later case is Scottsville’s contested 1868 annexation of District No. 2 and the 1869 Brown’s Avenue building (check Wheatland School Papers, vol. 24). [5] [10]",
+   "Gates and Chili consolidation sequence: the state district register records an organizing meeting for Union Free School District No. 1, Towns of Gates and Chili, on March 18, 1946, [13] and then records the consolidation of Common School District No. 3, Town of Gates, with UFSD No. 1 under an April 1, 1950 order, ‘to take effect 1 July 1950.’ [14] Contested objectors’ filings in NYSA Series B0554-82, Box 13, Folder 10 preserve a 15-item exhibit index (S0071_2) citing an April 28, 1950 district meeting, 1928–1931 City of Rochester outside-city school surveys and Board of Education resolution, and August 1927 and January 1948 Town of Gates maps showing District No. 3’s exclusion. [16] By 1955, the 1958 NYSED Master Plan records Gates–Chili Central School District No. 1—designated November 17, 1955 and approved December 8, 1955 (1,680 for, 411 against, 4 blank or void), operating in 1956–57—absorbing UF 1 Gates & Chili without listing Common District No. 3 separately. [15]"
   ],
   "sources": [
    {
@@ -708,6 +741,26 @@
     "title": "Mendon-Honeoye Falls-Lima Sentinel, June 18, 2020 (reprinting Garbutt local history)",
     "url": "https://mhflsentinel.com/wp-content/uploads/2020/06/2020.06.18.indd-pages-1-16-final-color.pdf#page=16",
     "locator": "P. 16, 1813 Garbutt crossroads schoolhouse lead"
+   },
+   {
+    "title": "NYS Archives B0494, Monroe (UFSD No. 1, Gates and Chili)",
+    "url": "https://media.githubusercontent.com/media/zmuhls/cs-archive/main/raw/scans/NYS%20Archives/B0494/District-Consolidation-Data_100-116.pdf#page=95",
+    "locator": "PDF p. 95, folio 175, March 18, 1946 organizing meeting"
+   },
+   {
+    "title": "NYS Archives B0494, Monroe (Gates District No. 3 consolidation)",
+    "url": "https://media.githubusercontent.com/media/zmuhls/cs-archive/main/raw/scans/NYS%20Archives/B0494/District-Consolidation-Data_100-116.pdf#page=96",
+    "locator": "PDF p. 96, folio 178, April 1, 1950 order / effective July 1, 1950"
+   },
+   {
+    "title": "NYSED Master Plan for School District Reorganization, 1958",
+    "url": "https://www.p12.nysed.gov/mgtserv/sch_dist_org/docs/Master_Plan_For_School_District_Reorganization_Volume1.pdf#page=413",
+    "locator": "printed p. 411 / PDF p. 413, Gates–Chili CSD No. 1"
+   },
+   {
+    "title": "New York State Archives Series B0554 finding aid",
+    "url": "https://iarchives.nysed.gov/xtf/view?docId=ead/findingaids/B0554.xml",
+    "locator": "Series B0554-82, Box 13, Folder 10 (Gates and Chili objectors' documents)"
    }
   ]
  },
