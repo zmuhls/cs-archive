@@ -414,14 +414,15 @@ where each coordinate comes from. `dev/leaflet/archive-map.html` is the earlier 
 
 - Import the rest of the B0494 register entries (only the 61 scan-verified cases are records now; the other pages are indexed by county).
 - Add NYSTA membership rolls and the district notecards as place mentions, in batches that can be audited.
-- Confirm additional building sites beyond the 6 verified `exact` pins (Lenox District No. 4, Clarkson Academy, Sterling District No. 5 / No. 16, Rhinebeck 16 Oak St, Rhinebeck 6 Mulberry St, and Greene 10 N Canal St): Wheatland No. 10, Greene 1941 auditorium, Clarkson District 4, Guilderland District 7 (original 1879 lot), Rhinebeck MRA schoolhouses, and 36 open questions in `atlas/data/leads.csv`.
-- Read remaining item pages against their photographs and fill the reviewed-transcript slot (20 items checked against photographs on 2026-12-09; 59 unchecked-only auto-flagged repetition items remain).
+- Confirm additional building sites beyond the 7 verified `exact` pins (Lenox District No. 4, Clarkson Academy, Sterling District No. 5 / No. 16, Rhinebeck 16 Oak St, Rhinebeck 6 Mulberry St, Rhinebeck 383 Morton Rd Ellerslie / Morton Schoolhouse, and Greene 10 N Canal St): Wheatland No. 10, Greene 1941 auditorium, Clarkson District 4, Guilderland District 7 (original 1879 lot), Rhinebeck Hook & St. Peter's schoolhouses, Colonie Roessleville School (`1237 Central Ave`), Jericho School House (Bethlehem), and 37 open questions in `atlas/data/leads.csv`.
+- Read remaining item pages against their photographs and fill the reviewed-transcript slot (26 items checked against photographs across 34 rows as of 2026-12-20; 57 unchecked-only auto-flagged repetition items remain).
 - South Kortright and the notecard collection pages hold two machine readings of every page; pick or merge.
 
 ---
 
 ### Done
 
+- Dec. 20: Colonie, Gates, and Rhinebeck MRA batch (`batch/2026-12-20-colonie-gates-rhinebeck`): added 1 NRHP + NYS SAM `exact` site (`dutchess-rhinebeck-ellerslie-schoolhouse`, 383 Morton Rd, NRIS #79001571 & #90002219), 3 `approximate` sites (`dutchess-rhinebeck-hook-schoolhouse`, `dutchess-rhinebeck-st-peters-schoolhouse`, `albany-colonie-roessleville-school`), and 1 `unresolved` site (`albany-bethlehem-jericho-schoolhouse`); photo-verified 6 archival items (`S0068_1`, `S0068-002`, `S0068_3`, `S0068_005`, `S0071_2`, `S0067`), added 6 records to `records-2026-12.json`, updated `Albany`/`Dutchess`/`Monroe` in `county-accounts.json`, and updated `leads.csv`. Rebuilt `_data/atlas.json` (714 KB) and `assets/atlas/geo.js` (36 KB) with 0 problems (**307 records**, **309 places** [`7 exact`, `7 approximate`, `118 locality`, `169 town`, `8 unresolved`], **77 of 313 items linked**, **83 flagged items** [26 photo-verified], **37 leads**).
 - Dec. 12: implemented a shared visual refresh and search-first map layout. Jekyll build and desktop/mobile browser checks passed; publication is a separate step.
 
 #### 2026-12-09 — Archival Reconciliation, Verified Exact Sites & Site Refresh
