@@ -414,14 +414,15 @@ where each coordinate comes from. `dev/leaflet/archive-map.html` is the earlier 
 
 - Import the rest of the B0494 register entries (only the 61 scan-verified cases are records now; the other pages are indexed by county).
 - Add NYSTA membership rolls and the district notecards as place mentions, in batches that can be audited.
-- Confirm additional building sites beyond the 6 verified `exact` pins (Lenox District No. 4, Clarkson Academy, Sterling District No. 5 / No. 16, Rhinebeck 16 Oak St, Rhinebeck 6 Mulberry St, and Greene 10 N Canal St): Wheatland No. 10, Greene 1941 auditorium, Clarkson District 4, Guilderland District 7 (original 1879 lot), Rhinebeck MRA schoolhouses, and 36 open questions in `atlas/data/leads.csv`.
-- Read remaining item pages against their photographs and fill the reviewed-transcript slot (20 items checked against photographs on 2026-12-09; 59 unchecked-only auto-flagged repetition items remain).
+- Confirm additional building sites beyond the 8 verified `exact` pins (Lenox District No. 4, Clarkson Academy, Sterling District No. 5 / No. 16, Rhinebeck 16 Oak St, Rhinebeck 6 Mulberry St, Greene 10 N Canal St, Rhinebeck Hook Schoolhouse at 543 River Rd, and Rhinebeck Ellerslie / Morton Schoolhouse at 383 Morton Rd): Wheatland No. 10, Greene 1941 auditorium, Clarkson District 4, Guilderland District 7 (original 1879 lot), Rhinebeck Stone Church Schoolhouse (`NRIS #75001182`, currently `approximate`), and 35 open questions in `atlas/data/leads.csv`.
+- Read remaining item pages against their photographs and fill the reviewed-transcript slot (27 items checked against photographs through 2026-12-22; 57 unchecked-only auto-flagged repetition items remain).
 - South Kortright and the notecard collection pages hold two machine readings of every page; pick or merge.
 
 ---
 
 ### Done
 
+- Dec. 22 (`batch/2026-12-22-colonie-gates-rhinebeck`): verified 2 additional NRHP + NYS SAM `exact` Rhinebeck MRA schoolhouses (`dutchess-rhinebeck-hook-schoolhouse`, `dutchess-rhinebeck-ellerslie-schoolhouse`) plus `approximate` St. Peter's Lutheran / Stone Church Schoolhouse (`dutchess-rhinebeck-stonechurch-schoolhouse`, `NRIS #75001182`); photo-verified 7 archival items (`S0067`, `S0067-002`, `S0068_1`, `S0068-002`, `S0068_3`, `S0068_005`, `S0071_2`), adding 12 `item-flags.csv` rows and +13 net `item-places.csv` rows; added 4 archival records (`albany-bethlehem-jericho-1947-b0554`, `albany-bethlehem10-1923-b0554`, `albany-colonie2-1930-ufsd`, `monroe-gates3-1950-annexation`) and 3 Rhinebeck MRA records, enriched Albany/Monroe/Dutchess county accounts, retired 2 resolved leads, narrowed `dutchess-rhinebeck-mra-schoolhouses`, and added `albany-bethlehem-jericho-1947`. Rebuilt `_data/atlas.json` (715 KB) and `assets/atlas/geo.js` (36 KB) with zero problems: **308 records**, **307 places** (`8 exact`, `5 approximate`, `118 locality`, `169 town`, `7 unresolved`), **62 county accounts** (226 sources), **77 of 313 items linked**, **84 flagged items** (27 photo-verified across 35 rows), **35 leads**.
 - Dec. 12: implemented a shared visual refresh and search-first map layout. Jekyll build and desktop/mobile browser checks passed; publication is a separate step.
 
 #### 2026-12-09 — Archival Reconciliation, Verified Exact Sites & Site Refresh
