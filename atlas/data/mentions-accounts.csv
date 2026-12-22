@@ -1,6 +1,9 @@
 account,as_written,place,county,level,role
 Albany,Albany city,Albany,Albany,locality,named in county account
+Albany,Bethlehem,Bethlehem,Albany,town,named in county account
+Albany,Colonie,Colonie,Albany,town,named in county account
 Albany,Green Island,Green Island,Albany,locality,named in county account
+Albany,Roessleville,Roessleville,Albany,locality,named in county account
 Albany,Watervliet,Watervliet,Albany,locality,named in county account
 Allegany,Black Creek,Black Creek,Allegany,locality,named in county account
 Allegany,Cuba,Cuba,Allegany,town,named in county account
@@ -30,7 +33,10 @@ Cortland,Cincinnatus,Cincinnatus,Cortland,town,named in county account
 Delaware,Colchester,Colchester,Delaware,town,named in county account
 Delaware,Corbett,Corbett,Delaware,locality,named in county account
 Delaware,Downsville,Downsville,Delaware,locality,named in county account
+Dutchess,Ellerslie / Morton Schoolhouse,dutchess-rhinebeck-ellerslie-schoolhouse,,site,verified schoolhouse named in county account
+Dutchess,Hook Schoolhouse,dutchess-rhinebeck-hook-schoolhouse,,site,verified schoolhouse named in county account
 Dutchess,Rhinebeck,Rhinebeck,Dutchess,town,named in county account
+Dutchess,St. Peter's Lutheran / Stone Church Schoolhouse,dutchess-rhinebeck-stonechurch-schoolhouse,,site,approximate schoolhouse named in county account
 Erie,Amherst,Amherst,Erie,town,named in county account
 Erie,Clarence,Clarence,Erie,town,named in county account
 Erie,Harris Hill,Harris Hill,Erie,locality,named in county account
@@ -63,9 +69,11 @@ Monroe,Clarkson,Clarkson,Monroe,town,named in county account
 Monroe,Clarkson Academy,monroe-clarkson-academy-site,,site,verified school building named in county account
 Monroe,District No. 10 (North Road),monroe-wheatland10-schoolhouse,,unresolved,schoolhouse named in county account
 Monroe,Garbutt,Garbutt,Monroe,locality,named in county account
+Monroe,Gates,Gates,Monroe,town,named in county account
 Monroe,Hamlin,Hamlin,Monroe,town,named in county account
 Monroe,Kendall,Kendall,Orleans,town,named in county account (district crossed the county line)
 Monroe,Le Roy,Le Roy,Genesee,town,named in county account (joint district crossed the county line)
+Monroe,Rochester,Rochester,Monroe,locality,named in county account
 Monroe,Scottsville,Scottsville,Monroe,locality,named in county account
 Monroe,Wheatland,Wheatland,Monroe,town,named in county account
 Montgomery,Fonda,Fonda,Montgomery,locality,named in county account

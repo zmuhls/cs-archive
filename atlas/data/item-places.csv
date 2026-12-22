@@ -77,12 +77,24 @@ S0066-002,"Albany, New York",Albany,Albany,locality,place printed on or assigned
 S0066-04,"School District #1, Town of Scio, County of Allegany",Scio,Allegany,town,district territory,"Checked against IMG_3871.jpeg (NYSA Series B0554-82, Box 13, Folder 50); machine label misread Allegany County, N.Y. as Allegany County, Maryland."
 S0066_001,"District No. 1, Town of Scio, Allegany County",Scio,Allegany,town,district territory,"Checked against IMG_3868.jpeg (NYSA Series B0554-82, Box 13, Folder 50); machine label misread Allegany County as Hagerty County."
 S0066_3,"Allegany County, New York",,Allegany,county,place printed on or assigned to the item,
-S0067,"Albany, New York",Albany,Albany,locality,place printed on or assigned to the item,
-S0067-002,Albany County,,Albany,county,place printed on or assigned to the item,
-S0068-002,"Albany, New York",Albany,Albany,locality,place printed on or assigned to the item,
-S0068_1,Albany County,,Albany,county,place printed on or assigned to the item,
-S0068_3,"Union Free School, Colonie, Albany County",Colonie,Albany,town,district,
+S0067,"Towns of Bethlehem and New Scotland (Jericho School House meeting; Districts No. 1, 2, 3, 4, 5, 6)",Bethlehem,Albany,town,meeting place and district territory,"Checked against IMG_3873.jpeg: March 10, 1947 meeting at Jericho School House of nine districts; replaces mislabeled City of Albany."
+S0067,"Towns of Coeymans, Bethlehem, and New Scotland (Districts No. 2, 3, 6, 16)",Coeymans,Albany,town,district territory,"Checked against IMG_3873.jpeg: Coeymans districts named in March 10, 1947 certificate."
+S0067,"Towns of New Scotland, Bethlehem, and Coeymans (Districts No. 5, 6, 16)",New Scotland,Albany,town,district territory,"Checked against IMG_3873.jpeg: New Scotland districts named in March 10, 1947 certificate."
+S0067,Feura Bush School District No. 5,Feura Bush,Albany,locality,district locality named,"Checked against IMG_3873.jpeg (GNIS Albany County verified)."
+S0067,Callanans Corners School District No. 6,Callanans Corners,Albany,locality,district locality named,"Checked against IMG_3873.jpeg (GNIS Albany County verified)."
+S0067,South Bethlehem School District No. 3,South Bethlehem,Albany,locality,district locality named,"Checked against IMG_3873.jpeg (GNIS Albany County verified)."
+S0067,Selkirk School District No. 2,Selkirk,Albany,locality,district locality named,"Checked against IMG_3873.jpeg (GNIS Albany County verified; sheet spells 'Coeymand')."
+S0067,Cedar Hill School District No. 1,Cedar Hill,Albany,locality,district locality named,"Checked against IMG_3873.jpeg (GNIS Albany County verified)."
+S0067-002,"Common / Union Free School District No. 10, Town of Bethlehem, County of Albany",Bethlehem,Albany,town,district territory,"Checked against IMG_3874.jpeg: Dec. 31, 1923 designation order under Education Law § 145 signed by District Superintendent E. E. Richmond."
+S0067-002,"First Supervisory District of Albany County (Town of Coeymans)",Coeymans,Albany,town,supervisory district component,"Checked against IMG_3874.jpeg: First Supervisory District comprises Bethlehem, Coeymans, and New Scotland."
+S0067-002,"First Supervisory District of Albany County (Town of New Scotland)",New Scotland,Albany,town,supervisory district component,"Checked against IMG_3874.jpeg: First Supervisory District comprises Bethlehem, Coeymans, and New Scotland."
+S0068-002,"Common School District No. 2, Town of Colonie, County of Albany",Colonie,Albany,town,district territory,"Checked against IMG_3876.jpeg (NYSA B0554-82 [tab B0544-82], Box 13, Folder 44): Feb. 21, 1930 notice of March 21, 1930 special meeting."
+S0068-002,"ROESSLEVILLE SCHOOL (Stop 28 Schenectady Road)",Roessleville,Albany,locality,meeting place,"Checked against IMG_3876.jpeg: notice issued on Roessleville School letterhead for special meeting in the school auditorium."
+S0068-002,"Albany New York (Stop 28 Schenectady Road postal address)",Albany,Albany,locality,postal address on notice,"Checked against IMG_3876.jpeg: mailing address on Roessleville School letterhead, not the town of jurisdiction."
+S0068_1,"Common School District No. 2, Town of Colonie, County of Albany (2-Colonie Union Free School)",Colonie,Albany,town,district territory,"Checked against IMG_3875.jpeg (NYSA B0554-82 [tab B0544-82], Box 13, Folder 44): Feb. 11, 1930 voters' § 141 conversion petition, stamped received April 9, 1930."
+S0068_3,"2-Colonie Union Free School, Albany County (special meeting)",Colonie,Albany,town,district territory,"Checked against IMG_3877.jpeg (NYSA B0554-82 [tab B0544-82], Box 13, Folder 44): page 1 of March 21, 1930 taxpayers' special meeting minutes (306 YES, 202 NO)."
 S0068_004,"2-Colonie Union Free School, Albany County",Colonie,Albany,town,district territory,"Checked against IMG_3878.jpeg (NYSA Series B0554-82, Box 13, Folder 44; tab writes B0544-82): page 2 of trustee election minutes; machine label garbled folder tab as 'T. Chance Gunn Free School, Box 37 Folder 42'."
+S0068_005,"2-Colonie Union Free School (minutes p. 3, NYSA B0554-82 Box 13 Folder 44)",Colonie,Albany,town,district territory,"Checked against IMG_3879.jpeg: page 3 carries no printed place name and inherits Common/UFSD No. 2, Town of Colonie from sibling sheets S0068_3 and S0068_004 in Folder 44."
 S0069_001,"Union Free School District #7 of the town of Augusta (Towns of Augusta, Marshall and Sangerfield, Oneida County)",Augusta,Oneida,town,district territory,"Checked against IMG_3880.jpeg (NYSA Series B0554-82, Box 13, Folder 41): Oct. 1968 NYSED reply noting UFSD #7 organization papers were lost in the 1911 Capitol fire."
 S0069_001,"Oriskany Falls Union Free School / Oriskany Falls, New York 13425",Oriskany Falls,Oneida,locality,school community and correspondent address,"Checked against IMG_3880.jpeg: Regents action March 19, 1896; graded as High School 1913 (OCR misread as 'Many Falls' / 'Stoughton High School in 1893')."
 S0069_001,"Towns of Augusta, Marshall and Sangerfield, Oneida County (underlying Oct. 16, 1968 inquiry)",Marshall,Oneida,town,joint district territory,"Legible through translucent carbon reply on IMG_3880.jpeg in Lionel E. Krohn's Oct. 16, 1968 inquiry for UFSD #7."
@@ -91,8 +103,9 @@ S0069_001,"Madison County (underlying Oct. 16, 1968 inquiry for UFSD #7)",,Madis
 S0069_001,"Albany, New York 12224 (NY State Education Department)",Albany,Albany,locality,place of correspondence,"Checked against IMG_3880.jpeg: NYSED Division of Educational Finance letterhead."
 S0071_1,"Common School District No. 3, Town of Gates, County of Monroe (dissolution and annexation to UFSD No. 1, Towns of Gates and Chili)",Gates,Monroe,town,district territory,"Checked against IMG_3882.jpeg (NYSA Series B0554-82, Box 13, Folder 10): folder tab and cover spell Monroe cleanly; replaces machine OCR 'Morroe County'."
 S0071_1,"Union Free School District No. 1, Towns of Gates and Chili, County of Monroe",Chili,Monroe,town,district territory,"Checked against IMG_3882.jpeg (NYSA Series B0554-82, Box 13, Folder 10): annexing district in contested Gates Common School District No. 3 dissolution."
-S0071_2,"Gates and Chili, Monroe County",Chili,Monroe,town,district territory,
-S0071_2,"Gates and Chili, Monroe County",Gates,Monroe,town,district territory,
+S0071_2,"Gates and Chili, Monroe County",Chili,Monroe,town,district territory,"Checked against IMG_3883.jpeg (NYSA B0554-82, Box 13, Folder 10 folder tab)."
+S0071_2,"Gates and Chili, Monroe County (Gates District No. 3)",Gates,Monroe,town,district territory,"Checked against IMG_3883.jpeg (NYSA B0554-82, Box 13, Folder 10): index of 15 objectors' exhibits in Gates No. 3 dissolution / Gates–Chili UFSD No. 1 annexation."
+S0071_2,"City of Rochester / School District of the City of Rochester / Board of Education of the City of Rochester",Rochester,Monroe,locality,referenced school district and city,"Checked against IMG_3883.jpeg: named in exhibits 10–13 (July 18, 1928 survey/map rev. Dec. 18, 1930 and Jan. 8, 1931 filing resolution)."
 s0026,"Glens Falls, N.Y.",Glens Falls,Warren,locality,place printed on or assigned to the item,
 s0032-003,"Albany, New York",Albany,Albany,locality,place printed on or assigned to the item,
 s0056-002,"Rochester, New York",Rochester,Monroe,locality,place printed on or assigned to the item,
