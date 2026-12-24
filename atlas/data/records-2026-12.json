@@ -599,22 +599,35 @@
   },
   {
     "id": "albany-guilderland7-1879-schoolhouse",
-    "title": "Guilderland District No. 7 schoolhouse built at Knowersville (Altamont) and moved in 1905",
+    "title": "Guilderland District No. 7 schoolhouse built at Knowersville (Altamont) and relocated to Maple Avenue",
     "kind": "School relocation",
-    "types": ["schoolhouse", "reuse"],
+    "types": ["schoolhouse", "reuse", "instruction"],
+    "stages": [
+      {"date": "1879", "type": "schoolhouse", "label": "third schoolhouse built on School Street (later Lincoln Avenue)"},
+      {"date": "1902-06", "type": "reuse", "label": "James Keenholts buys 1879 School Street building and lot at auction ($875)"},
+      {"date": "1902-09", "type": "instruction", "label": "fourth school (Altamont Union Free School on Grand Street) accepts first students"},
+      {"date": "1904", "type": "reuse", "label": "building moved one block west to 131 Maple Avenue (StoryMap / Lee 2014; Village history gives 1905)"}
+    ],
     "collection": "outside",
     "county": "Albany",
     "event_start": 1879,
     "event_end": 1905,
-    "event_label": "1879 (built on School St / Lincoln Ave); 1905 (moved to 131 Maple Ave)",
-    "summary": "Village of Altamont history documents that the Guilderland District No. 7 Common School Building in Knowersville (now Altamont) was built in 1879 on School Street / Lincoln Avenue and moved to 131 Maple Avenue in 1905. Legacy school-inventory notes pair 131 Maple Avenue with the 1879 construction date; this record keeps the original 1879 lot unresolved at village level so the 1905 relocation address is not mistaken for the original schoolhouse site.",
-    "source_url": "https://www.altamontvillageny.gov/altamont-high-school",
-    "source_locator": "Village of Altamont, Altamont High School / District 7 history",
-    "review": "Municipal history checked; original 1879 School St / Lincoln Ave lot not yet mapped from deeds or Sanborn plates and kept separate from the 1905 relocation address at 131 Maple Ave.",
+    "event_label": "1879 (built on School St / Lincoln Ave); June 1902 (auctioned); Sept. 1902 (Grand St school opens); 1904 or 1905 (moved to 131 Maple Ave)",
+    "certainty": "disputed",
+    "summary": "Historic Altamont StoryMap #15 and local history document that the Guilderland District No. 7 Common School Building in Knowersville (now Altamont) was built in 1879 on School Street (later Lincoln Avenue). After the 1901–02 Union Free School on Grand Street accepted its first students in September 1902, James Keenholts bought the 1879 building and lot at auction in June 1902 for $875, and contractor Percy Schoonmaker moved the structure one block west to 131 Maple Avenue (NYS Address Point ALBA002272). The StoryMap (citing Keith C. Lee, 2014) dates the relocation to 1904 whereas the Village of Altamont history gives 1905; both dates remain reported and the original 1879 lot remains unresolved until deeds or the Feb. 1909 Sanborn map are checked (NRIS #82001054 PDF is undigitized on NPGallery). Separately, NYSED’s 1958 Master Plan (Vol. 1, PDF p. 27) records UF7 Guilderland entering Guilderland Central School District No. 2 (designated May 24, 1950; meeting vote 1,302–703, 2 blank/void, and effective June 20, 1950).",
+    "source_url": "https://storymaps.arcgis.com/stories/f447de2c633648ce9bab9de7ca2d8d7d",
+    "source_locator": "Historic Altamont StoryMap #15 (Lincoln Avenue School / 131 Maple Ave)",
+    "extra_sources": [
+      {"url": "https://www.altamontfreelibrary.org/local-history-resources/", "label": "Altamont Free Library local history resources"},
+      {"url": "https://npgallery.nps.gov/AssetDetail/NRIS/82001054", "label": "National Register NRIS #82001054 (Altamont Historic District; PDF not yet digitized)"},
+      {"url": "https://www.p12.nysed.gov/mgtserv/sch_dist_org/docs/Master_Plan_For_School_District_Reorganization_Volume1.pdf#page=27", "label": "NYSED Master Plan for School District Reorganization, Vol. 1 (1958), PDF p. 27: UF7 Guilderland (1950)"},
+      {"url": "https://nysgeohub.ny.gov/arcgis/rest/services/Address/NYS_Address_Points/MapServer/0", "label": "NYS Address Points (ALBA002272, 131 Maple Ave relocated site only)"}
+    ],
+    "review": "StoryMap, NPGallery NRIS #82001054, NYS Address Points, and NYSED 1958 Master Plan checked; 131 Maple Ave is the relocated site and the 1879 School St / Lincoln Ave lot plus 1904 vs. 1905 move year remain open.",
     "places": [
       {"place": "Altamont", "county": "Albany", "level": "locality", "as_written": "Knowersville / Altamont", "role": "village"},
       {"place": "Guilderland", "county": "Albany", "level": "town", "as_written": "Guilderland District No. 7", "role": "town"},
-      {"place": "albany-guilderland7-schoolhouse", "level": "unresolved", "as_written": "District 7 Common School Building (original 1879 site, moved 1905)", "role": "original schoolhouse site"}
+      {"place": "albany-guilderland7-schoolhouse", "level": "unresolved", "as_written": "District 7 Common School Building (original 1879 site, moved 1904/1905)", "role": "original schoolhouse site"}
     ]
   },
   {
@@ -632,14 +645,16 @@
     "event_start": 1915,
     "event_end": 1915,
     "event_label": "June 1, 1915 (special meeting); June 8, 1915 (received by NYSED)",
-    "summary": "Three photographed archival sheets in this collection (S0065-002, S0065_003, S0065_004) document the conversion of Joint Common School District No. 4 of the Towns of Colesville (Broome County) and Afton (Chenango County) into Joint Union Free School District No. 4. Electors met at Harpursville on June 1, 1915, adopted the resolution by informal ballot, and elected a five-member Board of Education; District Superintendent Kasson E. Beilby issued the formal designation from Deposit, N.Y., and NYSED received the papers on June 8, 1915. Machine labels previously scattered these three sheets under ‘Brome County, Quebec’, ‘Harperville, W.V.’, and ‘Coulerville and Atton’.",
+    "summary": "Four photographed archival sheets in this collection (S0065-5, S0065-002, S0065_003, S0065_004) document the conversion of Joint Common School District No. 4 of the Towns of Colesville (Broome County) and Afton (Chenango County) into Joint Union Free School District No. 4. S0065-5 preserves the undated copy of 20 electors’ request calling the meeting; electors met at Harpursville on June 1, 1915, adopted the resolution by informal ballot, and elected a five-member Board of Education; District Superintendent Kasson E. Beilby issued the formal designation from Deposit, N.Y., and NYSED received the papers on June 8, 1915. NYSED’s 1958 Master Plan (Vol. 1, PDF p. 56) later records UF4 Colesville entering Colesville Central School District No. 1 (Harpursville Central School; meeting June 14, 1932, vote 214–121, designation and effective date June 21, 1932). Machine labels previously scattered these sheets under ‘Untitled Document’, ‘Brome County, Quebec’, ‘Harperville, W.V.’, and ‘Coulerville and Atton’.",
     "source_path": "/artifacts/s0065-002/",
-    "source_locator": "Archive items S0065-002, S0065_003, and S0065_004 (IMG_3855–IMG_3857)",
+    "source_locator": "Archive items S0065-5, S0065-002, S0065_003, and S0065_004 (IMG_3855–IMG_3858)",
     "extra_sources": [
+      {"site_path": "/artifacts/s0065-5/", "label": "Item S0065-5: undated copy of 20 electors’ petition requesting UFSD meeting"},
       {"site_path": "/artifacts/s0065-003/", "label": "Item S0065_003: June 1, 1915 special meeting minutes (Harpursville)"},
-      {"site_path": "/artifacts/s0065-004/", "label": "Item S0065_004: June 1, 1915 Board of Education election minutes and poll list"}
+      {"site_path": "/artifacts/s0065-004/", "label": "Item S0065_004: June 1, 1915 Board of Education election minutes and poll list"},
+      {"url": "https://www.p12.nysed.gov/mgtserv/sch_dist_org/docs/Master_Plan_For_School_District_Reorganization_Volume1.pdf#page=56", "label": "NYSED Master Plan for School District Reorganization, Vol. 1 (1958), PDF p. 56: UF4 Colesville -> Colesville CSD No. 1 (1932)"}
     ],
-    "review": "Verified directly against the archival photographs (IMG_3855.jpeg, IMG_3856.jpeg, IMG_3857.jpeg).",
+    "review": "Verified directly against the archival photographs (IMG_3855.jpeg–IMG_3858.jpeg) and NYSED 1958 Master Plan Vol. 1.",
     "places": [
       {"place": "Harpursville", "county": "Broome", "level": "locality", "as_written": "Harpursville, N.Y.", "role": "meeting place"},
       {"place": "Colesville", "county": "Broome", "level": "town", "as_written": "Town of Colesville", "role": "joint district territory"},
@@ -954,6 +969,133 @@
     "review": "Historical-society transcription/summary of surviving 1814–1939 minute book checked; pinned at town level because building was destroyed by arson in 1982 and historical road junction is unmapped.",
     "places": [
       {"place": "Pittstown", "county": "Rensselaer", "level": "town", "as_written": "Pittstown School District No. 9 (South Cross Rd & St. Croix / Otter Creek Rd)", "role": "district territory"}
+    ]
+  },
+  {
+    "id": "nassau-manhasset-ufsd6-1928-1937-munsey-park",
+    "title": "Munsey Park subdivision maps and Manhasset School District site votes",
+    "kind": "Subdivision map and school site vote",
+    "types": ["record", "vote", "schoolhouse"],
+    "stages": [
+      {"date": "1928-03", "type": "record", "label": "Munsey Park subdivision map printed (Hasset Realty Corporation, S0061)"},
+      {"date": "1929-11", "type": "record", "label": "Munsey Park Section D diagram issued (Munsey Park, Inc., S0063-001)"},
+      {"date": "1930-03-31", "type": "vote", "label": "Manhasset School District voters approve $55,000 purchase of ca. 10-acre Munsey Park site (123–73)"},
+      {"date": "1930-05-01", "type": "record", "label": "red-pencil district and high-school site annotations on S0061 and S0063-001"},
+      {"date": "1934-10", "type": "vote", "label": "voters select Thompson property for high school (493–351), leaving Munsey Park parcel for elementary school"},
+      {"date": "1937-04-30", "type": "schoolhouse", "label": "Munsey Park School cornerstone laid (opened September 1937)"}
+    ],
+    "collection": "archive",
+    "county": "Nassau",
+    "event_start": 1928,
+    "event_end": 1937,
+    "event_label": "March 1928 & November 1929 (printed maps); March 31, 1930 (site vote, 123–73); May 1, 1930 (map annotations); October 1934 (high-school vote, 493–351); April 30, 1937 (Munsey Park School cornerstone)",
+    "summary": "Two photographed subdivision maps in NYSA Series A3247 (S0061 and S0063-001) clarify Munsey Park’s relationship to Manhasset Union Free School District No. 6. S0061 (printed March 1928 by Robert A. Welcke for Hasset Realty Corporation, mislabeled ‘1917 / Stout Realty’ in machine metadata) shows a tentative street plan with an I-shaped School footprint west of Plandome Road and bears a May 1, 1930 red-pencil note (‘Munsey Park Section / Manhasset School District’). S0063-001 (printed November 1929 for Section D by Munsey Park, Inc. / Garden Estates, Inc.) carries a May 1, 1930 red annotation (‘Development now underway’) and labels Block 1450-1 along Northern Boulevard / North Hempstead Turnpike as ‘NEW SITE FOR High School + Stadium’. Munsey Park Village History confirms that on March 31, 1930 district voters approved buying roughly 10 acres east of Manhasset Woods Road for $55,000 (123–73), before an October 1934 vote (493–351) shifted the high school to the Thompson property (200 Memorial Place) and dedicated the Munsey Park tract (1 Hunt Lane) to Munsey Park School (cornerstone April 30, 1937). Kept at locality/town level without an exact building pin.",
+    "source_path": "/artifacts/s0061/",
+    "source_locator": "NYSA Series A3247; archive items S0061 (IMG_3850.jpeg) and S0063-001 (IMG_3852.jpeg)",
+    "extra_sources": [
+      {"site_path": "/artifacts/s0063-001/", "label": "Item S0063-001: Diagram of Section 'D', Munsey Park (Nov. 1929 / May 1, 1930)"},
+      {"url": "https://findingaids.nysed.gov/do/729729fc-7d13-55d0-a1e9-38a4c4200e69", "label": "NYSA Series A3247 finding aid: School district enumeration lists and maps (1930–1934)"},
+      {"url": "https://munseypark.gov/village-history", "label": "Village of Munsey Park, Village History (Philip A. Atiyeh, July 1980)"},
+      {"url": "https://nysgeohub.ny.gov/arcgis/rest/services/Address/NYS_Address_Points/MapServer/0", "label": "NYS Address Points (NASS130816, 1 Hunt Ln; NASS203511, 200 Memorial Pl)"}
+    ],
+    "review": "Verified against photographs IMG_3850.jpeg and IMG_3852.jpeg, NYSA Series A3247 finding aid, and Munsey Park Village History; no exact pin assigned because no NRHP or municipal architectural survey confirms an unmoved historic schoolhouse.",
+    "places": [
+      {"place": "Munsey Park", "county": "Nassau", "level": "locality", "as_written": "Munsey Park, Town of North Hempstead", "role": "area mapped and school community"},
+      {"place": "Manhasset", "county": "Nassau", "level": "locality", "as_written": "Manhasset School District", "role": "school district community"},
+      {"place": "North Hempstead", "county": "Nassau", "level": "town", "as_written": "Town of North Hempstead, Nassau County", "role": "town"}
+    ]
+  },
+  {
+    "id": "nassau-north-hempstead-ufsd6-zoning-map",
+    "title": "North Hempstead Zoning Map traces boundaries of School District 6",
+    "kind": "Historical map",
+    "types": ["record"],
+    "collection": "archive",
+    "county": "Nassau",
+    "event_start": null,
+    "event_end": null,
+    "event_label": "Not dated on map",
+    "record_start": 1930,
+    "record_end": 1934,
+    "record_label": "NYSA Series A3247 (1930–1934); map itself undated",
+    "summary": "Photographed archival item S0062 (IMG_3851.jpeg) is an undated photostat of the ‘Zoning Map of School District 6’ for the Town of North Hempstead prepared by City Planner Richard Schermerhorn Jr. Contrary to machine OCR, the sheet bears no Town Clerk stamp or signature. It maps Manhasset and the incorporated village of Plandome inside District 6 and labels neighboring School Districts No. 4 (north along Main Street, Terrace Drive, and Leeds Road), No. 3 and No. 9 (east along Searingtown Road to Power House Road), No. 8 (south along North Hempstead Turnpike and Shelter Rock Road), and No. 7 (west along New Hyde Park Road and Mitchell Avenue). NYSA Series A3247 identifies Union Free School District No. 6 as coterminous with the villages of Manhasset, Munsey Park, and Plandome.",
+    "source_path": "/artifacts/s0062/",
+    "source_locator": "NYSA Series A3247; archive item S0062 (IMG_3851.jpeg)",
+    "extra_sources": [
+      {"url": "https://findingaids.nysed.gov/do/729729fc-7d13-55d0-a1e9-38a4c4200e69", "label": "NYSA Series A3247 finding aid: School district enumeration lists and maps (1930–1934)"},
+      {"url": "https://munseypark.gov/village-history", "label": "Village of Munsey Park, Village History"}
+    ],
+    "review": "Verified directly against photograph IMG_3851.jpeg and NYSA Series A3247 finding aid; district boundary lines not yet georeferenced against Nassau County parcels.",
+    "places": [
+      {"place": "North Hempstead", "county": "Nassau", "level": "town", "as_written": "Town of North Hempstead, Nassau County, N.Y.", "role": "town mapped"},
+      {"place": "Manhasset", "county": "Nassau", "level": "locality", "as_written": "MANHASSET (School District 6)", "role": "community within district"},
+      {"place": "Plandome", "county": "Nassau", "level": "locality", "as_written": "PLANDOME (incorporated village)", "role": "incorporated village within district"},
+      {"place": "Searingtown", "county": "Nassau", "level": "locality", "as_written": "SEARINGTOWN [Rd]", "role": "eastern district boundary area"}
+    ]
+  },
+  {
+    "id": "albany-bethlehem-ufsd1-1947-organization",
+    "title": "Nine districts in Bethlehem, Coeymans, and New Scotland organize UFSD No. 1 at Jericho School House",
+    "kind": "Union free school formation",
+    "types": ["vote", "record", "effective"],
+    "stages": [
+      {"date": "1947-03-10", "type": "vote", "label": "meeting of legal voters of nine districts at Jericho School House"},
+      {"date": "1947-03-21", "type": "record", "label": "chairman J. Huested Myers Jr. and clerk Marian W. Coburn swear verification before notary Andrew Wright Lent"},
+      {"date": "1947-04-26", "type": "effective", "label": "UFSD No. 1 of Bethlehem, Coeymans, and New Scotland takes effect (NYSED 1958 Master Plan Vol. 1)"}
+    ],
+    "collection": "archive",
+    "county": "Albany",
+    "event_start": 1947,
+    "event_end": 1947,
+    "event_label": "March 10, 1947 (meeting at Jericho School House); March 21, 1947 (sworn verification); April 26, 1947 (effective date, NYSED Master Plan)",
+    "summary": "Photographed archival item S0067 (IMG_3873.jpeg) is not the first page of meeting minutes as machine metadata claimed, but the March 21, 1947 sworn verification certificate signed by chairman J. Huested Myers Jr. and clerk Marian W. Coburn before Ulster County notary public Andrew Wright Lent for the March 10, 1947 voters’ meeting held at Jericho School House. The certificate lists nine constituent districts across Bethlehem, Coeymans, and New Scotland: Feura Bush No. 5, Cedar Grove No. 16, Callanans Corners No. 6, South Bethlehem No. 3, Selkirk No. 2, North Coeymans No. 2, Cedar Hill No. 1, Bethlehem Church No. 5, and Jericho No. 4. NYSED’s 1958 Master Plan (Vol. 1, PDF p. 23) confirms that Union Free School District No. 1 of Bethlehem, Coeymans, and New Scotland took effect on April 26, 1947 (before entering Coeymans Central School District No. 2 / Ravena-Coeymans-Selkirk on June 22, 1955).",
+    "source_path": "/artifacts/s0067/",
+    "source_locator": "NYSA Series B0554-82; archive item S0067 (IMG_3873.jpeg)",
+    "extra_sources": [
+      {"url": "https://www.p12.nysed.gov/mgtserv/sch_dist_org/docs/Master_Plan_For_School_District_Reorganization_Volume1.pdf#page=23", "label": "NYSED Master Plan for School District Reorganization, Vol. 1 (1958), PDF p. 23: UFSD No. 1 effective April 26, 1947"},
+      {"url": "https://www.bethlehemhistorical.org/about/schoolhouse-museum/", "label": "Bethlehem Historical Association, Cedar Hill Schoolhouse Museum (context; unmoved status not verified)"}
+    ],
+    "review": "Verified directly against photograph IMG_3873.jpeg and NYSED 1958 Master Plan Vol. 1. Jericho School House stays unresolved because Jericho in Albany County is not in the federal gazetteers and the schoolhouse parcel is unverified.",
+    "places": [
+      {"place": "Bethlehem", "county": "Albany", "level": "town", "as_written": "Town of Bethlehem", "role": "joint district territory"},
+      {"place": "Coeymans", "county": "Albany", "level": "town", "as_written": "Town of Coeymans", "role": "joint district territory"},
+      {"place": "New Scotland", "county": "Albany", "level": "town", "as_written": "Town of New Scotland", "role": "joint district territory"},
+      {"place": "albany-jericho-schoolhouse", "level": "unresolved", "as_written": "Jericho School House / Jericho School District No. 4", "role": "meeting place and constituent district"},
+      {"place": "Feura Bush", "county": "Albany", "level": "locality", "as_written": "Feura Bush School District No. 5", "role": "constituent district hamlet"},
+      {"place": "Callanans Corners", "county": "Albany", "level": "locality", "as_written": "Callanans Corners School District No. 6", "role": "constituent district hamlet"},
+      {"place": "South Bethlehem", "county": "Albany", "level": "locality", "as_written": "South Bethlehem School District No. 3", "role": "constituent district hamlet"},
+      {"place": "Selkirk", "county": "Albany", "level": "locality", "as_written": "Selkirk School District No. 2", "role": "constituent district hamlet"},
+      {"place": "Cedar Hill", "county": "Albany", "level": "locality", "as_written": "Cedar Hill School District No. 1", "role": "constituent district hamlet"}
+    ]
+  },
+  {
+    "id": "albany-bethlehem-ufsd10-1923-designation",
+    "title": "District Superintendent E. E. Richmond designates Bethlehem UFSD No. 10",
+    "kind": "Union free school designation",
+    "types": ["order", "designation", "effective", "record"],
+    "stages": [
+      {"date": "1923-12-31", "type": "order", "label": "Section 145 designation order signed by District Superintendent E. E. Richmond"},
+      {"date": "1923-12-31", "type": "designation", "label": "designated Union Free School District No. 10, Town of Bethlehem"},
+      {"date": "1923-12-31", "type": "effective", "label": "order takes effect immediately"}
+    ],
+    "collection": "archive",
+    "county": "Albany",
+    "event_start": 1923,
+    "event_end": 1923,
+    "event_label": "December 31, 1923 (order, designation, and immediate effective date; prior organization vote undated on sheet)",
+    "summary": "Photographed archival item S0067-002 (IMG_3874.jpeg) from NYSA Series B0554-82 preserves a handwritten-headed ‘Copy’ of the December 31, 1923 order under Education Law Section 145 designating Common School District No. 10, Town of Bethlehem, Albany County, as Union Free School District No. 10. Signed by District Superintendent E. E. Richmond of the First Supervisory District of Albany County (comprising Bethlehem, Coeymans, and New Scotland) and endorsed upside-down at bottom ‘File Stat Bureau / Irwin Esmond’ (Director of NYSED’s Law Division), the sheet took effect immediately while leaving the prior organizing vote undated. Machine metadata previously transposed the year to December 31, 1932 (1930s), garbled Richmond’s name to ‘E.E. Richardson’, and hallucinated an Albany County Clerk stamp and State Examiner signature. NYSED’s 1958 Master Plan (Vol. 1, PDF p. 22) later records UF10 Bethlehem entering Bethlehem Central School District No. 6 (Delmar; meeting April 25, 1930, vote 239–34, designation and effective date April 30, 1930).",
+    "source_path": "/artifacts/s0067-002/",
+    "source_locator": "NYSA Series B0554-82; archive item S0067-002 (IMG_3874.jpeg)",
+    "extra_sources": [
+      {"url": "https://findingaids.nysed.gov/do/12e4a6bf-5743-5329-ac8c-80978a0cb3ab", "label": "NYSA Series B0554 finding aid (Statistics Bureau, 1923–1938)"},
+      {"url": "https://www.govinfo.gov/app/details/GOVPUB-I16-f3ef6154b50b79cf5ec97c563a9b48df", "label": "U.S. Bureau of Education, Educational Directory 1925 (E. E. Richmond & Irwin Esmond)"},
+      {"url": "https://www.p12.nysed.gov/mgtserv/sch_dist_org/docs/Master_Plan_For_School_District_Reorganization_Volume1.pdf#page=22", "label": "NYSED Master Plan for School District Reorganization, Vol. 1 (1958), PDF p. 22: UF10 Bethlehem -> Bethlehem CSD No. 6 (1930)"}
+    ],
+    "review": "Verified directly against photograph IMG_3874.jpeg, NYSA Series B0554 finding aid, 1925 Educational Directory, and NYSED 1958 Master Plan Vol. 1.",
+    "places": [
+      {"place": "Bethlehem", "county": "Albany", "level": "town", "as_written": "Union Free School District Number Ten, town of Bethlehem", "role": "district territory"},
+      {"place": "Coeymans", "county": "Albany", "level": "town", "as_written": "town of Coeymans (First Supervisory District)", "role": "supervisory district town"},
+      {"place": "New Scotland", "county": "Albany", "level": "town", "as_written": "town of New Scotland (First Supervisory District)", "role": "supervisory district town"}
     ]
   }
 ]

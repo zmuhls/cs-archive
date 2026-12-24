@@ -414,14 +414,15 @@ where each coordinate comes from. `dev/leaflet/archive-map.html` is the earlier 
 
 - Import the rest of the B0494 register entries (only the 61 scan-verified cases are records now; the other pages are indexed by county).
 - Add NYSTA membership rolls and the district notecards as place mentions, in batches that can be audited.
-- Confirm additional building sites beyond the 6 verified `exact` pins (Lenox District No. 4, Clarkson Academy, Sterling District No. 5 / No. 16, Rhinebeck 16 Oak St, Rhinebeck 6 Mulberry St, and Greene 10 N Canal St): Wheatland No. 10, Greene 1941 auditorium, Clarkson District 4, Guilderland District 7 (original 1879 lot), Rhinebeck MRA schoolhouses, and 36 open questions in `atlas/data/leads.csv`.
-- Read remaining item pages against their photographs and fill the reviewed-transcript slot (20 items checked against photographs on 2026-12-09; 59 unchecked-only auto-flagged repetition items remain).
+- Confirm additional building sites beyond the 6 verified `exact` pins (Lenox District No. 4, Clarkson Academy, Sterling District No. 5 / No. 16, Rhinebeck 16 Oak St, Rhinebeck 6 Mulberry St, and Greene 10 N Canal St): Wheatland No. 10, Greene 1941 auditorium, Clarkson District 4, Guilderland District 7 (original 1879 School St / Lincoln Ave lot and 1904 vs. 1905 move year), Rhinebeck MRA schoolhouses, Jericho School House (Bethlehem District No. 4), and 36 open questions in `atlas/data/leads.csv`.
+- Read remaining item pages against their photographs and fill the reviewed-transcript slot (26 items checked against photographs across 31 flag rows as of 2026-12-24; 59 unchecked-only auto-flagged repetition items remain).
 - South Kortright and the notecard collection pages hold two machine readings of every page; pick or merge.
 
 ---
 
 ### Done
 
+- **2026-12-24 (`batch/2026-12-24-guilderland-nassau-scans`)**: Photo-verified 6 items (`S0061`, `S0062`, `S0063-001`, `S0065-5`, `S0067`, `S0067-002`) and updated 3 leads (`albany-guilderland7-relocation`, `nassau-munsey-park`, `nassau-north-hempstead6`). Kept `albany-guilderland7-schoolhouse` `unresolved` (separating 1879 construction, June 1902 auction, Sept. 1902 Grand St school opening, and 1904/1905 move to `131 Maple Ave` `ALBA002272`), added `albany-jericho-schoolhouse` (`unresolved`), added 4 archive records (`nassau-manhasset-ufsd6-1928-1937-munsey-park`, `nassau-north-hempstead-ufsd6-zoning-map`, `albany-bethlehem-ufsd1-1947-organization`, `albany-bethlehem-ufsd10-1923-designation`), folded `S0065-5` into `broome-colesville-afton4-1915-ufsd`, enriched `Albany` and `Nassau` county accounts, and updated `item-places.csv` and `item-flags.csv`. Rebuilt `_data/atlas.json` (705 KB) and `assets/atlas/geo.js` (36 KB) with 0 problems: **305 records**, **305 places** (`6 exact`, `4 approximate`, `118 locality`, `169 town`, `8 unresolved`), **62 county accounts** (220 sources), **77 of 313 items linked**, **85 flagged items**, **36 leads**.
 - Dec. 12: implemented a shared visual refresh and search-first map layout. Jekyll build and desktop/mobile browser checks passed; publication is a separate step.
 
 #### 2026-12-09 — Archival Reconciliation, Verified Exact Sites & Site Refresh

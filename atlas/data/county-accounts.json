@@ -2,7 +2,8 @@
  "Albany": {
   "paragraphs": [
    "Albany County’s records show how city schools, rural districts and teacher training coexisted. In Albany city, a county history describes the 1838 construction of eight school buildings, yet says their capacity and the earlier buildings together fell well short of the school-age population. An 1844 law provided for an elected city Board of Education. A contemporary geographical history reported that county schools taught about 14,600 children in 1845 and that district libraries held about 29,000 volumes. The state’s first normal school, established in Albany in 1844, trained teachers for common schools.",
-   "North of the city, Green Island was originally Watervliet District 23. On November 17, 1854, its residents voted to form a union free school district and elected a board."
+   "North of the city, Green Island was originally Watervliet District 23. On November 17, 1854, its residents voted to form a union free school district and elected a board.",
+   "In the county’s towns, local and state records separate relocation, designation, and voter action. In Knowersville (now Altamont, Town of Guilderland), the District No. 7 schoolhouse built in 1879 on School Street (later Lincoln Avenue) was auctioned in June 1902 after the Grand Street school opened and moved to 131 Maple Avenue in 1904 or 1905, leaving the original 1879 parcel unresolved. [5] In the Town of Bethlehem, District Superintendent E. E. Richmond designated District No. 10 as a union free school on December 31, 1923 (effective immediately, before entering Bethlehem Central School District No. 6 in 1930), and on March 10, 1947 voters from nine districts in Bethlehem, Coeymans, and New Scotland met at Jericho School House to form Union Free School District No. 1 (effective April 26, 1947). [6][7]"
   ],
   "sources": [
    {
@@ -24,6 +25,21 @@
     "locator": "Green Island, printed p. 431, November 17, 1854 meeting",
     "title": "Parker, Landmarks of Albany County (1897), Green Island",
     "url": "https://ldsgenealogy.com/NY/books/Landmarks-of-Albany-County-New-York-part-44.htm"
+   },
+   {
+    "locator": "Entry #15: Lincoln Avenue School (1879) and 131 Maple Ave move",
+    "title": "Historic Altamont StoryMap",
+    "url": "https://storymaps.arcgis.com/stories/f447de2c633648ce9bab9de7ca2d8d7d"
+   },
+   {
+    "locator": "Series B0554 (Statistics Bureau, 1923–1938); items S0067-002 and S0067",
+    "title": "NYSA Series B0554 finding aid",
+    "url": "https://findingaids.nysed.gov/do/12e4a6bf-5743-5329-ac8c-80978a0cb3ab"
+   },
+   {
+    "locator": "PDF pp. 22–23, 27: Bethlehem UFSD 10, UFSD 1, and Guilderland UFSD 7",
+    "title": "NYSED Master Plan for School District Reorganization, Vol. 1 (1958)",
+    "url": "https://www.p12.nysed.gov/mgtserv/sch_dist_org/docs/Master_Plan_For_School_District_Reorganization_Volume1.pdf#page=23"
    }
   ]
  },
@@ -737,7 +753,8 @@
  "Nassau": {
   "paragraphs": [
    "Hempstead Central High School District 3 brought several existing union-free districts into a shared high-school arrangement. The state register lists districts 4, 7, 25 and 29, records a meeting on September 25, 1934, and dates formation and designation to November 1. [1] The present district’s history says the first freshmen used a renovated six-room Bedford Avenue schoolhouse in 1935, before Mepham High School opened in 1937. [2]",
-   "Shared high-school administration did not eliminate all local governance: a 1974 federal decision describes four constituent elementary districts selecting representatives to the central board and a dispute over representation. [3] The later account shows a governance issue decades after formation, not the reasons of those who organized it. The 1934 meeting’s exact venue and vote remain unverified."
+   "Shared high-school administration did not eliminate all local governance: a 1974 federal decision describes four constituent elementary districts selecting representatives to the central board and a dispute over representation. [3] The later account shows a governance issue decades after formation, not the reasons of those who organized it. The 1934 meeting’s exact venue and vote remain unverified.",
+   "In the Town of North Hempstead, NYSA Series A3247 (1930–1934) documents Union Free School District No. 6 as coterminous with the incorporated villages of Manhasset, Munsey Park, and Plandome. [4] Subdivision maps and a district zoning map in this archive (S0061, S0062, S0063-001) track Manhasset School District’s March 31, 1930 vote (123–73) to buy a Munsey Park parcel originally annotated for a high school before voters chose a different high-school site in October 1934 and built Munsey Park elementary school there in 1937. [5]"
   ],
   "sources": [
    {
@@ -754,6 +771,16 @@
     "locator": "Constituent districts and central board",
     "title": "Rosenthal v. Board of Education, 497 F.2d 726 (2d Cir. 1974)",
     "url": "https://law.justia.com/cases/federal/appellate-courts/F2/497/726/220834/"
+   },
+   {
+    "locator": "School district enumeration lists and maps (1930–1934), North Hempstead UFSD No. 6",
+    "title": "NYSA Series A3247 finding aid",
+    "url": "https://findingaids.nysed.gov/do/729729fc-7d13-55d0-a1e9-38a4c4200e69"
+   },
+   {
+    "locator": "1928–1937 Munsey Park subdivisions and Manhasset School District votes",
+    "title": "Village of Munsey Park, Village History (Philip A. Atiyeh, 1980)",
+    "url": "https://munseypark.gov/village-history"
    }
   ]
  },
