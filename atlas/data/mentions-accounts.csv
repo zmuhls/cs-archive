@@ -1,6 +1,13 @@
 account,as_written,place,county,level,role
 Albany,Albany city,Albany,Albany,locality,named in county account
+Albany,Altamont (Knowersville),Altamont,Albany,locality,named in county account
+Albany,Bethlehem,Bethlehem,Albany,town,named in county account
+Albany,Coeymans,Coeymans,Albany,town,named in county account
 Albany,Green Island,Green Island,Albany,locality,named in county account
+Albany,Guilderland,Guilderland,Albany,town,named in county account
+Albany,Guilderland District No. 7 (original 1879 site),albany-guilderland7-schoolhouse,,unresolved,unresolved schoolhouse site named in county account
+Albany,Jericho School House,albany-jericho-schoolhouse,,unresolved,meeting place named in county account
+Albany,New Scotland,New Scotland,Albany,town,named in county account
 Albany,Watervliet,Watervliet,Albany,locality,named in county account
 Allegany,Black Creek,Black Creek,Allegany,locality,named in county account
 Allegany,Cuba,Cuba,Allegany,town,named in county account
@@ -72,6 +79,10 @@ Montgomery,Fonda,Fonda,Montgomery,locality,named in county account
 Montgomery,Fultonville,Fultonville,Montgomery,locality,named in county account
 Montgomery,Mohawk,Mohawk,Montgomery,town,named in county account
 Nassau,Hempstead,Hempstead,Nassau,town,named in county account
+Nassau,Manhasset,Manhasset,Nassau,locality,named in county account
+Nassau,Munsey Park,Munsey Park,Nassau,locality,named in county account
+Nassau,North Hempstead,North Hempstead,Nassau,town,named in county account
+Nassau,Plandome,Plandome,Nassau,locality,named in county account
 New York,Chelsea,Chelsea,New York,locality,named in county account
 New York,Upper West Side,Upper West Side,New York,locality,named in county account
 Niagara,Barker,Barker,Niagara,locality,named in county account

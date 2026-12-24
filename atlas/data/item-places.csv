@@ -52,9 +52,15 @@ S0060_001,"MANHASSET (SCHOOL DISTRICT 6)",Manhasset,Nassau,locality,area mapped,
 S0060_001,"PLANDOME (SCHOOL DISTRICT 6)",Plandome,Nassau,locality,area mapped,"Checked against IMG_3849.jpeg: printed inside the red-outlined School District 6 boundary east of Manhasset Bay."
 S0060_001,"KENSINGTON",Kensington,Nassau,locality,adjacent area shown on map,"Checked against IMG_3849.jpeg: printed west of Manhasset Bay outside the red School District 6 boundary."
 S0060_001,"ROSLYN",Roslyn,Nassau,locality,adjacent area shown on map,"Checked against IMG_3849.jpeg: printed at lower right outside the red School District 6 boundary (adjacent 'SCHOOL DISTRICT 8' stamped at lower left)."
-S0061,"Munsey Park, New York",Munsey Park,Nassau,locality,area mapped,
-S0062,"North Hempstead, New York",North Hempstead,Nassau,town,area mapped,
-S0063-001,"Manhasset, Nassau County, NY",Manhasset,Nassau,locality,area mapped,
+S0061,"Munsey Park, Town of North Hempstead, Nassau County, N.Y.",Munsey Park,Nassau,locality,area mapped,"Checked against IMG_3850.jpeg (NYSA Series A3247): Mar. 1928 subdivision map for Hasset Realty Corp. with May 1, 1930 red annotation ('Munsey Park Section / Manhasset School District') and I-shaped School footprint west of Plandome Rd; machine metadata misstated 1917 and Stout Realty Corp."
+S0061,"Town of North Hempstead, Nassau County, N.Y.",North Hempstead,Nassau,town,town mapped,"Checked against IMG_3850.jpeg: title places Munsey Park in Town of North Hempstead."
+S0061,"Manhasset School District / Manhasset R.R. Station",Manhasset,Nassau,locality,school district and station mapped,"Checked against IMG_3850.jpeg: red May 1, 1930 annotation assigns Munsey Park Section to Manhasset School District; map marks Manhasset R.R. Station."
+S0062,"TOWN OF NORTH HEMPSTEAD, NASSAU COUNTY, N.Y.",North Hempstead,Nassau,town,area mapped,"Checked against IMG_3851.jpeg (NYSA Series A3247): undated Zoning Map of School District 6 prepared by City Planner Richard Schermerhorn Jr. (no Town Clerk stamp on sheet)."
+S0062,"MANHASSET (School District 6)",Manhasset,Nassau,locality,community mapped inside District 6,"Checked against IMG_3851.jpeg: printed inside District 6 boundaries alongside adjacent Districts 3, 4, 7, 8, and 9."
+S0062,"PLANDOME (incorporated village)",Plandome,Nassau,locality,incorporated village mapped inside District 6,"Checked against IMG_3851.jpeg: printed inside District 6 boundaries."
+S0062,"SEARINGTOWN [Rd]",Searingtown,Nassau,locality,eastern District 6 boundary,"Checked against IMG_3851.jpeg: Searingtown Road labeled along eastern boundary of School District 6."
+S0063-001,"MANHASSET, NASSAU COUNTY, N.Y.",Manhasset,Nassau,locality,area mapped,"Checked against IMG_3852.jpeg: Diagram Of Section 'D', Munsey Park (printed Nov. 1929, red annotation May 1, 1930), marking Block 1450-1 'NEW SITE FOR High School + Stadium'."
+S0063-001,"MUNSEY PARK (Section 'D')",Munsey Park,Nassau,locality,subdivision mapped,"Checked against IMG_3852.jpeg: Munsey Park, Inc. / Garden Estates, Inc. diagram with Manhasset office at Plandome Rd and Park Ave."
 S0064_001,"County of Broome (Susquehanna Valley Home and Industrial School for Orphan and Indigent Children)",,Broome,county,county of institution,"Checked against IMG_3853.jpeg (NYSA Series B0554-82, Box 13, Folder 53): Sept. 28, 1921 Regents Rule 59 certification (no municipality named on sheet); machine label hallucinated Saugatuck, Michigan, Van Buren County."
 S0065,"Chenango County, NY",,Chenango,county,place printed on or assigned to the item,
 S0065-002,"Deposit, N.Y.",Deposit,Broome,locality,place of designation,"Checked against IMG_3855.jpeg: District Superintendent Kasson E. Beilby (First Supervisory District of Broome County) signed the designation at Deposit, N.Y."
@@ -70,6 +76,8 @@ S0065_003,"Town of Afton (District No. 4)",Afton,Chenango,town,district territor
 S0065_004,"Harpursville, N.Y. (June 1, 1915 meeting, p. 2)",Harpursville,Broome,locality,meeting place,"Checked against IMG_3857.jpeg: page 2 of the June 1, 1915 Board of Education election minutes."
 S0065_004,"Joint District No. 4, Town of Colesville",Colesville,Broome,town,district territory,"Checked against IMG_3857.jpeg; machine label misread Colesville and Afton as Coulerville and Atton."
 S0065_004,"Joint District No. 4, Town of Afton",Afton,Chenango,town,district territory,"Checked against IMG_3857.jpeg; machine label misread Colesville and Afton as Coulerville and Atton."
+S0065-5,"common school district number four (4), Towns of Colesville and Afton",Colesville,Broome,town,district territory,"Checked against IMG_3858.jpeg: undated COPY of 20 electors' petition calling a meeting to vote on a Union Free School District (sibling of S0065-002, S0065_003, S0065_004); machine metadata left location as Untitled Document."
+S0065-5,"common school district number four (4), Towns of Colesville and Afton",Afton,Chenango,town,district territory,"Checked against IMG_3858.jpeg: joint district territory in Chenango County."
 S0065_06,"Allegany County, New York",,Allegany,county,place printed on or assigned to the item,
 S0065_14,"Allegany County, New York",,Allegany,county,place printed on or assigned to the item,
 S0065_9,"School District No. 1, Town of Wellsville, County of Allegany",Wellsville,Allegany,town,district territory,"Checked against IMG_3862.jpeg (NYSA Series B0554-82, Box 13, Folder 51); machine label misread Allegany County, N.Y. as Allegheny County, Pennsylvania."
@@ -77,8 +85,18 @@ S0066-002,"Albany, New York",Albany,Albany,locality,place printed on or assigned
 S0066-04,"School District #1, Town of Scio, County of Allegany",Scio,Allegany,town,district territory,"Checked against IMG_3871.jpeg (NYSA Series B0554-82, Box 13, Folder 50); machine label misread Allegany County, N.Y. as Allegany County, Maryland."
 S0066_001,"District No. 1, Town of Scio, Allegany County",Scio,Allegany,town,district territory,"Checked against IMG_3868.jpeg (NYSA Series B0554-82, Box 13, Folder 50); machine label misread Allegany County as Hagerty County."
 S0066_3,"Allegany County, New York",,Allegany,county,place printed on or assigned to the item,
-S0067,"Albany, New York",Albany,Albany,locality,place printed on or assigned to the item,
-S0067-002,Albany County,,Albany,county,place printed on or assigned to the item,
+S0067,"Towns of Bethlehem, Coeymans and New Scotland",Bethlehem,Albany,town,district territory,"Checked against IMG_3873.jpeg (NYSA Series B0554-82): March 21, 1947 sworn verification of March 10, 1947 organizing meeting at Jericho School House for nine districts (replaces machine-assigned Albany city)."
+S0067,"Towns of Bethlehem, Coeymans and New Scotland",Coeymans,Albany,town,district territory,"Checked against IMG_3873.jpeg: constituent districts in Coeymans (Cedar Grove #16, Callanans Corners #6, South Bethlehem #3, Selkirk #2, North Coeymans #2)."
+S0067,"Towns of Bethlehem, Coeymans and New Scotland",New Scotland,Albany,town,district territory,"Checked against IMG_3873.jpeg: constituent districts in New Scotland (Feura Bush #5, Cedar Grove #16, Callanans Corners #6)."
+S0067,"Jericho School House / Jericho School District No. 4",albany-jericho-schoolhouse,,unresolved,meeting place and constituent district,"Checked against IMG_3873.jpeg: March 10, 1947 meeting venue; Jericho in Albany County is not in the federal gazetteers."
+S0067,"Feura Bush School District No. 5",Feura Bush,Albany,locality,constituent district hamlet,"Checked against IMG_3873.jpeg: District No. 5 of Towns of New Scotland and Bethlehem."
+S0067,"Callanans Corners School District No. 6",Callanans Corners,Albany,locality,constituent district hamlet,"Checked against IMG_3873.jpeg: District No. 6 of Towns of Bethlehem, Coeymans and New Scotland."
+S0067,"South Bethlehem School District No. 3",South Bethlehem,Albany,locality,constituent district hamlet,"Checked against IMG_3873.jpeg: District No. 3 of Towns of Bethlehem and Coeymans."
+S0067,"Selkirk School District No. 2",Selkirk,Albany,locality,constituent district hamlet,"Checked against IMG_3873.jpeg: District No. 2 of Towns of Bethlehem and Coeymans (spelled 'Coeymand' on sheet)."
+S0067,"Cedar Hill School District No. 1",Cedar Hill,Albany,locality,constituent district hamlet,"Checked against IMG_3873.jpeg: District No. 1 of Town of Bethlehem."
+S0067-002,"Union Free School District Number Ten, Town of Bethlehem, County of Albany",Bethlehem,Albany,town,district territory,"Checked against IMG_3874.jpeg (NYSA Series B0554-82): Dec. 31, 1923 designation order signed by Dist. Supt. E. E. Richmond (replaces county-only link)."
+S0067-002,"First Supervisory District of Albany County (towns of Bethlehem, Coeymans and New Scotland)",Coeymans,Albany,town,supervisory district town,"Checked against IMG_3874.jpeg: town listed within First Supervisory District of Albany County."
+S0067-002,"First Supervisory District of Albany County (towns of Bethlehem, Coeymans and New Scotland)",New Scotland,Albany,town,supervisory district town,"Checked against IMG_3874.jpeg: town listed within First Supervisory District of Albany County."
 S0068-002,"Albany, New York",Albany,Albany,locality,place printed on or assigned to the item,
 S0068_1,Albany County,,Albany,county,place printed on or assigned to the item,
 S0068_3,"Union Free School, Colonie, Albany County",Colonie,Albany,town,district,
