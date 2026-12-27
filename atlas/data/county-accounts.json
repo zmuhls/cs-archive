@@ -2,7 +2,8 @@
  "Albany": {
   "paragraphs": [
    "Albany County’s records show how city schools, rural districts and teacher training coexisted. In Albany city, a county history describes the 1838 construction of eight school buildings, yet says their capacity and the earlier buildings together fell well short of the school-age population. An 1844 law provided for an elected city Board of Education. A contemporary geographical history reported that county schools taught about 14,600 children in 1845 and that district libraries held about 29,000 volumes. The state’s first normal school, established in Albany in 1844, trained teachers for common schools.",
-   "North of the city, Green Island was originally Watervliet District 23. On November 17, 1854, its residents voted to form a union free school district and elected a board."
+   "North of the city, Green Island was originally Watervliet District 23. On November 17, 1854, its residents voted to form a union free school district and elected a board.",
+   "In the Town of Colonie, surviving NYSA Series B0554-82 papers (Box 13, Folder 44) document Common School District No. 2 at Roessleville converting to a union free school: twenty-eight voters petitioned on February 11, 1930, trustees called the meeting from Roessleville School (Stop 28 Schenectady Road) on February 21, and electors approved the change 306–202 on March 21, 1930. Nearly two decades later, South Colonie Central School District No. 1 was designated December 20, 1948 and approved 1,083–680 on February 5, 1949 (operating 1949–50), absorbing Colonie UFSD No. 2. [5] [6] The 1930 Roessleville School building on Schenectady Road remains unplaced."
   ],
   "sources": [
    {
@@ -24,6 +25,16 @@
     "locator": "Green Island, printed p. 431, November 17, 1854 meeting",
     "title": "Parker, Landmarks of Albany County (1897), Green Island",
     "url": "https://ldsgenealogy.com/NY/books/Landmarks-of-Albany-County-New-York-part-44.htm"
+   },
+   {
+    "locator": "printed p. 23 / PDF p. 25, Colonie Central School District No. 1",
+    "title": "NYSED Master Plan for School District Reorganization, 1958",
+    "url": "https://www.p12.nysed.gov/mgtserv/sch_dist_org/docs/Master_Plan_For_School_District_Reorganization_Volume1.pdf#page=25"
+   },
+   {
+    "locator": "1933 Roessleville High School first class and 1949 South Colonie centralization",
+    "title": "South Colonie Central School District, History",
+    "url": "https://www.southcolonieschools.org/43903_2"
    }
   ]
  },
@@ -317,7 +328,8 @@
  },
  "Dutchess": {
   "paragraphs": [
-   "Rhinebeck's district organization and its school buildings followed different timelines. The state ledger records the boundaries for Rhinebeck’s central district on June 11, 1941, a district meeting on June 27, and formal designation on September 15. [1] The 1958 state plan reports 764 votes for and 231 against, and says the district began operating in 1941–42; it is a later state compilation, not the signed election return. [2] A village-commissioned historic assessment describes the 1939 fire that destroyed the older wing of the Mulberry Street school, and reports that after a new school opened in 1952 the Mulberry Street building continued to serve lower elementary grades. [3] Separately, the Rhinebeck Historical Society identifies a series of schoolhouse photographs as taken in July 1941 and says the one-room schools had closed by the end of the 1950s. [4] Those accounts do not prove any particular school's exact closing date, the 1941 meeting venue, or a connection between a pictured building and a numbered legal district."
+   "Rhinebeck's district organization and its school buildings followed different timelines. The state ledger records the boundaries for Rhinebeck’s central district on June 11, 1941, a district meeting on June 27, and formal designation on September 15. [1] The 1958 state plan reports 764 votes for and 231 against, and says the district began operating in 1941–42; it is a later state compilation, not the signed election return. [2] A village-commissioned historic assessment describes the 1939 fire that destroyed the older wing of the Mulberry Street school, and reports that after a new school opened in 1952 the Mulberry Street building continued to serve lower elementary grades. [3] Separately, the Rhinebeck Historical Society identifies a series of schoolhouse photographs as taken in July 1941 and says the one-room schools had closed by the end of the 1950s. [4] Those accounts do not prove any particular school's exact closing date, the 1941 meeting venue, or a connection between a pictured building and a numbered legal district.",
+   "Separately, National Register and National Historic Landmark inventories document two surviving rural schoolhouses on their parcels in the Town of Rhinebeck—the frame Hook Schoolhouse at 543 River Road (ca. 1877 per the town MRA vs. 1887 inscribed on the front gable) and the board-and-batten Ellerslie / Morton Schoolhouse at 383 Morton Road (dated c. 1840s–ca. 1860 across surveys and later converted to a residence). [5] A third MRA candidate, St. Peter’s Lutheran (Stone Church) schoolhouse on U.S. Route 9, remains unresolved because its 1975 National Register nomination is not yet digitized. [6]"
   ],
   "sources": [
    {
@@ -339,6 +351,16 @@
     "locator": "one-room schoolhouse photographs and captions",
     "title": "Rhinebeck Historical Society, From the Archives, May 2026",
     "url": "https://starrlibrary.org/from-the-archives-may-2026/"
+   },
+   {
+    "locator": "HRNHLD inventories RB 6171 (543 River Rd) and RB 6069 (383 Morton Rd)",
+    "title": "National Register NRIS #90002219 (Hudson River Historic District NHL)",
+    "url": "https://npgallery.nps.gov/AssetDetail/NRIS/90002219"
+   },
+   {
+    "locator": "U.S. Route 9 complex (nomination PDF not yet digitized)",
+    "title": "National Register NRIS #75001182 (Evangelical Lutheran Church of St. Peter)",
+    "url": "https://npgallery.nps.gov/AssetDetail/NRIS/75001182"
    }
   ]
  },
@@ -646,7 +668,8 @@
    "Wheatland District No. 10 (North Road): George E. Slocum’s later history gives two dates for the division. His account on pages 102–103 expressly dates it to 1843; on page 55 he places it two years after the 1842 construction of the Scottsville school, implying 1844. The accounts agree that the western portion went to the Garbutt district and the eastern portion to Scottsville District No. 1. Slocum reports that the east portion included the old schoolhouse and that its bricks were reused in the 1844 Scottsville addition. The addition is a separate event from the legal division. Neither account establishes a surveyed boundary or a precise schoolhouse location. [4] [5]",
    "Why the dates may differ: the contemporary state digest explains that if trustees did not consent to an alteration, the existing districts continued unchanged until three months after written notice was served. The law directed the town clerk to record the superintendent’s proceedings. A late-1843 order could therefore have taken effect in 1844, but no order, consent or notice for No. 10 has been verified. Both dates remain in view without assigning either to a specific legal step. [6] In Williams v. Larkin (1846), a different case, the court held that one transfer took effect immediately with trustee consent and noted that two transfers ordered together could take effect at different times. Check consent or notice separately for the Garbutt and Scottsville transfers. [11]",
    "Primary findings in Wheatland School Papers, vol. 22: PDF pp. 342–345 establish that District No. 10 was a joint Wheatland and Chili district (17 children taught, 13 from Wheatland and 4 from Chili) with its schoolhouse in Wheatland, per the trustees’ report dated January 1, 1843 and endorsed as filed February 21, 1843; the report does not give the split date or parcel. PDF pp. 415–417 document joint Wheatland and Le Roy District No. 9 (trustees’ report dated January 1, 1844, schoolhouse on the Wheatland side, parcel unknown). PDF pp. 409–413 preserve a separate boundary alteration—the Almond Skinner farm transfer from District 5 to District 7—with district consents dated December 16, 1844 and the town superintendent’s signed order dated December 23, 1844; this same-town case illustrates distinct consent and order dates without dating the No. 10 split. [7]",
-   "Remaining local records and earlier Wheatland schoolhouse leads: compare Garbutt and Scottsville trustees’ reports in vol. 22 (1843 section, PDF pp. 290–356; 1844 section, pp. 358–419), the 1834–1860 supervisors’ book, and the 1842–1843 town audits; the District No. 1 attendance register for 1850–1854 is a later operating record, not proof of the split date. [7] [8] [9] Earlier Wheatland schoolhouses documented in Slocum and local histories—Belcoda’s 1811 log schoolhouse, Garbutt’s 1813 crossroads and cemetery-hill buildings, Scottsville’s Rochester Street schoolhouse, the 1824 Scottsville Academy, and the District 1 brick schoolhouse on East Third Street—remain at locality level pending deeds or period maps. [4] [5] [12] A separate later case is Scottsville’s contested 1868 annexation of District No. 2 and the 1869 Brown’s Avenue building (check Wheatland School Papers, vol. 24). [5] [10]"
+   "Remaining local records and earlier Wheatland schoolhouse leads: compare Garbutt and Scottsville trustees’ reports in vol. 22 (1843 section, PDF pp. 290–356; 1844 section, pp. 358–419), the 1834–1860 supervisors’ book, and the 1842–1843 town audits; the District No. 1 attendance register for 1850–1854 is a later operating record, not proof of the split date. [7] [8] [9] Earlier Wheatland schoolhouses documented in Slocum and local histories—Belcoda’s 1811 log schoolhouse, Garbutt’s 1813 crossroads and cemetery-hill buildings, Scottsville’s Rochester Street schoolhouse, the 1824 Scottsville Academy, and the District 1 brick schoolhouse on East Third Street—remain at locality level pending deeds or period maps. [4] [5] [12] A separate later case is Scottsville’s contested 1868 annexation of District No. 2 and the 1869 Brown’s Avenue building (check Wheatland School Papers, vol. 24). [5] [10]",
+   "Gates District No. 3 and Gates–Chili centralization: In the Town of Gates, District No. 3’s Lincoln Park schoolhouses (built 1837, replaced 1853 and 1912–13) passed to the City of Rochester as School No. 44 when Rochester annexed the Lincoln Park section on January 1, 1919. [13] In a later contested dissolution and annexation of remaining Gates Common School District No. 3 territory to Gates–Chili Union Free School District No. 1 (documented in NYSA Series B0554-82, Box 13, Folder 10), objectants indexed April 28, 1950 district meeting minutes alongside August 1927 and January 1948 Gates maps showing District No. 3’s exclusion, 1928–30 Rochester parcel surveys, and a January 8, 1931 Rochester Board of Education resolution. Gates–Chili Central School District No. 1 was designated November 17, 1955 and approved 1,680–441 on December 8, 1955 (operating 1956–57), absorbing UF1 Gates/Chili while C3 Gates no longer appeared on the constituent roster. [14] [15]"
   ],
   "sources": [
    {
@@ -708,6 +731,21 @@
     "title": "Mendon-Honeoye Falls-Lima Sentinel, June 18, 2020 (reprinting Garbutt local history)",
     "url": "https://mhflsentinel.com/wp-content/uploads/2020/06/2020.06.18.indd-pages-1-16-final-color.pdf#page=16",
     "locator": "P. 16, 1813 Garbutt crossroads schoolhouse lead"
+   },
+   {
+    "title": "History of the Public Schools of Rochester, New York, 1813–1935",
+    "url": "https://www.libraryweb.org/~digitized/books/History_of_the_Public_Schools_of_Rochester_NY.pdf#page=83",
+    "locator": "PDF p. 83, Lincoln Park – School No. 44 (1837–1919 annexation)"
+   },
+   {
+    "title": "NYSED Master Plan for School District Reorganization, 1958",
+    "url": "https://www.p12.nysed.gov/mgtserv/sch_dist_org/docs/Master_Plan_For_School_District_Reorganization_Volume1.pdf#page=413",
+    "locator": "Printed p. 411 / PDF p. 413, Gates–Chili Central School District No. 1"
+   },
+   {
+    "title": "Gates Chili Central School District, History",
+    "url": "https://www.gateschili.org/history",
+    "locator": "1955 Gates–Chili centralization overview"
    }
   ]
  },

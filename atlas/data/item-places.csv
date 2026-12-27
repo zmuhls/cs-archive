@@ -52,8 +52,14 @@ S0060_001,"MANHASSET (SCHOOL DISTRICT 6)",Manhasset,Nassau,locality,area mapped,
 S0060_001,"PLANDOME (SCHOOL DISTRICT 6)",Plandome,Nassau,locality,area mapped,"Checked against IMG_3849.jpeg: printed inside the red-outlined School District 6 boundary east of Manhasset Bay."
 S0060_001,"KENSINGTON",Kensington,Nassau,locality,adjacent area shown on map,"Checked against IMG_3849.jpeg: printed west of Manhasset Bay outside the red School District 6 boundary."
 S0060_001,"ROSLYN",Roslyn,Nassau,locality,adjacent area shown on map,"Checked against IMG_3849.jpeg: printed at lower right outside the red School District 6 boundary (adjacent 'SCHOOL DISTRICT 8' stamped at lower left)."
-S0061,"Munsey Park, New York",Munsey Park,Nassau,locality,area mapped,
-S0062,"North Hempstead, New York",North Hempstead,Nassau,town,area mapped,
+S0061,"Subdivision Map of MUNSEY PARK, In Town of North Hempstead, Nassau County, N.Y.",Munsey Park,Nassau,locality,area mapped,"Checked against IMG_3850.jpeg (NYSA Series A3247-87): Hasset Realty Corporation subdivision map printed May 1928 (OCR misattributed to Stout Realty Corp., 1917)."
+S0061,"Manhasset School District / Manhasset R.R. Station (Plandome Road School symbol)",Manhasset,Nassau,locality,school district and adjacent community,"Checked against IMG_3850.jpeg: red-ink May 1, 1930 annotation 'Munsey Park Section / Manhasset School District'; map marks I-shaped 'School' building on west side of Plandome Road and Manhasset R.R. Station."
+S0061,"Town of North Hempstead, Nassau County, N.Y.",North Hempstead,Nassau,town,town mapped,"Checked against IMG_3850.jpeg: title block locates Munsey Park in Town of North Hempstead, Nassau County."
+S0061,"To Plandome (Plandome Road)",Plandome,Nassau,locality,adjacent village named on map,"Checked against IMG_3850.jpeg: directional label 'To Plandome' at north edge of Plandome Road."
+S0061,"To Roslyn (North Hempstead Turnpike)",Roslyn,Nassau,locality,adjacent village named on map,"Checked against IMG_3850.jpeg: directional label 'To Roslyn' along North Hempstead Turnpike."
+S0062,"TOWN OF NORTH HEMPSTEAD, NASSAU COUNTY, N.Y., ZONING MAP OF SCHOOL DISTRICT 6",North Hempstead,Nassau,town,town mapped,"Checked against IMG_3851.jpeg (NYSA Series A3247-87): undated zoning map prepared by Richard Schermerhorn Jr. (no Town Clerk stamp appears on sheet)."
+S0062,"MANHASSET (School District 6)",Manhasset,Nassau,locality,area mapped,"Checked against IMG_3851.jpeg: Manhasset printed within School District 6 limits east of Manhasset Bay."
+S0062,"PLANDOME (Incorporated Village)",Plandome,Nassau,locality,area mapped,"Checked against IMG_3851.jpeg: incorporated Village of Plandome shown inside School District 6 limits."
 S0063-001,"Manhasset, Nassau County, NY",Manhasset,Nassau,locality,area mapped,
 S0064_001,"County of Broome (Susquehanna Valley Home and Industrial School for Orphan and Indigent Children)",,Broome,county,county of institution,"Checked against IMG_3853.jpeg (NYSA Series B0554-82, Box 13, Folder 53): Sept. 28, 1921 Regents Rule 59 certification (no municipality named on sheet); machine label hallucinated Saugatuck, Michigan, Van Buren County."
 S0065,"Chenango County, NY",,Chenango,county,place printed on or assigned to the item,
@@ -79,10 +85,13 @@ S0066_001,"District No. 1, Town of Scio, Allegany County",Scio,Allegany,town,dis
 S0066_3,"Allegany County, New York",,Allegany,county,place printed on or assigned to the item,
 S0067,"Albany, New York",Albany,Albany,locality,place printed on or assigned to the item,
 S0067-002,Albany County,,Albany,county,place printed on or assigned to the item,
-S0068-002,"Albany, New York",Albany,Albany,locality,place printed on or assigned to the item,
-S0068_1,Albany County,,Albany,county,place printed on or assigned to the item,
-S0068_3,"Union Free School, Colonie, Albany County",Colonie,Albany,town,district,
+S0068-002,"Common School District No. 2, Town of Colonie, County of Albany",Colonie,Albany,town,district territory,"Checked against IMG_3876.jpeg (NYSA Series B0554-82, Box 13, Folder 44): Feb. 21, 1930 notice for the March 21, 1930 special meeting."
+S0068-002,"ROESSLEVILLE SCHOOL, Stop 28 Schenectady Road, Albany New York",Roessleville,Albany,locality,school community and postal address,"Checked against IMG_3876.jpeg: header places the notice at Roessleville School, Stop 28 Schenectady Road (Albany postal address); specific 1930 building lot unresolved."
+S0068-002,"ROESSLEVILLE SCHOOL, Stop 28 Schenectady Road",albany-colonie-roessleville-school,,unresolved,named meeting place,"Checked against IMG_3876.jpeg: special meeting called in the school auditorium on March 21, 1930; original Schenectady Rd building site unverified."
+S0068_1,"Common School District No. 2, Town of Colonie, County of Albany",Colonie,Albany,town,district territory,"Checked against IMG_3875.jpeg (NYSA Series B0554-82, Box 13, Folder 44, tab hand-written B0544-82): Feb. 11, 1930 voters' petition (recd Apr. 9, 1930); OCR misread Box 13 as Box 31 and District No. 2 as No. 5."
+S0068_3,"2-Colonie Union Free School, Albany County (March 21, 1930 special meeting)",Colonie,Albany,town,district territory,"Checked against IMG_3877.jpeg (NYSA Series B0554-82, Box 13, Folder 44): page 1 of March 21, 1930 minutes recording the 306–202 Union Free School vote."
 S0068_004,"2-Colonie Union Free School, Albany County",Colonie,Albany,town,district territory,"Checked against IMG_3878.jpeg (NYSA Series B0554-82, Box 13, Folder 44; tab writes B0544-82): page 2 of trustee election minutes; machine label garbled folder tab as 'T. Chance Gunn Free School, Box 37 Folder 42'."
+S0068_005,"2-Colonie Union Free School, Albany County (March 21, 1930 special meeting, p. 3; sworn April 1, 1930)",Colonie,Albany,town,district territory,"Checked against IMG_3879.jpeg (NYSA Series B0554-82, Box 13, Folder 44): page 3 of trustee election minutes (1:15 A.M. adjournment; Albany County notary jurat)."
 S0069_001,"Union Free School District #7 of the town of Augusta (Towns of Augusta, Marshall and Sangerfield, Oneida County)",Augusta,Oneida,town,district territory,"Checked against IMG_3880.jpeg (NYSA Series B0554-82, Box 13, Folder 41): Oct. 1968 NYSED reply noting UFSD #7 organization papers were lost in the 1911 Capitol fire."
 S0069_001,"Oriskany Falls Union Free School / Oriskany Falls, New York 13425",Oriskany Falls,Oneida,locality,school community and correspondent address,"Checked against IMG_3880.jpeg: Regents action March 19, 1896; graded as High School 1913 (OCR misread as 'Many Falls' / 'Stoughton High School in 1893')."
 S0069_001,"Towns of Augusta, Marshall and Sangerfield, Oneida County (underlying Oct. 16, 1968 inquiry)",Marshall,Oneida,town,joint district territory,"Legible through translucent carbon reply on IMG_3880.jpeg in Lionel E. Krohn's Oct. 16, 1968 inquiry for UFSD #7."
@@ -91,8 +100,9 @@ S0069_001,"Madison County (underlying Oct. 16, 1968 inquiry for UFSD #7)",,Madis
 S0069_001,"Albany, New York 12224 (NY State Education Department)",Albany,Albany,locality,place of correspondence,"Checked against IMG_3880.jpeg: NYSED Division of Educational Finance letterhead."
 S0071_1,"Common School District No. 3, Town of Gates, County of Monroe (dissolution and annexation to UFSD No. 1, Towns of Gates and Chili)",Gates,Monroe,town,district territory,"Checked against IMG_3882.jpeg (NYSA Series B0554-82, Box 13, Folder 10): folder tab and cover spell Monroe cleanly; replaces machine OCR 'Morroe County'."
 S0071_1,"Union Free School District No. 1, Towns of Gates and Chili, County of Monroe",Chili,Monroe,town,district territory,"Checked against IMG_3882.jpeg (NYSA Series B0554-82, Box 13, Folder 10): annexing district in contested Gates Common School District No. 3 dissolution."
-S0071_2,"Gates and Chili, Monroe County",Chili,Monroe,town,district territory,
-S0071_2,"Gates and Chili, Monroe County",Gates,Monroe,town,district territory,
+S0071_2,"Town of Gates School District No. 3 (Box 13, Folder 10, Gates and Chili, Monroe County)",Gates,Monroe,town,district territory,"Checked against IMG_3883.jpeg (NYSA Series B0554-82, Box 13, Folder 10): exhibit index listing April 28, 1950 meeting minutes, 8 affidavits, and 1927/1948 Gates district maps."
+S0071_2,"Gates and Chili, Monroe County (Folder 10)",Chili,Monroe,town,annexing district territory,"Checked against IMG_3883.jpeg: handwritten folder tab 'Gates and Chili, Monroe County' for annexation to UFSD No. 1."
+S0071_2,"City of Rochester, New York (1928/1930 parcel surveys & Jan. 8, 1931 Board of Education resolution)",Rochester,Monroe,locality,adjacent city and parcel survey subject,"Checked against IMG_3883.jpeg: items 10–14 cite the City of Rochester School District, 1928/1930 parcel surveys, and Jan. 8, 1931 Board of Education resolution."
 s0026,"Glens Falls, N.Y.",Glens Falls,Warren,locality,place printed on or assigned to the item,
 s0032-003,"Albany, New York",Albany,Albany,locality,place printed on or assigned to the item,
 s0056-002,"Rochester, New York",Rochester,Monroe,locality,place printed on or assigned to the item,
