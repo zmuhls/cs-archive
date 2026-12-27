@@ -414,14 +414,15 @@ where each coordinate comes from. `dev/leaflet/archive-map.html` is the earlier 
 
 - Import the rest of the B0494 register entries (only the 61 scan-verified cases are records now; the other pages are indexed by county).
 - Add NYSTA membership rolls and the district notecards as place mentions, in batches that can be audited.
-- Confirm additional building sites beyond the 6 verified `exact` pins (Lenox District No. 4, Clarkson Academy, Sterling District No. 5 / No. 16, Rhinebeck 16 Oak St, Rhinebeck 6 Mulberry St, and Greene 10 N Canal St): Wheatland No. 10, Greene 1941 auditorium, Clarkson District 4, Guilderland District 7 (original 1879 lot), Rhinebeck MRA schoolhouses, and 36 open questions in `atlas/data/leads.csv`.
-- Read remaining item pages against their photographs and fill the reviewed-transcript slot (20 items checked against photographs on 2026-12-09; 59 unchecked-only auto-flagged repetition items remain).
+- Confirm additional building sites beyond the 8 verified `exact` pins (Lenox District No. 4, Clarkson Academy, Sterling District No. 5 / No. 16, Rhinebeck 16 Oak St, Rhinebeck 6 Mulberry St, Rhinebeck Hook Schoolhouse 543 River Rd, Rhinebeck Ellerslie / Morton Schoolhouse 383 Morton Rd, and Greene 10 N Canal St): Wheatland No. 10, Greene 1941 auditorium, Clarkson District 4, Guilderland District 7 (original 1879 lot), Rhinebeck St. Peter's Lutheran / Stone Church schoolhouse (`NRIS #75001182`), Colonie Roessleville School (Stop 28 Schenectady Rd), and 35 open questions in `atlas/data/leads.csv`.
+- Read remaining item pages against their photographs and fill the reviewed-transcript slot (27 items checked against photographs across 34 rows on 2026-12-09 and 2026-12-27; 57 unchecked-only auto-flagged repetition items remain).
 - South Kortright and the notecard collection pages hold two machine readings of every page; pick or merge.
 
 ---
 
 ### Done
 
+- Dec. 27 (`batch/2026-12-27-colonie-gates-rhinebeck`): added 2 NRHP/NHL + NYS SAM rooftop `exact` sites in Rhinebeck (`dutchess-rhinebeck-hook-schoolhouse` at 543 River Rd, `dutchess-rhinebeck-ellerslie-schoolhouse` at 383 Morton Rd) and 2 `unresolved` sites (`dutchess-rhinebeck-stone-church-schoolhouse`, `albany-colonie-roessleville-school`); photo-verified 7 archival items (`S0068_1`, `S0068-002`, `S0068_3`, `S0068_005`, `S0071_2`, `S0061`, `S0062`); added 7 records covering Rhinebeck MRA/NHL schoolhouses, 1930 Colonie District No. 2 UFSD / 1948–49 South Colonie centralization, and 1919 Rochester / 1950 Gates District No. 3 / 1955 Gates–Chili centralization; updated `Albany`, `Dutchess`, and `Monroe` county accounts and `leads.csv` (35 open leads); rebuilt `_data/atlas.json` (713 KB) and `assets/atlas/geo.js` (36 KB) with 0 problems (**308 records**, **301 places**: `8 exact`, `4 approximate`, `114 locality`, `166 town`, `9 unresolved`; **77 of 313 items linked**, **84 flagged items**).
 - Dec. 12: implemented a shared visual refresh and search-first map layout. Jekyll build and desktop/mobile browser checks passed; publication is a separate step.
 
 #### 2026-12-09 — Archival Reconciliation, Verified Exact Sites & Site Refresh

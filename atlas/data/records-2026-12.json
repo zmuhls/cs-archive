@@ -955,5 +955,226 @@
     "places": [
       {"place": "Pittstown", "county": "Rensselaer", "level": "town", "as_written": "Pittstown School District No. 9 (South Cross Rd & St. Croix / Otter Creek Rd)", "role": "district territory"}
     ]
+  },
+  {
+    "id": "dutchess-rhinebeck-hook-schoolhouse",
+    "title": "Hook Schoolhouse / North Hook Schoolhouse at 543 River Road, Rhinebeck",
+    "kind": "Schoolhouse",
+    "types": ["schoolhouse", "designation", "record"],
+    "stages": [
+      {"date": "1877", "type": "schoolhouse", "label": "frame one-room schoolhouse erected ca. 1877 (Rhinebeck Town MRA)"},
+      {"date": "1887", "type": "schoolhouse", "label": "date 1887 inscribed in front gable apex (Hudson River HD NHL inventory RB 6171)"},
+      {"date": "1941-07", "type": "record", "label": "Frank L. Asher photograph of ‘North Hook School’ (Rhinebeck Historical Society)"},
+      {"date": "1979-03-07", "type": "designation", "label": "listed in Sixteen Mile Historic District"},
+      {"date": "1990-12-14", "type": "designation", "label": "listed in Hudson River Historic District NHL (NRIS #90002219)"}
+    ],
+    "collection": "outside",
+    "county": "Dutchess",
+    "event_start": 1877,
+    "event_end": 1990,
+    "event_label": "ca. 1877 (MRA) or 1887 (gable apex) (built); July 1941 (Asher photo); March 7, 1979 & December 14, 1990 (NRHP/NHL)",
+    "certainty": "disputed",
+    "summary": "The Hudson River Historic District NHL inventory (NRIS #90002219, listed December 14, 1990, RB 6171, 146611.pdf) and the Rhinebeck Town MRA (property G, map A, original site; Sixteen Mile Historic District listed March 7, 1979) document the frame one-room Hook Schoolhouse on its one-acre dry-laid stone-wall parcel at 543 River Road (County Road 103) and Lower Hook Road, matched to NYS Address Points rooftop DUTC035628. The MRA dates construction to ca. 1877, whereas the NHL inventory notes ‘The date 1887 is inscribed in the front gable apex’ and does not print the literal word ‘unmoved’. A July 1941 Frank L. Asher photograph labels it ‘North Hook School’.",
+    "source_url": "https://npgallery.nps.gov/AssetDetail/NRIS/90002219",
+    "source_locator": "National Register of Historic Places, NRIS #90002219 (Hudson River HD NHL), RB 6171 (146611.pdf); Rhinebeck Town MRA, p. 9",
+    "extra_sources": [
+      {"url": "https://rhinebeckhistory.org/HRH_Data_Pages_Images/146611.pdf", "label": "Hudson River Historic District NHL inventory RB 6171 (146611.pdf)"},
+      {"url": "https://npgallery.nps.gov/GetAsset/1b0940e1-be51-40c7-b776-4b9f75658104", "label": "Rhinebeck Town MRA nomination PDF (property G, original site)"},
+      {"url": "https://rhinebeckhistory.org/RHS_Data_Pages_Images/RHSdata_detail.asp?ab=5&PK_sITEM_NO=1995-001.02.03&rpage=1&pagesize=", "label": "Rhinebeck Historical Society: July 1941 Frank L. Asher photo (‘North Hook School’, 1995-001.02.03)"},
+      {"url": "https://nysgeohub.ny.gov/arcgis/rest/services/Address/NYS_Address_Points/MapServer/0", "label": "NYS Address Points rooftop coordinate (DUTC035628, 543 River Rd)"}
+    ],
+    "review": "Verified via Hudson River HD NHL inventory (146611.pdf), Rhinebeck Town MRA, and NYS Address Points rooftop DUTC035628; ca. 1877 vs. 1887 construction date discrepancy preserved.",
+    "places": [
+      {"place": "dutchess-rhinebeck-hook-schoolhouse", "level": "site", "as_written": "Hook Schoolhouse / North Hook Schoolhouse (543 River Rd)", "role": "verified schoolhouse site"},
+      {"place": "Rhinebeck", "county": "Dutchess", "level": "town", "as_written": "Town of Rhinebeck", "role": "town"}
+    ]
+  },
+  {
+    "id": "dutchess-rhinebeck-ellerslie-schoolhouse",
+    "title": "Ellerslie / Morton Schoolhouse at 383 Morton Road, Rhinebeck",
+    "kind": "Schoolhouse",
+    "types": ["schoolhouse", "instruction", "record", "reuse", "designation"],
+    "stages": [
+      {"date": "1845", "type": "schoolhouse", "label": "schoolhouse built c. 1840s (NHL RB 6069), c. 1845 (2014 MRA update), or ca. 1860 (1979 MRA)"},
+      {"date": "1903", "type": "instruction", "label": "Ellerslie school pupils booklet (1903–04, Museum of Rhinebeck History)"},
+      {"date": "1942-02", "type": "record", "label": "Frank L. Asher photograph of ‘Morton School’ (Rhinebeck Historical Society)"},
+      {"date": "1979-03-07", "type": "designation", "label": "listed in Sixteen Mile Historic District"},
+      {"date": "1990-12-14", "type": "designation", "label": "listed in Hudson River Historic District NHL (NRIS #90002219)"},
+      {"date": "2014-06-09", "type": "reuse", "label": "Rhinebeck Town MRA update records conversion to residence"}
+    ],
+    "collection": "outside",
+    "county": "Dutchess",
+    "event_start": 1840,
+    "event_end": 2014,
+    "event_label": "c. 1840s / c. 1845 / ca. 1860 (built); 1903–04 (pupil booklet); Feb. 1942 (Asher photo); March 7, 1979 & Dec. 14, 1990 (NRHP/NHL); June 9, 2014 (MRA update: residence)",
+    "certainty": "disputed",
+    "summary": "The Hudson River Historic District NHL inventory (NRIS #90002219, RB 6069, 847079.pdf), Rhinebeck Town MRA (property P, map A, original site; Sixteen Mile HD listed March 7, 1979), and June 9, 2014 MRA Update (02716-0170) document the board-and-batten Gothic Revival Ellerslie or Morton Schoolhouse (attributed to A. J. Davis, associated with the Levi P. Morton estate) at the northwest corner of 383 Morton Road and Mill Road, matched to NYS Address Points rooftop DUTC048704 and converted in place to a residence. Sources vary on its construction date (c. 1840s in NHL RB 6069, c. 1845 in the 2014 update, ca. 1860 in the MRA PDF) and do not print the literal word ‘unmoved’. Separate records document pupils in 1903–04 (RM.1996.0179) and a February 1942 Frank L. Asher photograph (1995-001.02.01).",
+    "source_url": "https://npgallery.nps.gov/AssetDetail/NRIS/90002219",
+    "source_locator": "National Register of Historic Places, NRIS #90002219 (Hudson River HD NHL), RB 6069 (847079.pdf); Rhinebeck Town MRA 2014 Update (02716-0170)",
+    "extra_sources": [
+      {"url": "https://rhinebeckhistory.org/HRH_Data_Pages_Images/847079.pdf", "label": "Hudson River Historic District NHL inventory RB 6069 (847079.pdf)"},
+      {"url": "https://rhinebeckhistory.org/Rhinebeck_TownMultiResourceDistrict_Data_Pages_Images_2014_06/Morton%20School%20House-%20383%20Morton%20Road.pdf", "label": "Rhinebeck Town MRA 2014 Update: Morton School House, 383 Morton Rd"},
+      {"url": "https://rhinebeckhistory.org/MRH_Data_Pages_Images/MRHdata_detail.asp?ab=67&PK_sITEM_NO=RM.1996.0179&rpage=1&pagesize=", "label": "Museum of Rhinebeck History: 1903–04 Ellerslie school pupils booklet (RM.1996.0179)"},
+      {"url": "https://rhinebeckhistory.org/RHS_Data_Pages_Images/RHSdata_detail.asp?ab=3&PK_sITEM_NO=1995-001.02.01&rpage=1&pagesize=", "label": "Rhinebeck Historical Society: Feb. 1942 Frank L. Asher photo (‘Morton School’, 1995-001.02.01)"},
+      {"url": "https://nysgeohub.ny.gov/arcgis/rest/services/Address/NYS_Address_Points/MapServer/0", "label": "NYS Address Points rooftop coordinate (DUTC048704, 383 Morton Rd)"}
+    ],
+    "review": "Verified via Hudson River HD NHL inventory (847079.pdf), 2014 MRA update, and NYS Address Points rooftop DUTC048704; construction-date variance (c. 1840s / c. 1845 / ca. 1860) preserved.",
+    "places": [
+      {"place": "dutchess-rhinebeck-ellerslie-schoolhouse", "level": "site", "as_written": "Ellerslie / Morton Schoolhouse (383 Morton Rd)", "role": "verified schoolhouse site"},
+      {"place": "Rhinebeck", "county": "Dutchess", "level": "town", "as_written": "Town of Rhinebeck", "role": "town"}
+    ]
+  },
+  {
+    "id": "dutchess-rhinebeck-stone-church-schoolhouse",
+    "title": "St. Peter’s Lutheran (Stone Church) schoolhouse near U.S. Route 9, Rhinebeck",
+    "kind": "Schoolhouse",
+    "types": ["schoolhouse", "designation", "record"],
+    "stages": [
+      {"date": "1920", "type": "record", "label": "c. 1920 postcard of ‘Stone Church School District #6’ (Museum of Rhinebeck History)"},
+      {"date": "1941-07", "type": "record", "label": "July 1941 Frank L. Asher photograph of ‘Stone Church School’ (Rhinebeck Historical Society)"},
+      {"date": "1975-04-24", "type": "designation", "label": "Evangelical Lutheran Church of St. Peter listed on National Register (NRIS #75001182, 3 contributing buildings)"}
+    ],
+    "collection": "outside",
+    "county": "Dutchess",
+    "event_start": 1920,
+    "event_end": 1975,
+    "event_label": "c. 1920 (District #6 postcard); July 1941 (Asher photo); April 24, 1975 (NRIS #75001182 church complex listing)",
+    "summary": "The Rhinebeck Town MRA (pp. 15–16) notes the Evangelical Lutheran Church of St. Peter (NRIS #75001182, listed April 24, 1975, 2.25 miles north of Rhinebeck on U.S. Route 9, three contributing buildings) ‘with its two cemeteries, parsonage and schoolhouse.’ A c. 1920 postcard (RM.1996.0188) and a July 1941 Frank L. Asher photograph (1995-001.02.06) refer to ‘Stone Church School District #6’ and ‘Stone Church School.’ Because the #75001182 nomination PDF is not yet digitized on NPGallery (NAID 75312584) and NYS Address Points only separate the church (6991 Route 9) from the 1798 Quitman House parsonage (7015 Route 9), the schoolhouse building and its unmoved status remain unresolved.",
+    "source_url": "https://npgallery.nps.gov/AssetDetail/NRIS/75001182",
+    "source_locator": "National Register of Historic Places, NRIS #75001182 (Evangelical Lutheran Church of St. Peter); Rhinebeck Town MRA, pp. 15–16",
+    "extra_sources": [
+      {"url": "https://catalog.archives.gov/id/75312584", "label": "National Archives catalog record for NRIS #75001182 (NAID 75312584)"},
+      {"url": "https://rhinebeckhistory.org/MRH_Data_Pages_Images/MRHdata_detail.asp?ab=76&PK_sITEM_NO=RM.1996.0188&rpage=1&pagesize=", "label": "Museum of Rhinebeck History: c. 1920 postcard ‘Stone Church School District #6’ (RM.1996.0188)"},
+      {"url": "https://rhinebeckhistory.org/RHS_Data_Pages_Images/RHSdata_detail.asp?ab=8&PK_sITEM_NO=1995-001.02.06&rpage=1&pagesize=", "label": "Rhinebeck Historical Society: July 1941 Frank L. Asher photo (‘Stone Church School’, 1995-001.02.06)"}
+    ],
+    "review": "NRIS #75001182 nomination PDF not digitized; kept unresolved at town level until the nomination text or parcel survey identifies the schoolhouse building.",
+    "places": [
+      {"place": "dutchess-rhinebeck-stone-church-schoolhouse", "level": "unresolved", "as_written": "St. Peter’s Lutheran / Stone Church Schoolhouse (U.S. Route 9)", "role": "schoolhouse"},
+      {"place": "Rhinebeck", "county": "Dutchess", "level": "town", "as_written": "Town of Rhinebeck", "role": "town"}
+    ]
+  },
+  {
+    "id": "albany-colonie2-1930-ufsd",
+    "title": "Colonie Common School District No. 2 (Roessleville) votes to become a union free school",
+    "kind": "Union free school formation",
+    "types": ["vote", "record"],
+    "stages": [
+      {"date": "1930-02-11", "type": "vote", "label": "voters’ petition under Education Law § 141 calling special meeting"},
+      {"date": "1930-02-21", "type": "vote", "label": "trustees’ notice issued from Roessleville School, Stop 28 Schenectady Road"},
+      {"date": "1930-03-21", "type": "vote", "label": "special meeting at schoolhouse (306 yes, 202 no; five trustees elected, adjourning 1:15 A.M. March 22)"},
+      {"date": "1930-04-01", "type": "record", "label": "minutes sworn by clerk O. D. Kairnes and E. R. Vosburgh before Notary Public Carrie L. Kairnes"},
+      {"date": "1930-04-09", "type": "record", "label": "petition stamped received by NYSED"}
+    ],
+    "collection": "archive",
+    "county": "Albany",
+    "event_start": 1930,
+    "event_end": 1930,
+    "event_label": "February 11, 1930 (petition); February 21 (notice); March 21 (special meeting & 306–202 vote); April 1 (notarized); April 9 (NYSED receipt)",
+    "summary": "Five photographed sheets from NYSA Series B0554-82, Box 13, Folder 44 (‘2-Colonie Union Free School, Albany County’; tab hand-written B0544-82) document the conversion of Common School District No. 2, Town of Colonie, into Union Free School District No. 2. Twenty-eight voters petitioned the trustees on February 11, 1930 (S0068_1, stamped RECEIVED APR 9 1930); clerk O. D. Kairnes issued the February 21 notice from ‘ROESSLEVILLE SCHOOL, Stop 28 Schenectady Road, Albany New York’ for a March 21 meeting in the school auditorium (S0068-002); and on March 21, 1930 electors chose E. Vosburg as chairman (266–187 over John Fisher), adopted the Union Free School resolution 306 to 202 out of 508 votes, and elected five trustees (H. J. Laning, H. McClellan, Grover Long, A. Hagey, and Geo. Smith) before adjourning at 1:15 A.M. (S0068_3, S0068_004, S0068_005, sworn April 1, 1930). No NRHP listing, Pomeroy marker, or municipal survey confirms an unmoved 1930 building on Schenectady Road, so the schoolhouse site remains unresolved.",
+    "source_path": "/artifacts/s0068-1/",
+    "source_locator": "NYSA Series B0554-82, Box 13, Folder 44; archive items S0068_1, S0068-002, S0068_3, S0068_004, and S0068_005 (IMG_3875–IMG_3879)",
+    "extra_sources": [
+      {"site_path": "/artifacts/s0068-002/", "label": "Item S0068-002: February 21, 1930 notice from Roessleville School, Stop 28 Schenectady Rd"},
+      {"site_path": "/artifacts/s0068-3/", "label": "Item S0068_3: page 1 of March 21, 1930 special meeting minutes (306–202 vote)"},
+      {"site_path": "/artifacts/s0068-004/", "label": "Item S0068_004: page 2 of March 21, 1930 trustee election minutes"},
+      {"site_path": "/artifacts/s0068-005/", "label": "Item S0068_005: page 3 of minutes, 1:15 A.M. adjournment, and April 1, 1930 jurat"}
+    ],
+    "review": "Verified directly against all five archival photographs (IMG_3875.jpeg–IMG_3879.jpeg). Roessleville School (Stop 28 Schenectady Rd) kept unresolved.",
+    "places": [
+      {"place": "Colonie", "county": "Albany", "level": "town", "as_written": "Common School District No. 2, Town of Colonie", "role": "district territory"},
+      {"place": "Roessleville", "county": "Albany", "level": "locality", "as_written": "Roessleville School, Stop 28 Schenectady Road", "role": "school community"},
+      {"place": "albany-colonie-roessleville-school", "level": "unresolved", "as_written": "ROESSLEVILLE SCHOOL, Stop 28 Schenectady Road", "role": "named meeting place"}
+    ]
+  },
+  {
+    "id": "albany-colonie-south-central-1948",
+    "title": "South Colonie Central School District No. 1 absorbs Colonie UFSD No. 2 (Roessleville)",
+    "kind": "Central school formation",
+    "types": ["designation", "vote", "effective"],
+    "stages": [
+      {"date": "1948-12-20", "type": "designation", "label": "Central School District No. 1, Town of Colonie designated by Commissioner"},
+      {"date": "1949-02-05", "type": "vote", "label": "centralization approved 1,083–680 (2 blank/void)"},
+      {"date": "1949-02-05", "type": "effective", "label": "centralization effective February 5, 1949 (operating 1949–50)"}
+    ],
+    "collection": "outside",
+    "county": "Albany",
+    "event_start": 1948,
+    "event_end": 1949,
+    "event_label": "December 20, 1948 (designation); February 5, 1949 (1,083–680 vote & effective date); 1949–50 (first operating year)",
+    "summary": "The 1958 NYSED Master Plan (p. 23 / PDF p. 25) and South Colonie Central School District history record that Colonie Union Free School District No. 2 (the Roessleville district converted in March 1930, whose Union Free Roessleville High School graduated its first class in 1933) joined UF6, UF19, C1, C20, and C21 to form Central School District No. 1 of the Town of Colonie (South Colonie Central School). The district was designated December 20, 1948, approved by voters 1,083 to 680 (with 2 blank or void ballots) and effective February 5, 1949, and began operating in 1949–50.",
+    "source_url": "https://www.p12.nysed.gov/mgtserv/sch_dist_org/docs/Master_Plan_For_School_District_Reorganization_Volume1.pdf#page=25",
+    "source_locator": "NYSED Master Plan for School District Reorganization (1958), vol. 1, printed p. 23 (PDF p. 25)",
+    "extra_sources": [
+      {"url": "https://www.southcolonieschools.org/43903_2", "label": "South Colonie Central School District history (1933 Roessleville High School first class & 1949 centralization)"}
+    ],
+    "review": "NYSED 1958 Master Plan and district history checked; meeting venue for February 5, 1949 vote not established.",
+    "places": [
+      {"place": "Colonie", "county": "Albany", "level": "town", "as_written": "Central School District No. 1 of the Town of Colonie (incl. UF2 Colonie)", "role": "district territory"},
+      {"place": "Roessleville", "county": "Albany", "level": "locality", "as_written": "Roessleville (UF2 Colonie)", "role": "constituent community"}
+    ]
+  },
+  {
+    "id": "monroe-gates3-1950-annexation",
+    "title": "Objectants index exhibits in Gates District No. 3 dissolution and annexation to Gates–Chili UFSD No. 1",
+    "kind": "District annexation",
+    "types": ["vote", "record"],
+    "stages": [
+      {"date": "1927-08", "type": "record", "label": "Gates school district map in Supt. Andrew D. Oliver’s office showing exclusion of District No. 3"},
+      {"date": "1928-07-18", "type": "record", "label": "survey and map of parcels outside Rochester corporate limits in Rochester School District"},
+      {"date": "1930-12-18", "type": "record", "label": "survey and map revised to December 18, 1930"},
+      {"date": "1931-01-08", "type": "record", "label": "Rochester Board of Education resolution directing filing of survey and map"},
+      {"date": "1948-01", "type": "record", "label": "photostatic map for John C. Malloch from 1927 original showing exclusion of District No. 3"},
+      {"date": "1950-04-28", "type": "vote", "label": "Gates Common School District No. 3 meeting minutes (exhibit 1)"}
+    ],
+    "collection": "archive",
+    "county": "Monroe",
+    "event_start": 1927,
+    "event_end": 1950,
+    "event_label": "August 1927–January 1948 (submitted maps, 1928/1930 surveys & 1931 Rochester resolution); April 28, 1950 (Gates District No. 3 meeting minutes)",
+    "summary": "Two photographed sheets from NYSA Series B0554-82, Box 13, Folder 10 (‘Gates and Chili, Monroe County’) preserve the legal cover (S0071_1) and exhibit index (S0071_2, ‘INDEX TO DOCUMENTS SUBMITTED ON BEHALF OF OBJECTANTS’) in the contested dissolution of Common School District No. 3, Town of Gates, and annexation of its territory to Union Free School District No. 1, Towns of Gates and Chili. Item 1 indexes the April 28, 1950 district meeting minutes; items 2–9 list eight affidavits (Frank J. Turner, O. H. Hall, Vera Frederick, Frank J. Rebman, John C. Malloch, Raymond C. Keople, Lathrop D. Marsland, and Henry C. Mills); item 10 cites a Council on Postwar Problems (Rochester and Monroe County, Inc.) report; and items 11–15 document Rochester’s earlier 1919 annexation context via July 18, 1928 / revised December 18, 1930 parcel surveys, a January 8, 1931 Rochester Board of Education resolution, and August 1927 / January 1948 maps showing District No. 3’s exclusion. Post-1919 schoolhouse and meeting sites remain unlocated.",
+    "source_path": "/artifacts/s0071-1/",
+    "source_locator": "NYSA Series B0554-82, Box 13, Folder 10; archive items S0071_1 and S0071_2 (IMG_3882–IMG_3883)",
+    "extra_sources": [
+      {"site_path": "/artifacts/s0071-2/", "label": "Item S0071_2: Index to Documents Submitted on Behalf of Objectants (exhibits 1–15)"}
+    ],
+    "review": "Verified directly against the archival photographs (IMG_3882.jpeg, IMG_3883.jpeg). Kept at town/city level because post-1919 District No. 3 building and meeting sites are unlocated.",
+    "places": [
+      {"place": "Gates", "county": "Monroe", "level": "town", "as_written": "Common School District No. 3, Town of Gates", "role": "dissolved district territory"},
+      {"place": "Chili", "county": "Monroe", "level": "town", "as_written": "Union Free School District No. 1, Towns of Gates and Chili", "role": "annexing district territory"},
+      {"place": "Rochester", "county": "Monroe", "level": "locality", "as_written": "City of Rochester (1928/1930 surveys & Jan. 8, 1931 resolution)", "role": "adjacent city and parcel survey subject"}
+    ]
+  },
+  {
+    "id": "monroe-gates-chili-1955-centralization",
+    "title": "Rochester annexes Lincoln Park / Gates District No. 3 core (1919) and Gates–Chili centralizes (1955)",
+    "kind": "District annexation and centralization",
+    "types": ["schoolhouse", "effective", "designation", "vote"],
+    "stages": [
+      {"date": "1837", "type": "schoolhouse", "label": "Gates District No. 3 schoolhouse built at NW corner of Chili Ave & Thurston Rd (replaced 1853, 1912–13)"},
+      {"date": "1919-01-01", "type": "effective", "label": "Lincoln Park section annexed to City of Rochester; 1912–13 school becomes Rochester School No. 44"},
+      {"date": "1955-11-17", "type": "designation", "label": "Gates–Chili Central School District No. 1 designated"},
+      {"date": "1955-12-08", "type": "vote", "label": "centralization approved 1,680–441 (4 blank/void)"},
+      {"date": "1955-12-08", "type": "effective", "label": "centralization effective December 8, 1955 (operating 1956–57)"}
+    ],
+    "collection": "outside",
+    "county": "Monroe",
+    "event_start": 1837,
+    "event_end": 1956,
+    "event_label": "1837, 1853, 1912–13 (Lincoln Park schoolhouses); January 1, 1919 (Rochester annexation); November 17, 1955 (designation); December 8, 1955 (1,680–441 vote; operating 1956–57)",
+    "summary": "A History of the Public Schools of Rochester, New York, 1813–1935 (PDF p. 83) documents Gates District No. 3’s Lincoln Park schoolhouses (1837, 1853, and 1912–13 at Chili Avenue and Stanton Street) and records that Rochester annexed the Lincoln Park section on January 1, 1919, taking over the building as School No. 44—context behind the 1927–1948 exclusion maps and 1928–1931 Rochester parcel surveys in S0071_2. Later, the 1958 NYSED Master Plan (p. 411 / PDF p. 413) records the designation (November 17, 1955) and 1,680–441 voter approval (December 8, 1955; operating 1956–57) of Gates–Chili Central School District No. 1 embracing UF4, UF7, and C5 Gates, C2 Chili, UF1 Gates/Chili, and C11 Chili/Gates; C3 Gates is absent from the 1955 roster, consistent with its prior dissolution and annexation to UF1.",
+    "source_url": "https://www.p12.nysed.gov/mgtserv/sch_dist_org/docs/Master_Plan_For_School_District_Reorganization_Volume1.pdf#page=413",
+    "source_locator": "NYSED Master Plan for School District Reorganization (1958), vol. 1, printed p. 411 (PDF p. 413)",
+    "extra_sources": [
+      {"url": "https://www.libraryweb.org/~digitized/books/History_of_the_Public_Schools_of_Rochester_NY.pdf#page=83", "label": "History of the Public Schools of Rochester, New York, 1813–1935, PDF p. 83 (Lincoln Park – School No. 44)"},
+      {"url": "https://www.libraryweb.org/~digitized/books/Rochesters_era_of_annexations_1901-1926.pdf", "label": "Rochester’s Era of Annexations, 1901–1926"},
+      {"url": "https://www.gateschili.org/history", "label": "Gates Chili Central School District history"}
+    ],
+    "review": "NYSED 1958 Master Plan, Rochester school history, and Gates Chili CSD history checked; kept at town/locality level without assigning building coordinates.",
+    "places": [
+      {"place": "Gates", "county": "Monroe", "level": "town", "as_written": "Gates District No. 3 / Gates–Chili CSD No. 1", "role": "district territory"},
+      {"place": "Chili", "county": "Monroe", "level": "town", "as_written": "Towns of Gates and Chili", "role": "district territory"},
+      {"place": "Lincoln Park", "county": "Monroe", "level": "locality", "as_written": "Lincoln Park (Gates District No. 3 / Rochester School No. 44)", "role": "annexed neighborhood"},
+      {"place": "Rochester", "county": "Monroe", "level": "locality", "as_written": "City of Rochester", "role": "annexing city (1919)"}
+    ]
   }
 ]
